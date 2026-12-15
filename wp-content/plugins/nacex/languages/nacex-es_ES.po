@@ -1,0 +1,2075 @@
+# SOME DESCRIPTIVE TITLE.
+# Copyright (C) YEAR THE PACKAGE'S COPYRIGHT HOLDER
+# This file is distributed under the same license as the PACKAGE package.
+# FIRST AUTHOR <EMAIL@ADDRESS>, YEAR.
+#
+msgid ""
+msgstr ""
+"Project-Id-Version: \n"
+"Report-Msgid-Bugs-To: \n"
+"POT-Creation-Date: 2021-03-02 12:38+0100\n"
+"PO-Revision-Date: 2023-06-21 09:38+0200\n"
+"Last-Translator: \n"
+"Language-Team: \n"
+"Language: es_ES\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=(n != 1);\n"
+"X-Generator: Poedit 3.3.1\n"
+
+#: nacex.php:53 nacex.php:60
+msgid "Nacex plugin requires <b>WooCommerce</b> to be enabled."
+msgstr "El plugin de Nacex requiere <b>WooCommerce</b> para poder ser activado."
+
+#: nacex.php:84 nacex.php:93
+msgid "Error during the creation of tables in database."
+msgstr "Error durante la creación de las tablas en la base de datos."
+
+#: nacex.php:461 app/controllers/menu_controller.php:61
+msgid "Settings"
+msgstr "Configuración"
+
+#: app/controllers/checkout_controller.php:185
+msgid "Please, select one NacexShop point."
+msgstr "Por favor, seleccione un punto NacexShop."
+
+#: app/controllers/checkout_controller.php:329
+msgid "Nacexshop points"
+msgstr "Puntos Nacexshop"
+
+#: app/controllers/checkout_controller.php:369
+msgid "You must select at least one delivery point"
+msgstr "You must select at least one delivery point"
+
+#: app/controllers/checkout_controller.php:484
+msgid "NacexShop pick up point"
+msgstr "Punto de recogida NacexShop"
+
+#: app/controllers/checkout_controller.php:487
+msgid "Select a NacexShop point"
+msgstr "Seleccionar un punto NacexShop"
+
+#: app/controllers/checkout_controller.php:520
+msgid "Point"
+msgstr "Punto"
+
+#: app/controllers/checkout_controller.php:529 app/controllers/expedition_meta_box_international.php:170
+#: app/controllers/expedition_meta_box_shop.php:194 app/controllers/expedition_meta_box_standard.php:213
+msgid "Name"
+msgstr "Nombre"
+
+#: app/controllers/checkout_controller.php:538 app/controllers/expedition_meta_box_shop.php:199 app/models/tratar_csv_nacexshop.php:498
+msgid "Address"
+msgstr "Dirección"
+
+#: app/controllers/checkout_controller.php:547 app/models/tratar_csv_nacexshop.php:496
+msgid "Postcode"
+msgstr "Código postal"
+
+#: app/controllers/checkout_controller.php:556 app/models/tratar_csv_nacexshop.php:500
+msgid "City"
+msgstr "Población"
+
+#: app/controllers/checkout_controller.php:565 app/models/tratar_csv_nacexshop.php:502
+msgid "State"
+msgstr "Provincia"
+
+#: app/controllers/expedition_controller.php:841
+msgid "Tracking"
+msgstr "Seguimiento"
+
+#: app/controllers/expedition_controller.php:607 app/views/public/js/nacex_masivo_event_handlers.js:122
+#: app/views/public/js/nacex_unitario_event_handlers.js:115
+msgid "Shipping method"
+msgstr "Método de envío"
+
+#: app/controllers/expedition_controller.php:636
+msgid "Document shipping"
+msgstr "Documentar envío"
+
+#: app/controllers/expedition_controller.php:637
+msgid "Not documented"
+msgstr "No documentado"
+
+#: app/controllers/expedition_controller.php:639
+msgid "Cancelled"
+msgstr "Anulada"
+
+#: app/controllers/expedition_controller.php:643
+msgid "Completed"
+msgstr "Completada"
+
+#: app/controllers/expedition_controller.php:656
+msgid "Print shipment"
+msgstr "Imprimir envío"
+
+#: app/controllers/expedition_controller.php:818
+msgid "Nacex shipping status"
+msgstr "Estado envío Nacex"
+
+#: app/controllers/expedition_controller.php:823 app/controllers/expedition_controller.php:840
+#: app/controllers/expedition_meta_box_international.php:127 app/controllers/expedition_meta_box_shop.php:139
+#: app/controllers/expedition_meta_box_standard.php:160
+msgid "Expedition"
+msgstr "Expedición"
+
+#: app/controllers/expedition_controller.php:827 app/controllers/expedition_meta_box_international.php:182
+#: app/controllers/expedition_meta_box_shop.php:211 app/controllers/expedition_meta_box_standard.php:225
+#: app/controllers/nacex_masivos_list_table.php:136 app/controllers/nacex_unitario_list_table.php:136
+msgid "Date"
+msgstr "Fecha"
+
+#: app/controllers/expedition_controller.php:831 app/controllers/expedition_controller.php:852
+#: app/controllers/expedition_meta_box_international.php:180 app/controllers/expedition_meta_box_international.php:213
+#: app/controllers/expedition_meta_box_shop.php:209 app/controllers/expedition_meta_box_shop.php:242
+#: app/controllers/expedition_meta_box_standard.php:223 app/controllers/expedition_meta_box_standard.php:256
+#: app/controllers/nacex_masivos_list_table.php:135 app/controllers/nacex_unitario_list_table.php:135
+msgid "Status"
+msgstr "Estado"
+
+#: app/controllers/expedition_controller.php:844 app/controllers/expedition_meta_box_international.php:144
+#: app/controllers/expedition_meta_box_shop.php:157 app/controllers/expedition_meta_box_standard.php:177
+msgid "Register expedition"
+msgstr "Alta Expedición"
+
+#: app/controllers/expedition_controller.php:848 app/controllers/expedition_meta_box_international.php:204
+#: app/controllers/expedition_meta_box_shop.php:233 app/controllers/expedition_meta_box_standard.php:247
+msgid "Obs."
+msgstr "Obs."
+
+#: app/controllers/expedition_international_controller.php:89 app/controllers/expedition_shop_controller.php:101
+#: app/controllers/expedition_standard_controller.php:115
+msgid ""
+"There has been an error on saving the expedition in Wordpress database. Even so it's been added successfully on Nacex servers with the "
+"expedition code"
+msgstr ""
+"Ha habido un error al guardar la expedición en la base de datos de WordPress. Aun así se ha dado de alta correctamente en los servidores "
+"de Nacex con el código de expedición"
+
+#: app/controllers/expedition_meta_box.php:58
+msgid "Change successfully issued!"
+msgstr "¡Cambio expedido con éxito!"
+
+#: app/controllers/expedition_meta_box.php:59
+msgid "Expedition generated successfully!"
+msgstr "¡Expedición generada con éxito!"
+
+#: app/controllers/expedition_meta_box.php:60
+msgid "Expedition cancelled successfully!"
+msgstr "¡Expedición cancelada con éxito!"
+
+#: app/controllers/expedition_meta_box_international.php:37 app/controllers/expedition_meta_box_international.php:40
+#: app/controllers/expedition_meta_box_shop.php:35 app/controllers/expedition_meta_box_shop.php:38
+#: app/controllers/expedition_meta_box_standard.php:43 app/controllers/expedition_meta_box_standard.php:46
+#: app/views/nacex_international_generate_expedition.php:410 app/views/nacex_shop_generate_expedition.php:398
+#: app/views/nacex_standard_generate_expedition.php:461
+msgid "Generate expedition"
+msgstr "Generar expedición"
+
+#: app/controllers/expedition_meta_box_international.php:37 app/controllers/expedition_meta_box_international.php:40
+#: app/controllers/expedition_meta_box_international.php:48 app/controllers/expedition_meta_box_international.php:51
+#: app/controllers/expedition_meta_box_shop.php:35 app/controllers/expedition_meta_box_shop.php:38
+#: app/controllers/expedition_meta_box_shop.php:46 app/controllers/expedition_meta_box_standard.php:43
+#: app/controllers/expedition_meta_box_standard.php:46 app/controllers/expedition_meta_box_standard.php:54
+#: app/controllers/expedition_meta_box_standard.php:57 app/views/nacex_masivos_search.php:155 app/views/nacex_masivos_search.php:168
+#: app/views/nacex_unitario_search.php:94 app/views/nacex_unitario_search.php:107 app/views/public/js/nacex_masivo_event_handlers.js:118
+#: app/views/public/js/nacex_unitario_event_handlers.js:112
+msgid "Order"
+msgstr "Pedido"
+
+#: app/controllers/expedition_meta_box_international.php:48 app/controllers/expedition_meta_box_international.php:51
+#: app/controllers/expedition_meta_box_shop.php:46 app/controllers/expedition_meta_box_standard.php:54
+#: app/controllers/expedition_meta_box_standard.php:57
+msgid "Expedition information"
+msgstr "Información expedición"
+
+#: app/controllers/expedition_meta_box_international.php:106 app/controllers/expedition_meta_box_shop.php:118
+#: app/controllers/expedition_meta_box_standard.php:140
+msgid "Nacex expedition information"
+msgstr "Información expediciones Nacex"
+
+#: app/controllers/expedition_meta_box_international.php:129 app/controllers/expedition_meta_box_shop.php:142
+#: app/controllers/expedition_meta_box_standard.php:162
+msgid "Reference"
+msgstr "Referencia"
+
+#: app/controllers/expedition_meta_box_international.php:138 app/controllers/expedition_meta_box_shop.php:151
+#: app/controllers/expedition_meta_box_standard.php:171 app/controllers/nacex_masivos_list_table.php:141
+#: app/controllers/nacex_unitario_list_table.php:141
+msgid "Agency/Number"
+msgstr "Ag/Num"
+
+#: app/controllers/expedition_meta_box_international.php:149 app/controllers/expedition_meta_box_international.php:151
+#: app/controllers/expedition_meta_box_shop.php:173 app/controllers/expedition_meta_box_shop.php:175
+#: app/controllers/expedition_meta_box_standard.php:192 app/controllers/expedition_meta_box_standard.php:194
+#: app/controllers/nacex_masivos_list_table.php:143 app/controllers/nacex_unitario_list_table.php:143 app/views/delivery_notes.php:157
+#: app/views/nacex_international_generate_expedition.php:180 app/views/nacex_masivos_generate.php:183
+#: app/views/nacex_masivos_generate.php:194 app/views/nacex_masivos_generate.php:205 app/views/nacex_standard_generate_expedition.php:192
+#: app/views/nacex_unitario_generate.php:174 app/views/nacex_unitario_generate.php:185 app/views/nacex_unitario_generate.php:196
+msgid "Service"
+msgstr "Servicio"
+
+#: app/controllers/expedition_meta_box_international.php:158 app/controllers/expedition_meta_box_shop.php:182
+#: app/controllers/expedition_meta_box_standard.php:201
+msgid "Delivery target date"
+msgstr "Fecha objetivo entrega"
+
+#: app/controllers/expedition_meta_box_international.php:163 app/controllers/expedition_meta_box_shop.php:187
+#: app/controllers/expedition_meta_box_standard.php:206 app/views/nacex_masivos_generate.php:377
+#: app/views/nacex_shop_generate_expedition.php:285 app/views/nacex_standard_generate_expedition.php:315
+#: app/views/nacex_unitario_generate.php:425
+msgid "Return"
+msgstr "Retorno"
+
+#: app/controllers/expedition_meta_box_international.php:168 app/controllers/expedition_meta_box_shop.php:256
+#: app/controllers/expedition_meta_box_standard.php:211 app/controllers/expedition_meta_box_standard.php:270
+msgid "Agency details"
+msgstr "Detalles de la agencia"
+
+#: app/controllers/expedition_meta_box_international.php:170 app/controllers/expedition_meta_box_shop.php:194
+#: app/controllers/expedition_meta_box_standard.php:213
+msgid "Code"
+msgstr "Código"
+
+#: app/controllers/expedition_meta_box_international.php:175 app/controllers/expedition_meta_box_standard.php:218
+#: app/controllers/nacex_masivos_list_table.php:139 app/controllers/nacex_unitario_list_table.php:139 app/views/feedback.php:114
+#: app/views/public/js/nacex_international_generate_expedition_event_handlers.js:13 app/views/public/js/nacex_masivo_event_handlers.js:13
+msgid "Phone"
+msgstr "Teléfono"
+
+#: app/controllers/expedition_meta_box_international.php:193 app/controllers/expedition_meta_box_shop.php:222
+#: app/controllers/expedition_meta_box_standard.php:236
+msgid "Hour"
+msgstr "Hora"
+
+#: app/controllers/expedition_meta_box_international.php:229 app/controllers/expedition_meta_box_shop.php:269
+#: app/controllers/expedition_meta_box_standard.php:285 app/views/nacex_masivos_search.php:283 app/views/nacex_masivos_search.php:293
+#: app/views/nacex_masivos_search.php:301 app/views/nacex_unitario_search.php:198 app/views/nacex_unitario_search.php:208
+#: app/views/nacex_unitario_search.php:216 app/views/rates_event_handlers.php:182 app/views/rates_event_handlers.php:195
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: app/controllers/expedition_meta_box_international.php:237 app/controllers/expedition_meta_box_shop.php:277
+#: app/controllers/expedition_meta_box_standard.php:293
+msgid "Print label"
+msgstr "Imprimir etiqueta"
+
+#: app/controllers/expedition_meta_box_shop.php:166 app/controllers/expedition_meta_box_standard.php:185 app/views/delivery_notes.php:158
+#: app/views/nacex_shop_generate_expedition.php:240 app/views/nacex_standard_generate_expedition.php:271
+msgid "Refund amount"
+msgstr "Importe de reembolso"
+
+#: app/controllers/expedition_meta_box_shop.php:192
+msgid "Delivery point"
+msgstr "Punto de entrega"
+
+#: app/controllers/expedition_meta_box_shop.php:204
+msgid "Attn"
+msgstr "Att"
+
+#: app/controllers/expedition_meta_box_shop.php:255 app/controllers/expedition_meta_box_standard.php:269
+msgid "See agency details"
+msgstr "Ver detalles de la agencia"
+
+#: app/controllers/expedition_meta_box_shop.php:327
+msgid "Print return label"
+msgstr "Imprimir etiqueta de devolución"
+
+#: app/controllers/expedition_meta_box_standard.php:320
+msgid "Change"
+msgstr "Cambio"
+
+#: app/controllers/logs_controller.php:52 app/views/logs_nacex.php:39
+msgid "Watch"
+msgstr "Ver"
+
+#: app/controllers/logs_controller.php:53 app/controllers/rates_list_table.php:65 app/controllers/rates_list_table.php:160
+#: app/views/logs_nacex.php:40
+msgid "Delete"
+msgstr "Eliminar"
+
+#: app/controllers/logs_controller.php:61 app/views/logs_nacex.php:48
+msgid "Wrong file path"
+msgstr "No es una ruta de directorio válida"
+
+#: app/controllers/menu_controller.php:60 app/views/configuration.php:16
+msgid "Nacex plugin settings"
+msgstr "Configuración del plugin de Nacex"
+
+#: app/controllers/menu_controller.php:70
+msgid "Nacex customer support form"
+msgstr "Formulario de Atención al cliente Nacex"
+
+#: app/controllers/menu_controller.php:71 app/views/feedback.php:26
+msgid "Customer support"
+msgstr "Atención al cliente"
+
+#: app/controllers/menu_controller.php:80 app/controllers/menu_controller.php:81
+msgid "Delivery notes listing"
+msgstr "Nacex listado de salidas"
+
+#: app/controllers/menu_controller.php:89 app/controllers/menu_controller.php:90 app/views/nacex_masivos.php:57
+msgid "Massive expeditions"
+msgstr "Nacex Masivo"
+
+#: app/controllers/menu_controller.php:100 app/controllers/menu_controller.php:101 app/views/nacex_unitario.php:25
+#: app/views/nacex_unitario_generate.php:129
+msgid "Unitary search"
+msgstr "Nacex Unitario"
+
+#: app/controllers/menu_controller.php:111 app/controllers/menu_controller.php:112
+msgid "See logs"
+msgstr "Ver logs"
+
+#: app/controllers/menu_controller.php:120 app/controllers/menu_controller.php:121
+msgid "Zone management"
+msgstr "Gestión de zonas"
+
+#: app/controllers/menu_controller.php:128 app/controllers/menu_controller.php:129
+msgid "Table rate management"
+msgstr "Gestión de tarifas"
+
+#: app/controllers/menu_controller.php:139
+msgid "Orders per page"
+msgstr "Pedidos por página"
+
+#: app/controllers/nacex_masivos_list_table.php:137 app/controllers/nacex_unitario_list_table.php:137
+#: app/views/public/js/nacex_masivo_event_handlers.js:120 app/views/public/js/nacex_unitario_event_handlers.js:113
+msgid "Customer"
+msgstr "Cliente"
+
+#: app/controllers/nacex_masivos_list_table.php:138 app/controllers/nacex_unitario_list_table.php:138 app/views/feedback.php:113
+#: app/views/public/js/nacex_international_generate_expedition_event_handlers.js:16 app/views/public/js/nacex_masivo_event_handlers.js:16
+msgid "Email"
+msgstr "Email"
+
+#: app/controllers/nacex_masivos_list_table.php:140 app/controllers/nacex_unitario_list_table.php:140
+msgid "Nacex Ref."
+msgstr "Nacex Ref."
+
+#: app/controllers/nacex_masivos_list_table.php:142 app/controllers/nacex_unitario_list_table.php:142
+msgid "Carrier"
+msgstr "Transportista"
+
+#: app/controllers/nacex_masivos_list_table.php:144 app/controllers/nacex_unitario_list_table.php:144
+msgid "Exp. status"
+msgstr "Estado Exp."
+
+#: app/controllers/nacex_masivos_list_table.php:152 app/controllers/nacex_unitario_list_table.php:152
+msgid "Generate Expeditions"
+msgstr "Generar expediciones"
+
+#: app/controllers/nacex_masivos_list_table.php:153 app/controllers/nacex_unitario_list_table.php:153
+msgid "Print labels"
+msgstr "Imprimir etiquetas"
+
+#: app/controllers/nacex_masivos_list_table.php:308 app/controllers/nacex_unitario_list_table.php:308 app/views/configuration.php:964
+#: app/views/nacex_masivos_search.php:225
+msgid "Standard"
+msgstr "Estándar"
+
+#: app/controllers/nacex_masivos_list_table.php:312 app/controllers/nacex_unitario_list_table.php:312
+#: app/views/nacex_masivos_search.php:227
+msgid "International"
+msgstr "Internacional"
+
+#: app/controllers/nacex_masivos_list_table.php:354 app/controllers/nacex_unitario_list_table.php:354 app/models/expedition_dao.php:175
+#: app/models/expedition_dao.php:278 app/models/expedition_dao.php:319 app/models/expedition_dao.php:396
+msgid "No expeditions found"
+msgstr "No se han encontrado Expediciones"
+
+#: app/controllers/ncx_list_table.php:163
+msgid "List View"
+msgstr "Vista de listado"
+
+#: app/controllers/ncx_list_table.php:164
+msgid "Excerpt View"
+msgstr "Vista de extracto"
+
+#: app/controllers/ncx_list_table.php:335
+msgid "No items found."
+msgstr "No se han encontrado ítems."
+
+#: app/controllers/ncx_list_table.php:463
+msgid "Select bulk action"
+msgstr "Seleccione acción masiva"
+
+#: app/controllers/ncx_list_table.php:465
+msgid "Bulk Actions"
+msgstr "Acciones masivas"
+
+#: app/controllers/ncx_list_table.php:530 app/controllers/ncx_list_table.php:1336 app/views/rates_event_handlers.php:195
+msgid "Show more details"
+msgstr "Ver más detalles"
+
+#: app/controllers/ncx_list_table.php:593
+msgid "Filter by date"
+msgstr "Filtrar por fecha"
+
+#: app/controllers/ncx_list_table.php:595
+msgid "All dates"
+msgstr "Todas las fechas"
+
+#: app/controllers/ncx_list_table.php:608
+#, php-format
+msgid "%1$s %2$d"
+msgstr ""
+
+#: app/controllers/ncx_list_table.php:660
+#, php-format
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] "%s comentario"
+msgstr[1] "%s comentarios"
+
+#: app/controllers/ncx_list_table.php:661
+#, php-format
+msgid "%s approved comment"
+msgid_plural "%s approved comments"
+msgstr[0] "%s comentario aprobado"
+msgstr[1] "%s comentarios aprobados"
+
+#: app/controllers/ncx_list_table.php:662
+#, php-format
+msgid "%s pending comment"
+msgid_plural "%s pending comments"
+msgstr[0] "%s comentario pendiente"
+msgstr[1] "%s comentarios pendientes"
+
+#: app/controllers/ncx_list_table.php:667 app/controllers/ncx_list_table.php:679 app/controllers/ncx_list_table.php:692
+msgid "No comments"
+msgstr "Sin comentarios"
+
+#: app/controllers/ncx_list_table.php:679
+msgid "No approved comments"
+msgstr "Sin comentarios aprobados"
+
+#: app/controllers/ncx_list_table.php:692
+msgid "No pending comments"
+msgstr "Sin comentarios pendientes"
+
+#: app/controllers/ncx_list_table.php:769 app/controllers/ncx_list_table.php:1361
+#, php-format
+msgid "%s item"
+msgid_plural "%s items"
+msgstr[0] "%s ítem"
+msgstr[1] "%s ítems"
+
+#: app/controllers/ncx_list_table.php:805
+msgid "First page"
+msgstr "Primera página"
+
+#: app/controllers/ncx_list_table.php:815
+msgid "Previous page"
+msgstr "Página anterior"
+
+#: app/controllers/ncx_list_table.php:822 app/controllers/ncx_list_table.php:825
+msgid "Current Page"
+msgstr "Página actual"
+
+#: app/controllers/ncx_list_table.php:831
+#, php-format
+msgctxt "paging"
+msgid "%1$s of %2$s"
+msgstr "%1$s de %2$s"
+
+#: app/controllers/ncx_list_table.php:838
+msgid "Next page"
+msgstr "Siguiente página"
+
+#: app/controllers/ncx_list_table.php:848
+msgid "Last page"
+msgstr "Última página"
+
+#: app/controllers/ncx_list_table.php:1076
+msgid "Select All"
+msgstr "Seleccionar todo"
+
+#: app/controllers/rates_list_table.php:64
+msgid "Edit"
+msgstr "Editar"
+
+#: app/controllers/rates_list_table.php:130 app/views/rates_event_handlers.php:195
+msgid "Zone"
+msgstr "Zona"
+
+#: app/controllers/rates_list_table.php:131 app/views/rates_event_handlers.php:195
+msgid "Method"
+msgstr "Método"
+
+#: app/controllers/rates_list_table.php:132 app/views/rates_event_handlers.php:195
+msgid "Weight (kg) - To"
+msgstr "Peso (kg) - Hasta"
+
+#: app/controllers/rates_list_table.php:133 app/views/rates_event_handlers.php:195
+msgid "Cost"
+msgstr "Importe"
+
+#: app/controllers/rates_list_table.php:204
+msgid "Could not find any rate"
+msgstr "No se ha encontrado ninguna tarifa"
+
+#: app/models/check_version.php:102
+msgid "There has been an error on dowloading the file"
+msgstr "Ha habido un error al descargar el archivo"
+
+#: app/models/expedition_dao.php:205
+msgid "has no shipping method."
+msgstr "no tiene método de envío."
+
+#: app/models/expedition_dao.php:207
+msgid "has more than one shipping method."
+msgstr "tiene más de un método de envío."
+
+#: app/models/expedition_dao.php:209
+msgid "The shipment"
+msgstr "El envío"
+
+#: app/models/expedition_dao.php:218 app/views/public/js/nacex_masivo_event_handlers.js:117
+#: app/views/public/js/nacex_unitario_event_handlers.js:111
+msgid "Edit order"
+msgstr "Editar pedido"
+
+#: app/models/nacex_carrier.php:112
+msgid "Handling"
+msgstr "Manipulación"
+
+#: app/models/nacex_carrier.php:138
+msgid "Total shipping"
+msgstr "Total envío"
+
+#: app/models/nacex_feedback.php:40 app/models/nacex_feedback.php:78
+msgid "Correo de Atención al cliente de"
+msgstr ""
+
+#: app/models/nacex_feedback.php:41 app/models/nacex_feedback.php:79
+msgid "Información del sistema:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:43 app/models/nacex_feedback.php:81
+msgid "Usuario de WS:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:44 app/models/nacex_feedback.php:82
+msgid "URL Tienda:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:45 app/models/nacex_feedback.php:83
+msgid "Abonado:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:46 app/models/nacex_feedback.php:84
+msgid "Tipo de consulta:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:47 app/models/nacex_feedback.php:85
+msgid "Nombre y apellidos:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:48 app/models/nacex_feedback.php:86
+msgid "Empresa:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:49 app/models/nacex_feedback.php:87
+msgid "Email:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:50 app/models/nacex_feedback.php:88
+msgid "Teléfono:"
+msgstr ""
+
+#: app/models/nacex_feedback.php:52 app/models/nacex_feedback.php:90
+msgid "Consulta:"
+msgstr ""
+
+#: app/models/tratar_csv_nacexshop.php:62
+msgid "Couldn't delete file"
+msgstr "No se pudo eliminar el archivo"
+
+#: app/models/tratar_csv_nacexshop.php:490
+msgid "Agency information"
+msgstr "Información de la agencia"
+
+#: app/models/tratar_csv_nacexshop.php:494
+msgid "Agency"
+msgstr "Agencia"
+
+#: app/utils/csv_reader.php:27
+msgid ""
+"In this section you will be able to import rates from a CSV file (comma separated). To update a specific value you can do it directly "
+"from the table below."
+msgstr ""
+"En esta sección podrás importar tarifas desde fichero un CSV (Delimitado por comas). Para actualizar algún valor, hágalo directamente en "
+"la tabla inferior."
+
+#: app/utils/csv_reader.php:30
+msgid "Upload CSV"
+msgstr "Subir CSV"
+
+#: app/utils/csv_reader.php:31
+msgid "Download CSV demo"
+msgstr "Descargar CSV de muestra"
+
+#: app/utils/Nacex_Shipping_Utilities.php:35
+msgid "Fixed price"
+msgstr "Precio fijo"
+
+#: app/utils/Nacex_Shipping_Utilities.php:41
+msgid "Minimum free price"
+msgstr "Precio mínimo gratuito"
+
+#: app/utils/Nacex_Shipping_Utilities.php:47
+msgid "Table Rates management"
+msgstr "Gestión de tarifas"
+
+#: app/utils/Nacex_Shipping_Utilities.php:51 app/utils/Nacex_Shipping_Utilities.php:67 app/views/configuration.php:385
+#: app/views/configuration.php:785 app/views/configuration.php:802 app/views/configuration.php:847 app/views/configuration.php:864
+#: app/views/configuration.php:884 app/views/configuration.php:1069 app/views/configuration.php:1118 app/views/configuration.php:1135
+#: app/views/configuration.php:1163 app/views/configuration.php:1181
+msgid "No"
+msgstr "No"
+
+#: app/utils/Nacex_Shipping_Utilities.php:52 app/utils/Nacex_Shipping_Utilities.php:68 app/views/configuration.php:380
+#: app/views/configuration.php:781 app/views/configuration.php:798 app/views/configuration.php:842 app/views/configuration.php:860
+#: app/views/configuration.php:878 app/views/configuration.php:1063 app/views/configuration.php:1113 app/views/configuration.php:1130
+#: app/views/configuration.php:1158 app/views/configuration.php:1176
+msgid "Yes"
+msgstr "Sí"
+
+#: app/utils/Nacex_Shipping_Utilities.php:63
+msgid "Auto calculation"
+msgstr "Cálculo Automático"
+
+#: app/utils/Nacex_Shipping_Utilities.php:72
+msgid "Tax status"
+msgstr "Estado de las tasas"
+
+#: app/utils/Nacex_Shipping_Utilities.php:77
+msgid "Taxable"
+msgstr "Con IVA"
+
+#: app/utils/Nacex_Shipping_Utilities.php:78
+msgid "None"
+msgstr "Ninguno"
+
+#: app/utils/Nacex_Shipping_Utilities.php:82
+msgid "Tax calculation"
+msgstr "Cálculo de tasas"
+
+#: app/utils/Nacex_Shipping_Utilities.php:87
+msgid "Per item"
+msgstr "Por producto"
+
+#: app/utils/Nacex_Shipping_Utilities.php:88
+msgid "Per order"
+msgstr "Por pedido"
+
+#: app/utils/Nacex_Shipping_Utilities.php:101
+msgid "Default content"
+msgstr "Contenido por defecto"
+
+#: app/utils/Nacex_Shipping_Utilities.php:118
+msgid "More than one shipping method detected, it is possible than when generating the order it will fail."
+msgstr "Más de un método de envío detectado, es posible que al generar el pedido dé error."
+
+#: app/utils/Nacex_Shipping_Utilities.php:135
+msgid "FREE"
+msgstr "GRATIS"
+
+#: app/utils/Nacex_Shipping_Utilities.php:311
+msgid "Stats changed by Nacex module"
+msgstr "Estado cambiado por Módulo Nacex"
+
+#: app/utils/Nacex_Shipping_Utilities.php:452
+msgid "Error in getNewVersion method"
+msgstr "Error en la función getNewVersion"
+
+#: app/utils/Nacex_Shipping_Utilities.php:456
+msgid "Print refund and expedition labels"
+msgstr "Imprimir etiqueta de devolución y expedición"
+
+#: app/utils/Nacex_Shipping_Utilities.php:461
+msgid "Operational consultation"
+msgstr "Consulta operativa"
+
+#: app/utils/Nacex_Shipping_Utilities.php:462
+msgid "Commertial consultation"
+msgstr "Consulta comercial"
+
+#: app/utils/Nacex_Shipping_Utilities.php:463
+msgid "Agency consultation"
+msgstr "Consulta agencia"
+
+#: app/utils/Nacex_Shipping_Utilities.php:464
+msgid "Shipping issue"
+msgstr "Incidencia envío"
+
+#: app/utils/Nacex_Shipping_Utilities.php:465
+msgid "Expedition issue"
+msgstr "Incidencia expedición"
+
+#: app/utils/Nacex_Shipping_Utilities.php:466
+msgid "Woocommerce module issue"
+msgstr "Incidencia módulo Woocommerce"
+
+#: app/utils/Nacex_Shipping_Utilities.php:467
+msgid "Module installation doubts"
+msgstr "Dudas instalación módulo"
+
+#: app/utils/Nacex_Shipping_Utilities.php:468
+msgid "Module configuration doubts"
+msgstr "Dudas configuración módulo"
+
+#: app/utils/Nacex_Shipping_Utilities.php:469
+msgid "General doubts"
+msgstr "Dudas generales"
+
+#: app/views/configuration.php:70
+msgid "For more server information, please go to"
+msgstr "Para obtener más información sobre el servidor, vaya a"
+
+#: app/views/configuration.php:70
+msgid "Advanced Parameters -> System information"
+msgstr "Parámetros avanzados -> Información del sistema"
+
+#: app/views/configuration.php:101
+msgid "Connection settings"
+msgstr "Configuración de conexiones"
+
+#: app/views/configuration.php:111
+msgid "Download the module settings user manual"
+msgstr "Descargue el manual de configuración"
+
+#: app/views/configuration.php:126
+msgid "Plugin version"
+msgstr "Versión del plugin"
+
+#: app/views/configuration.php:129
+msgid "Current version installed."
+msgstr "Versión actualmente instalada."
+
+#: app/views/configuration.php:136
+msgid "URL WS:"
+msgstr "WS URL:"
+
+#: app/views/configuration.php:141
+msgid "Nacex Web Service URL."
+msgstr "URL Web Service de Nacex."
+
+#: app/views/configuration.php:149
+msgid "Print URL"
+msgstr "URL de Impresión"
+
+#: app/views/configuration.php:154
+msgid "Host Iona's URL and port"
+msgstr "URL y puerto del Host Iona"
+
+#: app/views/configuration.php:156
+msgid "Download IONA (Label print)"
+msgstr "Descargar IONA (Impresión de etiquetas)"
+
+#: app/views/configuration.php:160
+msgid "Installation manual"
+msgstr "Manual de instalación"
+
+#: app/views/configuration.php:164 app/views/configuration.php:192
+msgid "Labeller model"
+msgstr "Modelo etiquetadora"
+
+#: app/views/configuration.php:196 app/views/configuration.php:218
+msgid "Paper format"
+msgstr "Formato de papel"
+
+#: app/views/configuration.php:222
+msgid "Printer"
+msgstr "Impresora"
+
+#: app/views/configuration.php:227
+msgid "Physical printer name"
+msgstr "Nombre impresora física instalada"
+
+#: app/views/configuration.php:229 app/views/configuration.php:325 app/views/configuration.php:336 app/views/configuration.php:900
+msgid "Ex:"
+msgstr "Ej:"
+
+#: app/views/configuration.php:233
+msgid "Tray"
+msgstr "Bandeja"
+
+#: app/views/configuration.php:238
+msgid "Printer tray"
+msgstr "Bandeja de la impresora"
+
+#: app/views/configuration.php:242
+msgid "Google Maps API"
+msgstr "Parámetros URL de Google Maps"
+
+#: app/views/configuration.php:247
+msgid "Google Maps API Key."
+msgstr "Clave API de Google Maps."
+
+#: app/views/configuration.php:251 app/views/configuration.php:256
+msgid "Web Service user"
+msgstr "Usuario Web Service"
+
+#: app/views/configuration.php:260
+msgid "Web Service password"
+msgstr "Contraseña Web Service"
+
+#: app/views/configuration.php:266
+msgid "Click to change password"
+msgstr "Pulse para cambiar la contraseña"
+
+#: app/views/configuration.php:280
+msgid "NACEX account password"
+msgstr "Contraseña de la cuenta NACEX"
+
+#: app/views/configuration.php:289
+msgid "Check Web Service connection"
+msgstr "Probar conexión Web Service"
+
+#: app/views/configuration.php:300
+msgid "PHP Modules"
+msgstr "Módulos PHP"
+
+#: app/views/configuration.php:314
+msgid "Subscriber settings"
+msgstr "Configuración del abonado"
+
+#: app/views/configuration.php:318
+msgid "Agencies/Customers"
+msgstr "Agencias/Clientes"
+
+#: app/views/configuration.php:323
+msgid "Comma separated agency/customer codes"
+msgstr "Códigos de agencia/clientes separados por coma"
+
+#: app/views/configuration.php:329
+msgid "Customer departaments"
+msgstr "Departamentos de cliente"
+
+#: app/views/configuration.php:334
+msgid "Comma separated customer departaments. The first one will be used as default"
+msgstr "Departamentos de cliente separados por coma. El primero se usará como departamento por defecto"
+
+#: app/views/configuration.php:340 app/views/configuration.php:362
+msgid "Shipment pick up country"
+msgstr "País de recogida de los envíos"
+
+#: app/views/configuration.php:366
+msgid "Shipment pick up postcode"
+msgstr "Código postal de recogida de los envíos"
+
+#: app/views/configuration.php:371
+msgid "Pick up postcode or shipment order origin necessary to calculate shipping cost or service estimation for applying to shipping cost"
+msgstr ""
+"Código postal de recogida u origen de los envíos necesario para calcular la tarifa o valoración de un servicio para aplicarlo a los "
+"costos de envío"
+
+#: app/views/configuration.php:375
+msgid "Show expedition status in frontend"
+msgstr "Mostrar estado de la expedición en el Frontend"
+
+#: app/views/configuration.php:388
+msgid "Show expedition status in frontend when customer see his/her order details"
+msgstr "Mostrar estado de la expedición en el Frontend, cuando el cliente visualiza los detalles de su pedido"
+
+#: app/views/configuration.php:392
+msgid "Install and initialize zones"
+msgstr "Instalar e inicializar zonas"
+
+#: app/views/configuration.php:396
+msgid ""
+"If you activate this option <strong>all the current carriers and zones configuration will be overwritten</strong>.<br>Please, check and "
+"reassign necessary values after click the button if convenient."
+msgstr ""
+"Si activas esta opción se <strong>sobrescribirá toda la configuración de zonas y transportistas</strong> que hay actualmente.<br>Revisa "
+"y reasigna los valores necesarios después de pulsar el botón si es conveniente."
+
+#: app/views/configuration.php:402
+msgid "Initialize zones"
+msgstr "Inicializar zonas"
+
+#: app/views/configuration.php:405
+msgid "Enable return labels service (Service 44)?"
+msgstr "¿Habilitar etiquetas de devolución (Servicio 44)?"
+
+#: app/views/configuration.php:409
+msgid "Install the zones Nacex uses by default and initializes them"
+msgstr "Instala las zonas que usa Nacex por defecto y las inicializa"
+
+#: app/views/configuration.php:414
+msgid "Customers won't be able to print the return label from frontend account. The generated return labels will be removed after 7 days."
+msgstr ""
+"Los clientes no se podrán imprimir las etiquetas de devolución desde su cuenta de frontend. Las etiquetas generadas se eliminarán "
+"pasados 7 días."
+
+#: app/views/configuration.php:423
+msgid "Nacex Standard services"
+msgstr "Nacex servicios estándar"
+
+#: app/views/configuration.php:426 app/views/configuration.php:434
+msgid "Standard service types"
+msgstr "Tipos de servicio estándar"
+
+#: app/views/configuration.php:455 app/views/configuration.php:500 app/views/configuration.php:546
+msgid "Available service types (multiselection)"
+msgstr "Tipos de servicio disponibles (multiselección)"
+
+#: app/views/configuration.php:467
+msgid "NacexShop services"
+msgstr "NacexShop servicios"
+
+#: app/views/configuration.php:471 app/views/configuration.php:479
+msgid "NacexShop service types"
+msgstr "Tipos de servicio NacexShop"
+
+#: app/views/configuration.php:513
+msgid "Nacex International"
+msgstr "Nacex servicios Internacionales"
+
+#: app/views/configuration.php:517
+msgid "International service types available"
+msgstr "Tipos de servicio internacionales disponibles"
+
+#: app/views/configuration.php:525
+msgid "International service types"
+msgstr "Tipos de servicio internacionales"
+
+#: app/views/configuration.php:560
+msgid "Backend form"
+msgstr "Formulario backend"
+
+#: app/views/configuration.php:565
+msgid "Update order status on printing label"
+msgstr "Al imprimir cambiar estado a"
+
+#: app/views/configuration.php:589
+msgid "Update order status on cancel expedition"
+msgstr "Al cancelar cambiar estado a"
+
+#: app/views/configuration.php:613
+msgid "Update order status on documenting expedition"
+msgstr "Al generar expedición cambiar estado a"
+
+#: app/views/configuration.php:637
+msgid "Update order status when shipment is delivered"
+msgstr "Cuando el pedido se ha entregado cambiar estado a"
+
+#: app/views/configuration.php:661
+msgid "Default Charge Type"
+msgstr "Tipo de cobro por defecto"
+
+#: app/views/configuration.php:665 app/views/configuration.php:728
+msgid "O - Origen"
+msgstr ""
+
+#: app/views/configuration.php:669 app/views/configuration.php:732
+msgid "D - Destino"
+msgstr ""
+
+#: app/views/configuration.php:673 app/views/configuration.php:736
+msgid "T - Tercera"
+msgstr ""
+
+#: app/views/configuration.php:677
+msgid "In International shipping ONLY available in ORIGIN"
+msgstr "En envíos internacionales SÓLO está disponible pago en ORIGEN"
+
+#: app/views/configuration.php:682 app/views/configuration.php:687
+msgid "Cash on delivery modules"
+msgstr "Módulos de Pago Contra Reembolso"
+
+#: app/views/configuration.php:720
+msgid "Select cash on delivery payment modules enabled. For multiple selection press Ctrl + click"
+msgstr "Selecciona los módulos de pago contra reembolso habilitados. Para seleccionar varios pulsar Ctrl + click"
+
+#: app/views/configuration.php:724
+msgid "Default refund type"
+msgstr "Tipo de Reembolso por defecto"
+
+#: app/views/configuration.php:740
+msgid "In Internacional shipping REFUND is NOT available"
+msgstr "En envíos internacionales NO está disponible REEMBOLSO"
+
+#: app/views/configuration.php:745
+msgid "Default shipment type"
+msgstr "Tipo de envío por defecto"
+
+#: app/views/configuration.php:749
+msgid "0 - DOCS"
+msgstr ""
+
+#: app/views/configuration.php:753
+msgid "1 - BAG"
+msgstr ""
+
+#: app/views/configuration.php:757
+msgid "2 - PAQ"
+msgstr ""
+
+#: app/views/configuration.php:759
+msgid "Shipment type for Spain, Portugal and Andorra"
+msgstr "Tipo de envío España, Portugal y Andorra"
+
+#: app/views/configuration.php:767
+msgid "M - MUESTRAS"
+msgstr ""
+
+#: app/views/configuration.php:772
+msgid "D - DOCUMENTOS"
+msgstr ""
+
+#: app/views/configuration.php:774
+msgid "Rest of Europe"
+msgstr "Resto de Europa"
+
+#: app/views/configuration.php:777
+msgid "Add Additional Instructions to label"
+msgstr "Añadir Instrucciones Adicionales a la etiqueta"
+
+#: app/views/configuration.php:788
+msgid "It allows adding instructions to shipment by additional instructions"
+msgstr "Permite añadir instrucciones al envío en forma de instrucciones adicionales"
+
+#: app/views/configuration.php:792
+msgid "Report quantity and reference in Additional Instructions"
+msgstr "Informar cantidad y referencia en Instrucciones Adicionales"
+
+#: app/views/configuration.php:805
+msgid "Report product quantity in the order and its references. They will be added in Additional Instructions field"
+msgstr ""
+"Informar de la cantidad de los productos en el pedido y sus referencias. Se añadirán en el campo Instrucciones Adicionales del formulario"
+
+#: app/views/configuration.php:809
+msgid "Additional Instructions text"
+msgstr "Texto de las Instrucciones Adicionales"
+
+#: app/views/configuration.php:814
+msgid "Additional Instructions content that will be added on generating all shipments by default"
+msgstr "Contenido de las instrucciones adicionales que se añadirá, por defecto, al generar todos los envíos"
+
+#: app/views/configuration.php:816 app/views/configuration.php:831
+msgid "It can be a plain text or a filename located in"
+msgstr "Puede ser un texto plano o el nombre de un archivo situado en"
+
+#: app/views/configuration.php:817 app/views/configuration.php:832
+msgid "that contains a PHP script"
+msgstr "que contenga un script en PHP"
+
+#: app/views/configuration.php:819
+msgid "Max. size: 600 chars."
+msgstr "Tamaño máximo: 600 caracteres."
+
+#: app/views/configuration.php:824
+msgid "Observations text"
+msgstr "Texto de las Observaciones"
+
+#: app/views/configuration.php:829
+msgid "Observations content that will be added on generating all shipments by default"
+msgstr "Contenido de las observaciones que se añadirá, por defecto, al generar todos los envíos"
+
+#: app/views/configuration.php:834
+msgid "Max. size: 76 chars."
+msgstr "Tamaño máximo: 76 caracteres."
+
+#: app/views/configuration.php:838
+msgid "Customer feedback capture"
+msgstr "Captura de comentarios del cliente"
+
+#: app/views/configuration.php:852
+msgid ""
+"If the field Observations text is empty, feedback is added to observations and all the text that exceeds 76 characters is filled in "
+"additional instructions. If observation text field is filled, feedback goes into additional instructions."
+msgstr ""
+"Si el campo de observaciones por defecto está vacío, los comentarios se añaden a las observaciones y, lo que no quepa, se rellena en "
+"instrucciones adicionales. Si las observaciones por defecto están rellenadas, el comentario se va directamente a instrucciones "
+"adicionales."
+
+#: app/views/configuration.php:856
+msgid "Default Return shipment"
+msgstr "Envío con Retorno por defecto"
+
+#: app/views/configuration.php:868
+msgid "In International shipments is NOT available management RETURN shipments"
+msgstr "En envíos internacionales NO está disponible envíos con gestión de RETORNO"
+
+#: app/views/configuration.php:873
+msgid "Custom reference"
+msgstr "Referencia personalizada"
+
+#: app/views/configuration.php:887
+msgid "The reference is composed by a custom prefix and an ID (order id). Reference must have 20 digit max."
+msgstr ""
+"La referencia se compone de un prefijo personalizable y un identificador (id pedido). La referencia nunca podrá superar los 20 dígitos."
+
+#: app/views/configuration.php:892
+msgid "Custom reference prefix"
+msgstr "Prefijo de la referencia personalizada"
+
+#: app/views/configuration.php:898
+msgid "Shipment reference prefix. It doesn't have to contain blank spaces nor special chars."
+msgstr "Prefijo de la referencia del envío. No debe contener espacios en blanco ni caracteres especiales."
+
+#: app/views/configuration.php:904 app/views/configuration.php:926
+msgid "Default insurance type"
+msgstr "Tipo de Seguro por defecto"
+
+#: app/views/configuration.php:929 app/views/configuration.php:933
+msgid "Default insured amount"
+msgstr "Importe asegurado por defecto"
+
+#: app/views/configuration.php:936
+msgid "Default prealert type"
+msgstr "Tipo de prealerta por defecto"
+
+#: app/views/configuration.php:941
+msgid "No prealert"
+msgstr "Sin prealerta"
+
+#: app/views/configuration.php:946
+msgid "SMS"
+msgstr ""
+
+#: app/views/configuration.php:951
+msgid "E-mail"
+msgstr ""
+
+#: app/views/configuration.php:954
+msgid "All orders will be generated with selected prealert"
+msgstr "Todos los envíos se generarán con la prealerta seleccionada"
+
+#: app/views/configuration.php:959
+msgid "Default prealert mode"
+msgstr "Modo de prealerta por defecto"
+
+#: app/views/configuration.php:969
+msgid "Plus"
+msgstr ""
+
+#: app/views/configuration.php:974
+msgid "Reparto"
+msgstr ""
+
+#: app/views/configuration.php:979
+msgid "Reparto Plus"
+msgstr ""
+
+#: app/views/configuration.php:982
+msgid "Type of message to send:"
+msgstr "Tipo de mensaje a enviar:"
+
+#: app/views/configuration.php:983
+msgid "Standard: Basic alert message"
+msgstr "Standard: Mensaje de alerta básico"
+
+#: app/views/configuration.php:984
+msgid "Plus: \"Standard\" message type with added text"
+msgstr "Plus: Mensaje tipo \"Standard\" con texto añadido"
+
+#: app/views/configuration.php:985
+msgid "Reparto: \"Standard\" message type sent when package arrives to destiny agency"
+msgstr "Reparto: Mensaje tipo \"Standard\" enviado cuando el paquete llega a la agencia de destino"
+
+#: app/views/configuration.php:987
+msgid "Reparto Plus: \"Reparto\" message type with added text"
+msgstr "Reparto Plus: Mensaje tipo \"Reparto\" con texto añadido"
+
+#: app/views/configuration.php:1001
+msgid "Prealert Plus message"
+msgstr "Mensaje prealerta plus"
+
+#: app/views/configuration.php:1005
+msgid "Additional prealert text. Max. 720 chars."
+msgstr "Texto adicional en la prealerta. Máximo 720 caracteres."
+
+#: app/views/configuration.php:1009 app/views/nacex_unitario_generate.php:213
+msgid "Shipping packages"
+msgstr "Bultos del envío"
+
+#: app/views/configuration.php:1014 app/views/configuration.php:1038
+msgid "Cart items"
+msgstr "Artículos cesta"
+
+#: app/views/configuration.php:1019
+msgid "Fixed packages"
+msgstr "Bultos fijos"
+
+#: app/views/configuration.php:1021
+msgid "Way to calculate shipping packages number."
+msgstr "Forma de calcular el número de bultos del envío."
+
+#: app/views/configuration.php:1025
+msgid "Fixed shipping packages"
+msgstr "Número de bultos fijos"
+
+#: app/views/configuration.php:1029
+msgid "Put shipping packages number for all shipments"
+msgstr "Indicar el número de bultos para todos los envíos"
+
+#: app/views/configuration.php:1033
+msgid "Shipping weight"
+msgstr "Peso del envío"
+
+#: app/views/configuration.php:1043
+msgid "Fixed weight"
+msgstr "Peso fijo"
+
+#: app/views/configuration.php:1045
+msgid "Way to calculate shipping weight."
+msgstr "Forma de calcular el peso del envío."
+
+#: app/views/configuration.php:1049
+msgid "Fixed kilos number"
+msgstr "Número de kilos fijos"
+
+#: app/views/configuration.php:1053
+msgid "Put weight for all shipments"
+msgstr "Indicar el peso con el que se enviarán todos los paquetes"
+
+#: app/views/configuration.php:1057
+msgid "Apply handling fee"
+msgstr "Aplicar gastos de manipulación"
+
+#: app/views/configuration.php:1071
+msgid "It allows to add extra charges to shipping costs."
+msgstr "Permite añadir gastos extra al coste del envío."
+
+#: app/views/configuration.php:1076
+msgid "Handling fee"
+msgstr "Gastos de manipulación"
+
+#: app/views/configuration.php:1081
+msgid "Amount added in shipping costs for handling expenses"
+msgstr "Importe del incremento en el precio del servicio por gastos de manipulación"
+
+#: app/views/configuration.php:1094
+msgid "Frontend form"
+msgstr "Formulario frontend"
+
+#: app/views/configuration.php:1098
+msgid "Frontend services logo's width"
+msgstr "Anchura logotipos Servicios en Frontend"
+
+#: app/views/configuration.php:1104
+msgid "Leave blank for original size"
+msgstr "Dejar en blanco para conservar el tamaño original"
+
+#: app/views/configuration.php:1108
+msgid "Show 0 cost rates"
+msgstr "Mostrar tarifas con coste 0 €"
+
+#: app/views/configuration.php:1121
+msgid "It let show or hide carriers which cost is"
+msgstr "Permite mostrar u ocultar los transportistas cuyo coste sea"
+
+#: app/views/configuration.php:1125 app/views/configuration.php:1138
+msgid "Show Generate Expedition form to 3rd party carriers"
+msgstr "Mostrar formulario Generar Expedición para transportistas externos"
+
+#: app/views/configuration.php:1150
+msgid "Debug"
+msgstr "Depuración"
+
+#: app/views/configuration.php:1154
+msgid "Enable Nacex logs"
+msgstr "Activar logs Nacex"
+
+#: app/views/configuration.php:1166
+msgid "Save a diary log trace in folder"
+msgstr "Guarda una traza de log diario en la carpeta"
+
+#: app/views/configuration.php:1168
+msgid "They can see from \"Nacex > See Logs\" menu option"
+msgstr "Se pueden ver desde la opción de menú \"Nacex > Ver Logs\""
+
+#: app/views/configuration.php:1172
+msgid "Show runtime errors"
+msgstr "Mostrar errores en tiempo de ejecución"
+
+#: app/views/configuration.php:1184
+msgid "For debugging purposes only when necessary."
+msgstr "Para propósitos de depuración sólo cuando sea necesario."
+
+#: app/views/configuration.php:1218
+msgid "News and Updates"
+msgstr "Novedades y actualizaciones"
+
+#: app/views/configuration.php:1222
+msgid "Feedback form sender email"
+msgstr "Email que envía correo de Atención al cliente"
+
+#: app/views/configuration.php:1227
+msgid "Email address from which Customer Service form will be sent."
+msgstr "Dirección de correo desde la que se enviará el formulario de Atención al Cliente."
+
+#: app/views/configuration.php:1230
+msgid "If there is some SMTP plugin installed in WordPress you must fill in with the same email."
+msgstr "Si hay un plugin SMTP instalado en WordPress deberéis poner esa misma dirección de email."
+
+#: app/views/configuration.php:1242
+msgid "Save settings"
+msgstr "Guardar configuración"
+
+#: app/views/config_menu.php:101
+msgid "Module Nacex is configured and online!"
+msgstr "¡Plugin Nacex configurado y online!"
+
+#: app/views/config_menu.php:105
+msgid "The exchange service is not available for the indicated subscriber."
+msgstr "El servicio de cambios no está disponible para el abonado indicado."
+
+#: app/views/config_menu.php:107
+msgid "Wrong Web Service user"
+msgstr "Usuario del Webservice inválido"
+
+#: app/views/config_menu.php:109
+msgid "Could not configure plugin"
+msgstr "No se pudo configurar el plugin"
+
+#: app/views/delivery_notes.php:75
+msgid "Documented orders to Nacex"
+msgstr "Listado albaranes"
+
+#: app/views/delivery_notes.php:94 app/views/feedback.php:41 app/views/logs.php:53 app/views/nacex_masivos.php:51
+#: app/views/nacex_unitario.php:51
+msgid "Go to Nacex web"
+msgstr "Ir a la web de Nacex"
+
+#: app/views/delivery_notes.php:95 app/views/feedback.php:42 app/views/logs.php:54 app/views/nacex_masivos.php:52
+#: app/views/nacex_unitario.php:52
+msgid "Nacex logo"
+msgstr "Logotipo Nacex"
+
+#: app/views/delivery_notes.php:102 app/views/nacex_masivos_search.php:194
+msgid "From"
+msgstr "Desde"
+
+#: app/views/delivery_notes.php:105 app/views/nacex_masivos_search.php:196
+msgid "To"
+msgstr "Hasta"
+
+#: app/views/delivery_notes.php:110 app/views/nacex_masivos_search.php:201
+msgid "Today"
+msgstr "Hoy"
+
+#: app/views/delivery_notes.php:112 app/views/nacex_masivos_search.php:203
+msgid "Yesterday"
+msgstr "Ayer"
+
+#: app/views/delivery_notes.php:114 app/views/nacex_masivos_search.php:205
+msgid "This week"
+msgstr "Esta semana"
+
+#: app/views/delivery_notes.php:116 app/views/nacex_masivos_search.php:207
+msgid "Last week"
+msgstr "Semana pasada"
+
+#: app/views/delivery_notes.php:118 app/views/nacex_masivos_search.php:209
+msgid "This month"
+msgstr "Este mes"
+
+#: app/views/delivery_notes.php:122
+msgid "Generate list"
+msgstr "Generar listado"
+
+#: app/views/delivery_notes.php:124
+msgid "Print list"
+msgstr "Imprimir listado"
+
+#: app/views/delivery_notes.php:134 app/views/delivery_notes.php:136
+msgid "Delivery notes list from"
+msgstr "Listado albaranes desde"
+
+#: app/views/delivery_notes.php:134
+msgid "to"
+msgstr "hasta"
+
+#: app/views/delivery_notes.php:138
+msgid "Delivery notes list to"
+msgstr "Listado albaranes hasta"
+
+#: app/views/delivery_notes.php:140
+msgid "Pending delivery notes list to process"
+msgstr "Listado de los albaranes pendientes de salida"
+
+#: app/views/delivery_notes.php:146
+msgid "No delivery notes found on date range"
+msgstr "No se encontraron albaranes para el rango de fechas seleccionado"
+
+#: app/views/delivery_notes.php:152
+msgid "Barcode"
+msgstr "C.B."
+
+#: app/views/delivery_notes.php:153 app/views/nacex_masivos_search.php:155 app/views/nacex_unitario_search.php:94
+msgid "Delivery Note"
+msgstr "Albarán"
+
+#: app/views/delivery_notes.php:154
+msgid "Recipient's name"
+msgstr "Nom. Destinatario"
+
+#: app/views/delivery_notes.php:155
+msgid "Delivery Region postcode"
+msgstr "Cp. Entrega Población"
+
+#: app/views/delivery_notes.php:160 app/views/nacex_international_generate_expedition.php:198
+#: app/views/nacex_shop_generate_expedition.php:205 app/views/nacex_standard_generate_expedition.php:211
+#: app/views/nacex_unitario_generate.php:208
+msgid "Packages"
+msgstr "Bultos"
+
+#: app/views/delivery_notes.php:161
+msgid "Kilos"
+msgstr "Kilos"
+
+#: app/views/delivery_notes.php:244
+msgid "Total Expeditions"
+msgstr "Total Expediciones"
+
+#: app/views/delivery_notes.php:245
+msgid "Total packages"
+msgstr "Total Bultos"
+
+#: app/views/delivery_notes.php:246
+msgid "Total Kilos"
+msgstr "Total Kilos"
+
+#: app/views/feedback.php:48
+msgid "Can we solve any doubts?"
+msgstr "¿Podemos resolver algunas dudas?"
+
+#: app/views/feedback.php:54
+msgid "Download user guide"
+msgstr "Descargar el manual de usuario"
+
+#: app/views/feedback.php:63
+msgid "No sent emails"
+msgstr "Correos no enviados"
+
+#: app/views/feedback.php:76
+msgid "Download file"
+msgstr "Descargar archivo"
+
+#: app/views/feedback.php:81
+msgid "Delete file"
+msgstr "Eliminar archivo"
+
+#: app/views/feedback.php:96
+msgid "Tell us what can we do for you"
+msgstr "Dinos qué podemos hacer por ti"
+
+#: app/views/feedback.php:100
+msgid "Choose your consultation type"
+msgstr "Elige tu tipo de consulta"
+
+#: app/views/feedback.php:109
+msgid "Fill in the following fields"
+msgstr "Rellena los siguientes campos"
+
+#: app/views/feedback.php:110
+msgid "Full name"
+msgstr "Nombre y apellidos"
+
+#: app/views/feedback.php:112
+msgid "Company"
+msgstr "Empresa"
+
+#: app/views/feedback.php:115
+msgid "Message"
+msgstr "Consulta"
+
+#: app/views/feedback.php:120
+msgid "I want to receive a copy in my e-mail"
+msgstr "Quiero recibir una copia de la consulta enviada a mi email"
+
+#: app/views/feedback.php:121
+msgid ""
+"It is possible that the e-mail has some additional personal data of you in order to ease a more detailed and individualized consultation."
+msgstr ""
+"Puede que el correo tenga algunos datos personales suyos adicionales para facilitar una información más detallada e individualizada de "
+"la consulta."
+
+#: app/views/feedback.php:126
+msgid "I agree with <a href=\"http://www.nacex.es/irPolitica.do\" target=\"_blank\">privacy policy</a>"
+msgstr "Acepto la <a href=\"http://www.nacex.es/irPolitica.do\" target=\"_blank\">política de privacidad</a>"
+
+#: app/views/feedback.php:130
+msgid "Send message"
+msgstr "Enviar mensaje"
+
+#: app/views/feedback.php:136
+msgid "Message sent successfully"
+msgstr "Mensaje enviado con éxito"
+
+#: app/views/logs.php:22
+msgid "Nacex Logs"
+msgstr "Logs de Nacex"
+
+#: app/views/logs.php:59
+msgid "See Nacex logs"
+msgstr "Ver logs Nacex"
+
+#: app/views/logs.php:67
+msgid "Remove all"
+msgstr "Eliminar Todo"
+
+#: app/views/logs_event_handlers.php:26
+msgid "Are you sure you want to delete the file"
+msgstr "¿Está seguro que quiere borrar el archivo"
+
+#: app/views/logs_event_handlers.php:38
+msgid "File"
+msgstr "Archivo"
+
+#: app/views/logs_event_handlers.php:38
+msgid "deteted successfully"
+msgstr "borrado satisfactoriamente"
+
+#: app/views/logs_event_handlers.php:48
+msgid "Are you sure you want to delete all log files?"
+msgstr "¿Está seguro que quiere borrar todos los ficheros?"
+
+#: app/views/logs_event_handlers.php:59
+msgid "Files removed successfully"
+msgstr "Archivos borrados satisfactoriamente"
+
+#: app/views/nacex_international_generate_expedition.php:35 app/views/nacex_shop_generate_expedition.php:37
+#: app/views/nacex_standard_generate_expedition.php:34
+msgid "Generate Nacex Expeditions"
+msgstr "Generar expediciones Nacex"
+
+#: app/views/nacex_international_generate_expedition.php:163 app/views/nacex_masivos_generate.php:153
+#: app/views/nacex_shop_generate_expedition.php:159 app/views/nacex_standard_generate_expedition.php:160
+#: app/views/nacex_unitario_generate.php:152
+msgid "Agency/Customer"
+msgstr "Agencia/Cliente"
+
+#: app/views/nacex_international_generate_expedition.php:208 app/views/nacex_masivos_generate.php:175
+#: app/views/nacex_shop_generate_expedition.php:215 app/views/nacex_standard_generate_expedition.php:221
+#: app/views/nacex_unitario_generate.php:254
+msgid "Expedition date"
+msgstr "Fecha expedición"
+
+#: app/views/nacex_international_generate_expedition.php:215 app/views/nacex_masivos_generate.php:547
+#: app/views/nacex_masivos_generate.php:609 app/views/nacex_standard_generate_expedition.php:228 app/views/nacex_unitario_generate.php:595
+#: app/views/nacex_unitario_generate.php:657
+msgid "Shipment content"
+msgstr "Contenido del envío"
+
+#: app/views/nacex_international_generate_expedition.php:231 app/views/nacex_masivos_generate.php:561
+#: app/views/nacex_unitario_generate.php:609
+msgid "Content description"
+msgstr "Descripción del contenido"
+
+#: app/views/nacex_international_generate_expedition.php:244 app/views/nacex_masivos_generate.php:571
+#: app/views/nacex_standard_generate_expedition.php:245 app/views/nacex_unitario_generate.php:619
+msgid "Declared amount"
+msgstr "Importe declarado"
+
+#: app/views/nacex_international_generate_expedition.php:251 app/views/nacex_masivos_generate.php:216
+#: app/views/nacex_shop_generate_expedition.php:247 app/views/nacex_standard_generate_expedition.php:279
+#: app/views/nacex_unitario_generate.php:262
+msgid "Charges"
+msgstr "Portes"
+
+#: app/views/nacex_international_generate_expedition.php:262 app/views/nacex_masivos_generate.php:284
+#: app/views/nacex_shop_generate_expedition.php:266 app/views/nacex_standard_generate_expedition.php:296
+#: app/views/nacex_unitario_generate.php:332
+msgid "Shipment"
+msgstr "Envío"
+
+#: app/views/nacex_international_generate_expedition.php:276 app/views/nacex_masivos_generate.php:421
+#: app/views/nacex_shop_generate_expedition.php:298 app/views/nacex_standard_generate_expedition.php:328
+#: app/views/nacex_unitario_generate.php:469
+msgid "Insurance"
+msgstr "Seguro"
+
+#: app/views/nacex_international_generate_expedition.php:303 app/views/nacex_masivos_generate.php:447
+#: app/views/nacex_shop_generate_expedition.php:324 app/views/nacex_standard_generate_expedition.php:354
+#: app/views/nacex_unitario_generate.php:495
+msgid "Insured amount"
+msgstr "Importe asegurado"
+
+#: app/views/nacex_international_generate_expedition.php:311 app/views/nacex_masivos_generate.php:458
+#: app/views/nacex_shop_generate_expedition.php:331 app/views/nacex_standard_generate_expedition.php:361
+#: app/views/nacex_unitario_generate.php:506
+msgid "Prealert"
+msgstr "Prealerta"
+
+#: app/views/nacex_international_generate_expedition.php:341 app/views/nacex_masivos_generate.php:495
+#: app/views/nacex_shop_generate_expedition.php:361 app/views/nacex_standard_generate_expedition.php:391
+#: app/views/nacex_unitario_generate.php:543
+msgid "Prealert mode"
+msgstr "Modo Prealerta"
+
+#: app/views/nacex_international_generate_expedition.php:380 app/views/nacex_masivos_generate.php:541
+#: app/views/nacex_standard_generate_expedition.php:430 app/views/nacex_unitario_generate.php:589
+msgid "Prealert message"
+msgstr "Mensaje de prealerta"
+
+#: app/views/nacex_international_generate_expedition.php:386 app/views/nacex_shop_generate_expedition.php:374
+#: app/views/nacex_standard_generate_expedition.php:437
+msgid "For the attention of"
+msgstr "A la atención de"
+
+#: app/views/nacex_international_generate_expedition.php:397 app/views/nacex_shop_generate_expedition.php:385
+#: app/views/nacex_standard_generate_expedition.php:448 app/views/nacex_unitario_generate.php:629
+msgid "Delivery observations"
+msgstr "Observaciones de entrega"
+
+#: app/views/nacex_international_generate_expedition.php:404 app/views/nacex_shop_generate_expedition.php:392
+#: app/views/nacex_standard_generate_expedition.php:455
+msgid "Additional shipping instructions"
+msgstr "Instrucciones adicionales del envío"
+
+#: app/views/nacex_international_generate_expedition.php:427 app/views/nacex_shop_generate_expedition.php:413
+#: app/views/nacex_standard_generate_expedition.php:477
+msgid "There is a problem with Nacex Web Service connection and some functionality may be affected."
+msgstr "Hay un problema con la conexión al Web Service de Nacex y algunas funcionalidades pueden verse afectadas."
+
+#: app/views/nacex_international_generate_expedition.php:429 app/views/nacex_shop_generate_expedition.php:415
+#: app/views/nacex_standard_generate_expedition.php:479
+msgid "Please, wait few minutes until connextion will be restored. We apologize for the inconvenients"
+msgstr "Por favor, espera unos momentos hasta que se restablezca la conexión. Nos disculpamos por estos inconvenientes"
+
+#: app/views/nacex_masivos.php:25 app/views/nacex_masivos_generate.php:130 app/views/nacex_masivos_search.php:58
+msgid "Mass generation of shipments"
+msgstr "Generación masiva de envíos"
+
+#: app/views/nacex_masivos_generate.php:140 app/views/nacex_unitario_generate.php:139
+msgid "Expedition parameters"
+msgstr "Parámetros expedición"
+
+#: app/views/nacex_masivos_generate.php:142 app/views/nacex_unitario_generate.php:141
+msgid "You must fill in the following fields in order to generate the expeditions properly"
+msgstr "Debe informar de los siguientes parámetros para un correcto traspaso de las expediciones"
+
+#: app/views/nacex_masivos_generate.php:144 app/views/nacex_unitario_generate.php:143
+msgid "These parameters will be applied automatically to all expeditions to generate"
+msgstr "Estos parámetros serán aplicados de forma automática a todas las expediciones que se desee traspasar"
+
+#: app/views/nacex_masivos_generate.php:164 app/views/nacex_shop_generate_expedition.php:176
+#: app/views/nacex_standard_generate_expedition.php:177 app/views/nacex_unitario_generate.php:163
+msgid "Department"
+msgstr "Departamento"
+
+#: app/views/nacex_masivos_generate.php:250 app/views/nacex_shop_generate_expedition.php:222
+#: app/views/nacex_standard_generate_expedition.php:252 app/views/nacex_unitario_generate.php:297
+msgid "Refund"
+msgstr "Reembolso"
+
+#: app/views/nacex_masivos_generate.php:599 app/views/nacex_unitario_generate.php:647
+msgid "INTERNATIONAL"
+msgstr "INTERNACIONAL"
+
+#: app/views/nacex_masivos_generate.php:603 app/views/nacex_unitario_generate.php:651
+msgid "Order information will be used as declared value for shipment"
+msgstr "Se utilizará la información del pedido como valor declarado para el envío"
+
+#: app/views/nacex_masivos_search.php:155 app/views/nacex_masivos_search.php:168 app/views/nacex_unitario_search.php:94
+#: app/views/nacex_unitario_search.php:107
+msgid "Exp. code"
+msgstr "Cod. Expedición"
+
+#: app/views/nacex_masivos_search.php:155 app/views/nacex_unitario_search.php:94
+msgid "It has been printed"
+msgstr "Ha sido Impreso"
+
+#: app/views/nacex_masivos_search.php:162 app/views/nacex_unitario_search.php:101
+msgid "Total delivery notes sent to print"
+msgstr "Total albaranes enviados a imprimir"
+
+#: app/views/nacex_masivos_search.php:163 app/views/nacex_unitario_search.php:102 app/views/public/js/nacex_masivo_event_handlers.js:582
+#: app/views/public/js/nacex_unitario_event_handlers.js:519
+msgid "Total delivery notes with error"
+msgstr "Total albaranes con error"
+
+#: app/views/nacex_masivos_search.php:164 app/views/nacex_unitario_search.php:103
+msgid "Total delivery notes printed"
+msgstr "Total albaranes impresos"
+
+#: app/views/nacex_masivos_search.php:168 app/views/nacex_unitario_search.php:107
+msgid "Error connecting IONA to print delivery note"
+msgstr "Error conectando a IONA para imprimir el albarán"
+
+#: app/views/nacex_masivos_search.php:170 app/views/nacex_unitario_search.php:109
+msgid "Error"
+msgstr "Error"
+
+#: app/views/nacex_masivos_search.php:198 app/views/nacex_unitario_search.php:148
+msgid "Reprint labels"
+msgstr "Reimprimir etiquetas"
+
+#: app/views/nacex_masivos_search.php:213 app/views/public/js/nacex_masivo_event_handlers.js:119
+msgid "Order status"
+msgstr "Estado del pedido"
+
+#: app/views/nacex_masivos_search.php:215
+msgid "All"
+msgstr "Todos"
+
+#: app/views/nacex_masivos_search.php:226
+msgid "NacexShop"
+msgstr ""
+
+#: app/views/nacex_masivos_search.php:228
+msgid "Third-party"
+msgstr "Terceros"
+
+#: app/views/nacex_masivos_search.php:238 app/views/nacex_unitario_search.php:159
+msgid "Search"
+msgstr "Buscar"
+
+#: app/views/nacex_masivos_search.php:256 app/views/nacex_unitario_search.php:171
+msgid ""
+"There is a problem with Nacex Web Service connection and some functionality may be affected, as well as <strong>some expedition status</"
+"strong>. Please, wait few minutes until connextion will be restored. We apologize for the inconvenients"
+msgstr ""
+"Hay un problema con la conexión al Web Service de Nacex y algunas funcionalidades pueden verse afectadas. Por favor, espera unos "
+"momentos hasta que se restablezca la conexión. Nos disculpamos por estos inconvenientes"
+
+#: app/views/nacex_masivos_search.php:268 app/views/nacex_masivos_search.php:298 app/views/nacex_unitario_search.php:183
+#: app/views/nacex_unitario_search.php:214
+msgid "Print expeditions"
+msgstr "Imprimir expediciones"
+
+#: app/views/nacex_masivos_search.php:278 app/views/nacex_masivos_search.php:288 app/views/nacex_unitario_search.php:193
+#: app/views/nacex_unitario_search.php:203
+msgid "Create expeditions"
+msgstr "Crear expediciones"
+
+#: app/views/nacex_shop_list.php:16
+msgid "NacexShop delivery points"
+msgstr "Puntos de entrega NacexShop"
+
+#: app/views/nacex_shop_list.php:24
+msgid "Select point"
+msgstr "Seleccionar punto"
+
+#: app/views/nacex_shop_window.php:92
+msgid "Monday"
+msgstr "Lunes"
+
+#: app/views/nacex_shop_window.php:92 app/views/nacex_shop_window.php:93 app/views/nacex_shop_window.php:94
+#: app/views/nacex_shop_window.php:95 app/views/nacex_shop_window.php:96 app/views/nacex_shop_window.php:97
+#: app/views/nacex_shop_window.php:98
+msgid "closed"
+msgstr "cerrado"
+
+#: app/views/nacex_shop_window.php:93
+msgid "Tuesday"
+msgstr "Martes"
+
+#: app/views/nacex_shop_window.php:94
+msgid "Wednesday"
+msgstr "Miércoles"
+
+#: app/views/nacex_shop_window.php:95
+msgid "Thursday"
+msgstr "Jueves"
+
+#: app/views/nacex_shop_window.php:96
+msgid "Friday"
+msgstr "Viernes"
+
+#: app/views/nacex_shop_window.php:97
+msgid "Saturday"
+msgstr "Sábado"
+
+#: app/views/nacex_shop_window.php:98
+msgid "Sunday"
+msgstr "Domingo"
+
+#: app/views/nacex_unitario.php:57
+msgid "Unitary generation of shipments"
+msgstr "Generación unitaria de envíos"
+
+#: app/views/nacex_unitario_search.php:146
+msgid "Order number"
+msgstr "Número de pedido"
+
+#: app/views/rates.php:20
+msgid "Rates by zone and weight"
+msgstr "Tarifas por zona y peso"
+
+#: app/views/rates.php:22
+msgid "Return to Nacex module configuration"
+msgstr "Volver a la configuración módulo Nacex"
+
+#: app/views/rates.php:27
+msgid "No shipping zone exist. You can create one"
+msgstr "No existe ninguna zona de envio. Puede crear una"
+
+#: app/views/rates.php:28
+msgid "here"
+msgstr "aquí"
+
+#: app/views/rates_event_handlers.php:81
+msgid "Rate updated successfully!"
+msgstr "¡Tarifa actualizada correctamente!"
+
+#: app/views/rates_event_handlers.php:83
+msgid "No field modified"
+msgstr "Ningún campo modificado"
+
+#: app/views/rates_event_handlers.php:86 app/views/rates_nacex.php:59
+msgid "Error creating rate: already exists a rate with same zone and weight"
+msgstr "Error al crear la tarifa: Ya existe una tarifa con esa zona y peso"
+
+#: app/views/rates_event_handlers.php:92 app/views/rates_nacex.php:65
+msgid "Error creating rate: weight cannot be equal 0"
+msgstr "Error al crear la tarifa: El peso no puede ser igual a 0"
+
+#: app/views/rates_event_handlers.php:113
+msgid "Rate removed successfully"
+msgstr "Tarifa eliminada correctamente"
+
+#: app/views/rates_event_handlers.php:115
+msgid "Error deleting rate"
+msgstr "Error al eliminar tarifa"
+
+#: app/views/rates_event_handlers.php:179
+msgid "Update"
+msgstr "Actualizar"
+
+#: app/views/rates_event_handlers.php:195 app/views/rates_nacex.php:163
+msgid "Add"
+msgstr "Añadir"
+
+#: app/views/rates_nacex.php:57
+msgid "Rate created successfully!"
+msgstr "¡Tarifa creada con éxito!"
+
+#: app/views/rates_nacex.php:114
+msgid "Result per line"
+msgstr "Resultado por linea"
+
+#: app/views/rates_nacex.php:119 app/views/rates_nacex.php:125 app/views/rates_nacex.php:131 app/views/rates_nacex.php:137
+msgid "Error in"
+msgstr "Error en la"
+
+#: app/views/rates_nacex.php:119
+msgid "wrong Nacex zone"
+msgstr "zona Nacex incorrecta"
+
+#: app/views/rates_nacex.php:125
+msgid "wrong Nacex service"
+msgstr "servicio Nacex incorrecto"
+
+#: app/views/rates_nacex.php:131
+msgid "weight value is not numeric"
+msgstr "el valor del peso no es numérico"
+
+#: app/views/rates_nacex.php:137
+msgid "amount value is not numeric"
+msgstr "el valor del importe no es numérico"
+
+#: app/views/rates_nacex.php:143
+msgid "Inserted successfully"
+msgstr "Insertada correctamente"
+
+#: app/views/rates_nacex.php:148
+msgid "Total results"
+msgstr "Resultados totales"
+
+#: app/views/rates_nacex.php:150
+msgid "OK LINES"
+msgstr "LíNEAS OK"
+
+#: app/views/rates_nacex.php:153
+msgid "ERROR LINES"
+msgstr "LíNEAS CON ERROR"
+
+#: app/views/rates_nacex.php:161
+msgid "Nacex services"
+msgstr "Servicios Nacex"
+
+#: app/views/public/js/config_form_validation.js:7
+msgid "No blank spaces allowed"
+msgstr "No se admiten espacios"
+
+#: app/views/public/js/config_form_validation.js:23
+msgid "Wrong zip code"
+msgstr "Código postal inválido"
+
+#: app/views/public/js/config_form_validation.js:42
+msgid "Is not one of the selected"
+msgstr "No es uno de los seleccionados"
+
+#: app/views/public/js/config_form_validation.js:58
+msgid "You must select at least one service Nacex standard or NacexShop"
+msgstr "Debe seleccionar al menos un servicio Nacex Estándar o NacexShop"
+
+#: app/views/public/js/config_form_validation.js:67
+msgid "Username must be made up by alphanumeric characters or valid email address"
+msgstr "El nombre de usuario debe estar compuesto por caracteres alfanuméricos o por una dirección de correo electrónico válida"
+
+#: app/views/public/js/config_form_validation.js:177
+msgid "Wrong Agency/Customer id/s"
+msgstr "Identificador/es Agencia/Cliente inválidos"
+
+#: app/views/public/js/config_form_validation.js:180
+msgid "Wrong departments id/s"
+msgstr "Identificador/es Departamentos inválidos"
+
+#: app/views/public/js/delivery_notes_event_handlers.js:8
+msgid "Nacex list"
+msgstr "Listado Nacex"
+
+#: app/views/public/js/delivery_notes_event_handlers.js:17 app/views/public/js/nacex_masivo_event_handlers.js:593
+msgid "Insert a valid date"
+msgstr "Ponga una fecha válida"
+
+#: app/views/public/js/nacex_international_generate_expedition_event_handlers.js:43
+#: app/views/public/js/nacex_shop_generate_expedition_event_handlers.js:30
+#: app/views/public/js/nacex_standard_generate_expedition_event_handlers.js:40
+msgid "Observations field must not exceed 76 chars. Please, modify the value"
+msgstr "El campo observaciones no debe de exceder de 76 caracteres, por favor modifica el campo"
+
+#: app/views/public/js/nacex_international_generate_expedition_event_handlers.js:135 app/views/public/js/Nacex_MiscLibrary.js:153
+msgid "Shipment content field cannot be NONE"
+msgstr "El campo contenido del envío no puede ser NONE"
+
+#: app/views/public/js/nacex_international_generate_expedition_event_handlers.js:157 app/views/public/js/Nacex_MiscLibrary.js:175
+msgid "Content description field is mandatory"
+msgstr "El campo descripción de contenido es obligatorio"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:121 app/views/public/js/nacex_unitario_event_handlers.js:114
+msgid "Delivery note number"
+msgstr "Número de albarán"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:226 app/views/public/js/nacex_unitario_event_handlers.js:203
+msgid "Generate pending"
+msgstr "Pendiente de generar"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:233 app/views/public/js/nacex_unitario_event_handlers.js:206
+msgid "Go to order"
+msgstr "Ir al pedido"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:302 app/views/public/js/nacex_unitario_event_handlers.js:267
+msgid "No expedition selected to create"
+msgstr "Ninguna expedición seleccionada para crear"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:314 app/views/public/js/nacex_masivo_event_handlers.js:323
+#: app/views/public/js/nacex_masivo_event_handlers.js:332 app/views/public/js/nacex_unitario_event_handlers.js:278
+#: app/views/public/js/nacex_unitario_event_handlers.js:287 app/views/public/js/nacex_unitario_event_handlers.js:296
+msgid "No service type selected"
+msgstr "No ha seleccionado el tipo de servicio"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:533 app/views/public/js/nacex_unitario_event_handlers.js:488
+msgid "Order Cannot be processed"
+msgstr "No se puede procesar el pedido"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:533 app/views/public/js/nacex_unitario_event_handlers.js:488
+msgid "ERROR description"
+msgstr "Descripción del ERROR"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:544 app/views/public/js/nacex_unitario_event_handlers.js:501
+msgid "The order"
+msgstr "El pedido"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:544 app/views/public/js/nacex_unitario_event_handlers.js:501
+msgid "it has been created successfully with delivery note number"
+msgstr "se ha creado correctamente con el número de albarán"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:581 app/views/public/js/nacex_unitario_event_handlers.js:518
+msgid "Total Delivery notes to create"
+msgstr "Total albaranes enviados a crear"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:583 app/views/public/js/nacex_unitario_event_handlers.js:520
+msgid "Total Delivery notes created"
+msgstr "Total albaranes creados"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:609
+msgid "You have to choose at least one service type in order to show you the related orders"
+msgstr "Tiene que seleccionar el menos un tipo de servicio para poder mostrarle los pedidos asociados"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:643
+msgid "You cannot choose more than one service at a time"
+msgstr "No puede seleccionar más de un tipo de servicio a la vez"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:280
+msgid "Shipments to reprint"
+msgstr "Envíos a Reimprimir"
+
+#: app/views/public/js/nacex_masivo_event_handlers.js:285
+msgid "Shipments to generate"
+msgstr "Envíos a Generar"
+
+#: app/views/public/js/Nacex_MiscLibrary.js:106
+msgid "No expedition selected to print"
+msgstr "Ninguna expedición seleccionada para imprimir"
+
+#: app/views/public/js/config_form_validation.js:60
+msgid "Invalid characters"
+msgstr "Caracteres inválidos"
+
+#: app/utils/constants_holder.php:120 app/utils/constants_holder.php:121
+msgid "No insurance"
+msgstr "Sin seguro"
+
+#: app/utils/constants_holder.php:122 app/utils/constants_holder.php:123
+msgid "General insurance"
+msgstr "Seguro general"
+
+#: app/utils/constants_holder.php:124 app/utils/constants_holder.php:125
+msgid "Jewelry"
+msgstr "Joyería"
+
+#: app/utils/constants_holder.php:126 app/utils/constants_holder.php:127
+msgid "Telephony"
+msgstr "Telefonía"
+
+#: app/utils/constants_holder.php:128 app/utils/constants_holder.php:129
+msgid "Various"
+msgstr "Varios"
+
+#: app/utils/constants_holder.php:130 app/utils/constants_holder.php:131
+msgid "Weapons"
+msgstr "Armas"
+
+#: nacex.php:422
+msgid "Zones installed and initialized successfully!"
+msgstr "¡Zonas instaladas e inicializadas correctamente!"
+
+#: app/controllers/nacex_web_service.php:300
+msgid "Error obtaining Nacex Webservice response"
+msgstr "Error obteniendo respuesta del Webservice de Nacex"
+
+#: app/controllers/nacex_web_service.php:289
+msgid "Successful Webservice connection"
+msgstr "Conexión con Webservice correcta"
+
+#: app/controllers/nacex_web_service.php:296
+msgid "Webservice error"
+msgstr "Error de Webservice"
+
+#: app/views/configuration.php:1172
+msgid "Leave blank for Nacex corporate color"
+msgstr "Dejar en blanco para color corporativo de Nacex"
+
+#: app/views/configuration.php:1168
+msgid "Service description color"
+msgstr "Color de la descripción de servicio"
+
+#: app/views/configuration.php:1146
+msgid "Nacex logo's pack"
+msgstr "Pack de logos Nacex"
+
+#: app/views/configuration.php:290
+msgid "You must select an origin country"
+msgstr "Tienes que seleccionar un país de origen"
+
+#: app/views/configuration.php:1224
+msgid "Show carrier description"
+msgstr "Mostrar descripción de transportistas"
+
+#: app/views/configuration.php:464
+msgid "Expeditions cron background syncro?"
+msgstr "¿Sincronizaciones en segundo plano con cron?"
+
+#: app/views/configuration.php:482
+msgid "It will sync every 4 hours by default"
+msgstr "Se ejecutará cada 4 horas por defecto"

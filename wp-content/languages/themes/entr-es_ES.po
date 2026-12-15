@@ -1,0 +1,207 @@
+# Translation of Themes - Entr in Spanish (Spain)
+# This file is distributed under the same license as the Themes - Entr package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2023-09-08 21:02+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: Loco https://localise.biz/\n"
+"Language: es_ES\n"
+"Project-Id-Version: Themes - Entr\n"
+"Language-Team: Español"
+
+#: lib/extra.php:266
+msgid "About The Author"
+msgstr "Sobre el autor"
+
+#: lib/customizer-recommend.php:26
+#: lib/customizer/install/class-plugin-install-helper.php:59
+#: lib/customizer/install/class-plugin-install-helper.php:75
+#: lib/entr-dashboard.php:126 lib/entr-plugin-install.php:40
+msgid "Activate"
+msgstr "Activar"
+
+#: lib/entr-dashboard.php:126 lib/entr-plugin-install.php:29
+msgid "Activated"
+msgstr "Activado"
+
+#: lib/customizer/install/class-plugin-install-helper.php:110
+#: lib/customizer/notice/class-customizer-notice.php:144
+msgid "Activating"
+msgstr "Activando"
+
+#: lib/wp_bootstrap_navwalker.php:366
+msgid "Add a menu"
+msgstr "Añade un menú"
+
+#: lib/extra.php:217
+msgid "By"
+msgstr "Por"
+
+#: lib/woocommerce.php:6
+msgid "Cart"
+msgstr "Carro"
+
+#: lib/extra.php:492
+msgid "Category"
+msgstr "Categoría"
+
+#: lib/extra.php:243
+msgid "Comment on "
+msgstr "Comentario sobre "
+
+#: comments.php:47
+msgid "Comments are closed."
+msgstr "Los comentarios están cerrados."
+
+#: comments.php:22
+#, php-format
+msgctxt "comments title"
+msgid "%1$s thought on &ldquo;%2$s&rdquo;"
+msgid_plural "%1$s thoughts on &ldquo;%2$s&rdquo;"
+msgstr[0] "%1$s comentario sobe &ldquo;%2$s&rdquo;"
+msgstr[1] "%1$s comentarios sobre &ldquo;%2$s&rdquo;"
+
+#: comments.php:19
+#, php-format
+msgctxt "comments title"
+msgid "One thought on &ldquo;%s&rdquo;"
+msgstr "Un comentario sobre &ldquo;%s&rdquo;"
+
+#: lib/woocommerce.php:114
+msgid "Compare"
+msgstr "Comparar"
+
+#: functions.php:388
+msgid "Footer Section"
+msgstr "Sección de pie de página"
+
+#: lib/entr-dashboard.php:83
+#, php-format
+msgid "Get started with %s"
+msgstr "Empieza con %s"
+
+#: lib/entr-dashboard.php:126
+msgid "Install"
+msgstr "Instalar"
+
+#: lib/customizer-recommend.php:25 lib/entr-plugin-install.php:55
+msgid "Install now"
+msgstr "Instalar ahora"
+
+#: 404.php:7
+msgid "It looks like nothing was found at this location. Maybe try a search?"
+msgstr ""
+"Parece que no hay nada en esta dirección. ¿Quieres probar con una búsqueda?"
+
+#: content-none.php:19
+msgid ""
+"It seems we can&rsquo;t find what you&rsquo;re looking for. Perhaps "
+"searching can help."
+msgstr ""
+"Parece que no podemos encontrar lo que estamos buscando. Tal vez otra "
+"búsqueda pueda ayudar."
+
+#: lib/entr-plugin-install.php:75
+msgid "Learn more"
+msgstr "Aprende más"
+
+#: functions.php:24
+msgid "Main Menu"
+msgstr "Menú principal"
+
+#: lib/woocommerce.php:76
+msgid "My Account"
+msgstr "Mi cuenta"
+
+#: lib/extra.php:381
+msgid "Next"
+msgstr "Siguiente"
+
+#: lib/extra.php:381
+msgid "Next Post"
+msgstr "Siguiente entrada"
+
+#: content-none.php:3
+msgid "Nothing Found"
+msgstr "No se ha encontrado nada"
+
+#: 404.php:5
+msgid "Nothing here"
+msgstr "No hay nada aquí"
+
+#: lib/extra.php:240
+msgid "Off"
+msgstr "Desactivado"
+
+#: lib/extra.php:380
+msgid "Previous"
+msgstr "Anterior"
+
+#: lib/extra.php:380
+msgid "Previous Post"
+msgstr "Entrada anterior"
+
+#: content-none.php:9
+#, php-format
+msgid ""
+"Ready to publish your first post? <a href=\"%1$s\">Get started here</a>."
+msgstr ""
+"¿Listo para publicar tu primera entrada? <a href=\"%1$s\">Empieza aquí</a>."
+
+#: search.php:7
+#, php-format
+msgid "Results for \"%s\""
+msgstr "Resultados de buscar «%s»"
+
+#: functions.php:378
+msgid "Sidebar"
+msgstr "Barra lateral"
+
+#: functions.php:421
+msgid "Skip to the content"
+msgstr "Saltar al contenido"
+
+#: content-none.php:14
+msgid ""
+"Sorry, but nothing matched your search terms. Please try again with some "
+"different keywords."
+msgstr ""
+"Lo siento, pero nada coincide con tus términos de búsqueda. Por favor, "
+"prueba de nuevo con palabras diferentes."
+
+#: lib/extra.php:496
+msgid "Tags"
+msgstr "Etiquetas"
+
+#: lib/customizer-recommend.php:24 lib/entr-dashboard.php:70
+#: lib/entr-dashboard.php:117
+#, php-format
+msgid "Thank you for installing %s."
+msgstr "Gracias por instalar %s."
+
+#: lib/extra.php:540
+msgctxt "Theme author"
+msgid "EnvoThemes"
+msgstr "EnvoThemes"
+
+#: lib/extra.php:540
+#, php-format
+msgid "Theme by %1$s"
+msgstr "Tema de %1$s"
+
+#: lib/customizer-recommend.php:20 lib/entr-dashboard.php:76
+#: lib/entr-dashboard.php:123
+#, php-format
+msgid ""
+"To take full advantage of all the features this theme has to offer, please "
+"install and activate the %s plugin."
+msgstr ""
+"Si quieres aprovechar todas las ventajas de las funcionalidades que este "
+"tema ofrece, por favor instala y activa el plugin %s."
+
+#: lib/woocommerce.php:95
+msgid "Wishlist"
+msgstr "Lista de deseos"

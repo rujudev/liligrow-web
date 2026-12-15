@@ -1,0 +1,3 @@
+<?php
+return ['project-id-version'=>'Entr','pot-creation-date'=>'2023-10-13 14:04+0200','po-revision-date'=>'2024-12-19 13:28+0000','last-translator'=>'','language-team'=>'Español','language'=>'es_ES','mime-version'=>'1.0','content-type'=>'text/plain; charset=UTF-8','content-transfer-encoding'=>'8bit','x-generator'=>'Loco https://localise.biz/','x-poedit-basepath'=>'..','x-poedit-sourcecharset'=>'UTF-8','x-poedit-keywordslist'=>'__;_e;_n:1,2;_x:1,2c;_ex:1,2c;_nx:4c,1,2;esc_attr__;esc_attr_e;esc_attr_x:1,2c;esc_html__;esc_html_e;esc_html_x:1,2c;_n_noop:1,2;_nx_noop:3c,1,2;__ngettext_noop:1,2','plural-forms'=>'nplurals=2; plural=n != 1;','x-poedit-searchpath-0'=>'.
+','report-msgid-bugs-to'=>'','x-loco-version'=>'2.6.14; wp-6.7.1','messages'=>[]];

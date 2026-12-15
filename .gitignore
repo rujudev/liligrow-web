@@ -1,14 +1,67 @@
-/vendor
-*-old
-plugins
-*-plugins
-settings
-smush-*
-updraft
-upgrade-*
-upgrade
-uploads
-languages
-w3tc-*
-entr
-twenty*
+# ── Configuración por entorno (credenciales) ──
+wp-config.php
+.htaccess
+.user.ini
+php.ini
+.env
+.env.*
+.htaccess
+.htaccess.*
+
+# ── Contenido subido por usuarios (vive en el servidor) ──
+wp-content/uploads/
+
+# ── Caché y archivos generados ──
+wp-content/cache/
+wp-content/upgrade/
+wp-content/upgrade-temp-backup/
+wp-content/advanced-cache.php
+wp-content/object-cache.php
+wp-content/wp-cache-config.php
+wp-content/et-cache/
+wp-content/litespeed/
+
+# ── Backups de plugins ──
+wp-content/ai1wm-backups/
+wp-content/updraft/
+wp-content/backups-dup-lite/
+wp-content/backup-db/
+*.sql
+*.sql.gz
+*.zip
+*.tar.gz
+
+# Backups (pueden contener la base de datos completa)
+wp-content/wpvividbackups/
+wp-content/wpvivid_staging/
+wp-content/themes/*_backup/
+
+# Configuración de caché / optimización (depende del entorno)
+wp-content/w3tc-config/
+wp-content/wp-rocket-config/
+
+# Imágenes generadas a partir de uploads
+wp-content/smush-webp/
+
+# Composer
+composer.phar
+
+# ── Logs ──
+*.log
+wp-content/debug.log
+wp-content/wflogs/
+
+# ── Dependencias / builds (si tu tema usa npm o composer) ──
+node_modules/
+vendor/
+
+# ── Sistema y editores ──
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# ── Otros ──
+backups/
+.tmb
+.well-known

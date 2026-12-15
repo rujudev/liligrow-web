@@ -1,0 +1,28 @@
+.ncx_masivos_filtros_form_row {
+    vertical-align: top;
+    padding: 0 10px;
+}
+
+#ncx_masivos_filtros_form_table {
+    width: 100%;
+}
+
+#ncx_masivos_container {
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+#ncx_masivos_filtros_buttons_container {
+    margin-top: 15px;
+}
+
+#ncx_masivos_title_table {
+    width: 100%;
+}
+
+.ncx_masivos_form_container {
+    background: #fff;
+    border: 1px solid black;
+    border-color: #e5e5e5;
+    padding: 15px;
+}

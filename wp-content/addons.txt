@@ -1,0 +1,432 @@
+Array
+(
+    [headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+        (
+            [data:protected] => Array
+                (
+                    [date] => Fri, 13 Dec 2024 12:41:49 GMT
+                    [content-type] => application/json; charset=utf-8
+                    [content-length] => 613
+                    [expires] => Thu, 19 Nov 1981 08:52:00 GMT
+                    [cache-control] => no-store, no-cache, must-revalidate
+                    [pragma] => no-cache
+                    [set-cookie] => APPID=5112qkd734kks6f8ld81ahv1rs; expires=Sun, 26 Nov 2079 03:23:38 GMT; Max-Age=1734100909; path=/; HttpOnly
+                    [vary] => Authorization,Accept-Encoding
+                    [content-encoding] => gzip
+                    [cf-cache-status] => DYNAMIC
+                    [report-to] => {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=7P9%2BR288QRftwaIIzdQOeN7uU9OkjJyMxiW1jErVtP9XRYhgkpocjaw4PSR7Zdj%2F8plM%2FWt%2F%2FFrhSrA%2FP7YcM5w6eGGJ1TPlGIrBdYP0EKUqFf2KKM%2FdZ%2F7BPr2GJwhi2MbI"}],"group":"cf-nel","max_age":604800}
+                    [nel] => {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+                    [server] => cloudflare
+                    [cf-ray] => 8f1607d3d844d9d6-FRA
+                    [alt-svc] => h3=":443"; ma=86400
+                    [server-timing] => cfL4;desc="?proto=TCP&rtt=6487&min_rtt=6477&rtt_var=1839&sent=4&recv=7&lost=0&retrans=0&sent_bytes=2837&recv_bytes=878&delivery_rate=443899&cwnd=251&unsent_bytes=0&cid=86a81440c25bd3bb&ts=505&x=0"
+                )
+
+        )
+
+    [body] => {"addons":[{"title":"Mini Cart Drawer","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/5.jpg?v=1725880093","details":"This plugin adds a beautiful mini cart feature to your WooCommerce website, allowing easy customization to match your preferences. ","background_color":"","text_color":"","video_link":"https:\/\/www.youtube.com\/watch?v=S9E2lFztccI&list=PLYrwO-EqSMNtHoQ0I5dB9lIH1D9avntqA","lite_package":"woo-mini-cart-drawer\/woo-mini-cart-drawer.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/woo-mini-cart-drawer.latest-stable.zip","pro_dl_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce\/#pricing","pro_package":"woominicartpro\/woominicartpro.php","product_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce"},{"title":"Vite Coupon","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/13.jpg?v=1725880111","details":"Vite Coupon is a comprehensive coupon management system designed to simplify the creation, distribution, and tracking of discount coupons for online businesses.","background_color":"","text_color":"","video_link":"","lite_package":"vite-coupon\/vite-coupon.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/vite-coupon.1.0.2.zip","pro_dl_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/#pricing","pro_package":"vite-coupon-pro\/vite-coupon-pro.php","product_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/"}]}
+    [response] => Array
+        (
+            [code] => 200
+            [message] => OK
+        )
+
+    [cookies] => Array
+        (
+            [0] => WP_Http_Cookie Object
+                (
+                    [name] => APPID
+                    [value] => 5112qkd734kks6f8ld81ahv1rs
+                    [expires] => 3468194618
+                    [path] => /
+                    [domain] => addon.appsbd.com
+                    [port] => 
+                    [host_only] => 1
+                )
+
+        )
+
+    [filename] => 
+    [http_response] => WP_HTTP_Requests_Response Object
+        (
+            [data] => 
+            [headers] => 
+            [status] => 
+            [response:protected] => WpOrg\Requests\Response Object
+                (
+                    [body] => {"addons":[{"title":"Mini Cart Drawer","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/5.jpg?v=1725880093","details":"This plugin adds a beautiful mini cart feature to your WooCommerce website, allowing easy customization to match your preferences. ","background_color":"","text_color":"","video_link":"https:\/\/www.youtube.com\/watch?v=S9E2lFztccI&list=PLYrwO-EqSMNtHoQ0I5dB9lIH1D9avntqA","lite_package":"woo-mini-cart-drawer\/woo-mini-cart-drawer.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/woo-mini-cart-drawer.latest-stable.zip","pro_dl_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce\/#pricing","pro_package":"woominicartpro\/woominicartpro.php","product_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce"},{"title":"Vite Coupon","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/13.jpg?v=1725880111","details":"Vite Coupon is a comprehensive coupon management system designed to simplify the creation, distribution, and tracking of discount coupons for online businesses.","background_color":"","text_color":"","video_link":"","lite_package":"vite-coupon\/vite-coupon.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/vite-coupon.1.0.2.zip","pro_dl_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/#pricing","pro_package":"vite-coupon-pro\/vite-coupon-pro.php","product_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/"}]}
+                    [raw] => HTTP/1.1 200 OK
+Date: Fri, 13 Dec 2024 12:41:49 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 613
+Connection: close
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+pragma: no-cache
+Set-Cookie: APPID=5112qkd734kks6f8ld81ahv1rs; expires=Sun, 26 Nov 2079 03:23:38 GMT; Max-Age=1734100909; path=/; HttpOnly
+vary: Authorization,Accept-Encoding
+Content-Encoding: gzip
+CF-Cache-Status: DYNAMIC
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=7P9%2BR288QRftwaIIzdQOeN7uU9OkjJyMxiW1jErVtP9XRYhgkpocjaw4PSR7Zdj%2F8plM%2FWt%2F%2FFrhSrA%2FP7YcM5w6eGGJ1TPlGIrBdYP0EKUqFf2KKM%2FdZ%2F7BPr2GJwhi2MbI"}],"group":"cf-nel","max_age":604800}
+NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+Server: cloudflare
+CF-RAY: 8f1607d3d844d9d6-FRA
+alt-svc: h3=":443"; ma=86400
+server-timing: cfL4;desc="?proto=TCP&rtt=6487&min_rtt=6477&rtt_var=1839&sent=4&recv=7&lost=0&retrans=0&sent_bytes=2837&recv_bytes=878&delivery_rate=443899&cwnd=251&unsent_bytes=0&cid=86a81440c25bd3bb&ts=505&x=0"
+
+{"addons":[{"title":"Mini Cart Drawer","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/5.jpg?v=1725880093","details":"This plugin adds a beautiful mini cart feature to your WooCommerce website, allowing easy customization to match your preferences. ","background_color":"","text_color":"","video_link":"https:\/\/www.youtube.com\/watch?v=S9E2lFztccI&list=PLYrwO-EqSMNtHoQ0I5dB9lIH1D9avntqA","lite_package":"woo-mini-cart-drawer\/woo-mini-cart-drawer.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/woo-mini-cart-drawer.latest-stable.zip","pro_dl_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce\/#pricing","pro_package":"woominicartpro\/woominicartpro.php","product_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce"},{"title":"Vite Coupon","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/13.jpg?v=1725880111","details":"Vite Coupon is a comprehensive coupon management system designed to simplify the creation, distribution, and tracking of discount coupons for online businesses.","background_color":"","text_color":"","video_link":"","lite_package":"vite-coupon\/vite-coupon.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/vite-coupon.1.0.2.zip","pro_dl_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/#pricing","pro_package":"vite-coupon-pro\/vite-coupon-pro.php","product_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/"}]}
+                    [headers] => WpOrg\Requests\Response\Headers Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Array
+                                        (
+                                            [0] => Fri, 13 Dec 2024 12:41:49 GMT
+                                        )
+
+                                    [content-type] => Array
+                                        (
+                                            [0] => application/json; charset=utf-8
+                                        )
+
+                                    [content-length] => Array
+                                        (
+                                            [0] => 613
+                                        )
+
+                                    [expires] => Array
+                                        (
+                                            [0] => Thu, 19 Nov 1981 08:52:00 GMT
+                                        )
+
+                                    [cache-control] => Array
+                                        (
+                                            [0] => no-store, no-cache, must-revalidate
+                                        )
+
+                                    [pragma] => Array
+                                        (
+                                            [0] => no-cache
+                                        )
+
+                                    [set-cookie] => Array
+                                        (
+                                            [0] => APPID=5112qkd734kks6f8ld81ahv1rs; expires=Sun, 26 Nov 2079 03:23:38 GMT; Max-Age=1734100909; path=/; HttpOnly
+                                        )
+
+                                    [vary] => Array
+                                        (
+                                            [0] => Authorization,Accept-Encoding
+                                        )
+
+                                    [content-encoding] => Array
+                                        (
+                                            [0] => gzip
+                                        )
+
+                                    [cf-cache-status] => Array
+                                        (
+                                            [0] => DYNAMIC
+                                        )
+
+                                    [report-to] => Array
+                                        (
+                                            [0] => {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=7P9%2BR288QRftwaIIzdQOeN7uU9OkjJyMxiW1jErVtP9XRYhgkpocjaw4PSR7Zdj%2F8plM%2FWt%2F%2FFrhSrA%2FP7YcM5w6eGGJ1TPlGIrBdYP0EKUqFf2KKM%2FdZ%2F7BPr2GJwhi2MbI"}],"group":"cf-nel","max_age":604800}
+                                        )
+
+                                    [nel] => Array
+                                        (
+                                            [0] => {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+                                        )
+
+                                    [server] => Array
+                                        (
+                                            [0] => cloudflare
+                                        )
+
+                                    [cf-ray] => Array
+                                        (
+                                            [0] => 8f1607d3d844d9d6-FRA
+                                        )
+
+                                    [alt-svc] => Array
+                                        (
+                                            [0] => h3=":443"; ma=86400
+                                        )
+
+                                    [server-timing] => Array
+                                        (
+                                            [0] => cfL4;desc="?proto=TCP&rtt=6487&min_rtt=6477&rtt_var=1839&sent=4&recv=7&lost=0&retrans=0&sent_bytes=2837&recv_bytes=878&delivery_rate=443899&cwnd=251&unsent_bytes=0&cid=86a81440c25bd3bb&ts=505&x=0"
+                                        )
+
+                                )
+
+                        )
+
+                    [status_code] => 200
+                    [protocol_version] => 1.1
+                    [success] => 1
+                    [redirects] => 0
+                    [url] => https://addon.appsbd.com/addons/11?t=a
+                    [history] => Array
+                        (
+                        )
+
+                    [cookies] => WpOrg\Requests\Cookie\Jar Object
+                        (
+                            [cookies:protected] => Array
+                                (
+                                    [APPID] => WpOrg\Requests\Cookie Object
+                                        (
+                                            [name] => APPID
+                                            [value] => 5112qkd734kks6f8ld81ahv1rs
+                                            [attributes] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                                                (
+                                                    [data:protected] => Array
+                                                        (
+                                                            [expires] => 3468194618
+                                                            [max-age] => 3468194618
+                                                            [path] => /
+                                                            [httponly] => 1
+                                                            [domain] => addon.appsbd.com
+                                                        )
+
+                                                )
+
+                                            [flags] => Array
+                                                (
+                                                    [creation] => 1734093709
+                                                    [last-access] => 1734093709
+                                                    [persistent] => 
+                                                    [host-only] => 1
+                                                )
+
+                                            [reference_time] => 1734093709
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+            [filename:protected] => 
+        )
+
+)
+Array
+(
+    [headers] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+        (
+            [data:protected] => Array
+                (
+                    [date] => Fri, 13 Dec 2024 12:41:51 GMT
+                    [content-type] => application/json; charset=utf-8
+                    [content-length] => 613
+                    [expires] => Thu, 19 Nov 1981 08:52:00 GMT
+                    [cache-control] => no-store, no-cache, must-revalidate
+                    [pragma] => no-cache
+                    [set-cookie] => APPID=6lcbl2fg8vrcucj55deth60840; expires=Sun, 26 Nov 2079 03:23:42 GMT; Max-Age=1734100911; path=/; HttpOnly
+                    [vary] => Authorization,Accept-Encoding
+                    [content-encoding] => gzip
+                    [cf-cache-status] => DYNAMIC
+                    [report-to] => {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=Zn1NHYftL3Zzzu%2FJKA8OV3B91rQGF5hc43bX2siUfwjaNxUK2EMDuVYz9rMt8wMxdQDWGIOEOBhStTUJmbDEXIKSW%2BH88G4y5SJL81H0pGwb%2BStTCDHJzTasyOp0jLsfm3PM"}],"group":"cf-nel","max_age":604800}
+                    [nel] => {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+                    [server] => cloudflare
+                    [cf-ray] => 8f1607ddaec435f7-FRA
+                    [alt-svc] => h3=":443"; ma=86400
+                    [server-timing] => cfL4;desc="?proto=TCP&rtt=6337&min_rtt=6325&rtt_var=1793&sent=4&recv=7&lost=0&retrans=0&sent_bytes=2838&recv_bytes=878&delivery_rate=454203&cwnd=246&unsent_bytes=0&cid=d2edd113f797b8db&ts=504&x=0"
+                )
+
+        )
+
+    [body] => {"addons":[{"title":"Mini Cart Drawer","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/5.jpg?v=1725880093","details":"This plugin adds a beautiful mini cart feature to your WooCommerce website, allowing easy customization to match your preferences. ","background_color":"","text_color":"","video_link":"https:\/\/www.youtube.com\/watch?v=S9E2lFztccI&list=PLYrwO-EqSMNtHoQ0I5dB9lIH1D9avntqA","lite_package":"woo-mini-cart-drawer\/woo-mini-cart-drawer.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/woo-mini-cart-drawer.latest-stable.zip","pro_dl_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce\/#pricing","pro_package":"woominicartpro\/woominicartpro.php","product_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce"},{"title":"Vite Coupon","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/13.jpg?v=1725880111","details":"Vite Coupon is a comprehensive coupon management system designed to simplify the creation, distribution, and tracking of discount coupons for online businesses.","background_color":"","text_color":"","video_link":"","lite_package":"vite-coupon\/vite-coupon.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/vite-coupon.1.0.2.zip","pro_dl_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/#pricing","pro_package":"vite-coupon-pro\/vite-coupon-pro.php","product_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/"}]}
+    [response] => Array
+        (
+            [code] => 200
+            [message] => OK
+        )
+
+    [cookies] => Array
+        (
+            [0] => WP_Http_Cookie Object
+                (
+                    [name] => APPID
+                    [value] => 6lcbl2fg8vrcucj55deth60840
+                    [expires] => 3468194622
+                    [path] => /
+                    [domain] => addon.appsbd.com
+                    [port] => 
+                    [host_only] => 1
+                )
+
+        )
+
+    [filename] => 
+    [http_response] => WP_HTTP_Requests_Response Object
+        (
+            [data] => 
+            [headers] => 
+            [status] => 
+            [response:protected] => WpOrg\Requests\Response Object
+                (
+                    [body] => {"addons":[{"title":"Mini Cart Drawer","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/5.jpg?v=1725880093","details":"This plugin adds a beautiful mini cart feature to your WooCommerce website, allowing easy customization to match your preferences. ","background_color":"","text_color":"","video_link":"https:\/\/www.youtube.com\/watch?v=S9E2lFztccI&list=PLYrwO-EqSMNtHoQ0I5dB9lIH1D9avntqA","lite_package":"woo-mini-cart-drawer\/woo-mini-cart-drawer.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/woo-mini-cart-drawer.latest-stable.zip","pro_dl_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce\/#pricing","pro_package":"woominicartpro\/woominicartpro.php","product_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce"},{"title":"Vite Coupon","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/13.jpg?v=1725880111","details":"Vite Coupon is a comprehensive coupon management system designed to simplify the creation, distribution, and tracking of discount coupons for online businesses.","background_color":"","text_color":"","video_link":"","lite_package":"vite-coupon\/vite-coupon.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/vite-coupon.1.0.2.zip","pro_dl_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/#pricing","pro_package":"vite-coupon-pro\/vite-coupon-pro.php","product_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/"}]}
+                    [raw] => HTTP/1.1 200 OK
+Date: Fri, 13 Dec 2024 12:41:51 GMT
+Content-Type: application/json; charset=utf-8
+Content-Length: 613
+Connection: close
+expires: Thu, 19 Nov 1981 08:52:00 GMT
+Cache-Control: no-store, no-cache, must-revalidate
+pragma: no-cache
+Set-Cookie: APPID=6lcbl2fg8vrcucj55deth60840; expires=Sun, 26 Nov 2079 03:23:42 GMT; Max-Age=1734100911; path=/; HttpOnly
+vary: Authorization,Accept-Encoding
+Content-Encoding: gzip
+CF-Cache-Status: DYNAMIC
+Report-To: {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=Zn1NHYftL3Zzzu%2FJKA8OV3B91rQGF5hc43bX2siUfwjaNxUK2EMDuVYz9rMt8wMxdQDWGIOEOBhStTUJmbDEXIKSW%2BH88G4y5SJL81H0pGwb%2BStTCDHJzTasyOp0jLsfm3PM"}],"group":"cf-nel","max_age":604800}
+NEL: {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+Server: cloudflare
+CF-RAY: 8f1607ddaec435f7-FRA
+alt-svc: h3=":443"; ma=86400
+server-timing: cfL4;desc="?proto=TCP&rtt=6337&min_rtt=6325&rtt_var=1793&sent=4&recv=7&lost=0&retrans=0&sent_bytes=2838&recv_bytes=878&delivery_rate=454203&cwnd=246&unsent_bytes=0&cid=d2edd113f797b8db&ts=504&x=0"
+
+{"addons":[{"title":"Mini Cart Drawer","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/5.jpg?v=1725880093","details":"This plugin adds a beautiful mini cart feature to your WooCommerce website, allowing easy customization to match your preferences. ","background_color":"","text_color":"","video_link":"https:\/\/www.youtube.com\/watch?v=S9E2lFztccI&list=PLYrwO-EqSMNtHoQ0I5dB9lIH1D9avntqA","lite_package":"woo-mini-cart-drawer\/woo-mini-cart-drawer.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/woo-mini-cart-drawer.latest-stable.zip","pro_dl_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce\/#pricing","pro_package":"woominicartpro\/woominicartpro.php","product_link":"https:\/\/appsbd.com\/products\/mini-cart-drawer-for-woocommerce"},{"title":"Vite Coupon","plugin_slug":"","img_url":"https:\/\/addon.appsbd.com\/data\/products\/13.jpg?v=1725880111","details":"Vite Coupon is a comprehensive coupon management system designed to simplify the creation, distribution, and tracking of discount coupons for online businesses.","background_color":"","text_color":"","video_link":"","lite_package":"vite-coupon\/vite-coupon.php","lite_dl_link":"https:\/\/downloads.wordpress.org\/plugin\/vite-coupon.1.0.2.zip","pro_dl_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/#pricing","pro_package":"vite-coupon-pro\/vite-coupon-pro.php","product_link":"https:\/\/appsbd.com\/vite-coupon-management-system\/"}]}
+                    [headers] => WpOrg\Requests\Response\Headers Object
+                        (
+                            [data:protected] => Array
+                                (
+                                    [date] => Array
+                                        (
+                                            [0] => Fri, 13 Dec 2024 12:41:51 GMT
+                                        )
+
+                                    [content-type] => Array
+                                        (
+                                            [0] => application/json; charset=utf-8
+                                        )
+
+                                    [content-length] => Array
+                                        (
+                                            [0] => 613
+                                        )
+
+                                    [expires] => Array
+                                        (
+                                            [0] => Thu, 19 Nov 1981 08:52:00 GMT
+                                        )
+
+                                    [cache-control] => Array
+                                        (
+                                            [0] => no-store, no-cache, must-revalidate
+                                        )
+
+                                    [pragma] => Array
+                                        (
+                                            [0] => no-cache
+                                        )
+
+                                    [set-cookie] => Array
+                                        (
+                                            [0] => APPID=6lcbl2fg8vrcucj55deth60840; expires=Sun, 26 Nov 2079 03:23:42 GMT; Max-Age=1734100911; path=/; HttpOnly
+                                        )
+
+                                    [vary] => Array
+                                        (
+                                            [0] => Authorization,Accept-Encoding
+                                        )
+
+                                    [content-encoding] => Array
+                                        (
+                                            [0] => gzip
+                                        )
+
+                                    [cf-cache-status] => Array
+                                        (
+                                            [0] => DYNAMIC
+                                        )
+
+                                    [report-to] => Array
+                                        (
+                                            [0] => {"endpoints":[{"url":"https:\/\/a.nel.cloudflare.com\/report\/v4?s=Zn1NHYftL3Zzzu%2FJKA8OV3B91rQGF5hc43bX2siUfwjaNxUK2EMDuVYz9rMt8wMxdQDWGIOEOBhStTUJmbDEXIKSW%2BH88G4y5SJL81H0pGwb%2BStTCDHJzTasyOp0jLsfm3PM"}],"group":"cf-nel","max_age":604800}
+                                        )
+
+                                    [nel] => Array
+                                        (
+                                            [0] => {"success_fraction":0,"report_to":"cf-nel","max_age":604800}
+                                        )
+
+                                    [server] => Array
+                                        (
+                                            [0] => cloudflare
+                                        )
+
+                                    [cf-ray] => Array
+                                        (
+                                            [0] => 8f1607ddaec435f7-FRA
+                                        )
+
+                                    [alt-svc] => Array
+                                        (
+                                            [0] => h3=":443"; ma=86400
+                                        )
+
+                                    [server-timing] => Array
+                                        (
+                                            [0] => cfL4;desc="?proto=TCP&rtt=6337&min_rtt=6325&rtt_var=1793&sent=4&recv=7&lost=0&retrans=0&sent_bytes=2838&recv_bytes=878&delivery_rate=454203&cwnd=246&unsent_bytes=0&cid=d2edd113f797b8db&ts=504&x=0"
+                                        )
+
+                                )
+
+                        )
+
+                    [status_code] => 200
+                    [protocol_version] => 1.1
+                    [success] => 1
+                    [redirects] => 0
+                    [url] => https://addon.appsbd.com/addons/11?t=a
+                    [history] => Array
+                        (
+                        )
+
+                    [cookies] => WpOrg\Requests\Cookie\Jar Object
+                        (
+                            [cookies:protected] => Array
+                                (
+                                    [APPID] => WpOrg\Requests\Cookie Object
+                                        (
+                                            [name] => APPID
+                                            [value] => 6lcbl2fg8vrcucj55deth60840
+                                            [attributes] => WpOrg\Requests\Utility\CaseInsensitiveDictionary Object
+                                                (
+                                                    [data:protected] => Array
+                                                        (
+                                                            [expires] => 3468194622
+                                                            [max-age] => 3468194622
+                                                            [path] => /
+                                                            [httponly] => 1
+                                                            [domain] => addon.appsbd.com
+                                                        )
+
+                                                )
+
+                                            [flags] => Array
+                                                (
+                                                    [creation] => 1734093711
+                                                    [last-access] => 1734093711
+                                                    [persistent] => 
+                                                    [host-only] => 1
+                                                )
+
+                                            [reference_time] => 1734093711
+                                        )
+
+                                )
+
+                        )
+
+                )
+
+            [filename:protected] => 
+        )
+
+)

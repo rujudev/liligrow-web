@@ -1,0 +1,18 @@
+{
+    "translation-revision-date": "2024-12-19 18:34+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "wp-admin/js/inline-edit-post.min.js",
+    "domain": "default",
+    "locale_data": {
+        "default": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "Changes saved.": [
+                "Cambios guardados."
+            ]
+        }
+    }
+}

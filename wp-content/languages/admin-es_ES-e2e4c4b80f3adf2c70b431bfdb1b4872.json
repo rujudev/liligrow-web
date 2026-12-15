@@ -1,0 +1,36 @@
+{
+    "translation-revision-date": "2024-12-19 18:34+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "wp-admin/js/dashboard.min.js",
+    "domain": "default",
+    "locale_data": {
+        "default": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "%1$s %2$d \u2013 %3$s %4$d, %5$d": [
+                "%1$s %2$d \u2013 %3$s %4$d, %5$d"
+            ],
+            "upcoming events year format\u0004Y": [
+                "Y"
+            ],
+            "upcoming events day format\u0004j": [
+                "j"
+            ],
+            "%1$s %2$d\u2013%3$d, %4$d": [
+                "%2$d\u2013%3$d de %1$s de %4$d"
+            ],
+            "upcoming events month format\u0004F": [
+                "F"
+            ],
+            "An error occurred. Please try again.": [
+                "Ha ocurrido un error. Por favor, int\u00e9ntalo de nuevo."
+            ],
+            "l, M j, Y": [
+                "l, j M Y"
+            ]
+        }
+    }
+}

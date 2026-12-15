@@ -1,0 +1,18 @@
+.ei_container {
+    display: block;
+    padding: 10px;
+}
+
+.info_container {
+    margin-bottom: 25px;
+}
+
+.section_container {
+    width: 48%;
+    display: inline-block;
+}
+
+.section_value {
+    width: 100%;
+    text-align: right;
+}

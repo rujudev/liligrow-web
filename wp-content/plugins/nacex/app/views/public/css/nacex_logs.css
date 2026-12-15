@@ -1,0 +1,54 @@
+.ncx_logs_filtros_form_row {
+    vertical-align: top;
+    padding: 0 10px;
+}
+
+#ncx_logs_filtros_form_table {
+    width: 100%;
+}
+
+#ncx_logs_container {
+    margin-right: 20px;
+    margin-top: 20px;
+}
+
+#ncx_logs_filtros_buttons_container {
+    margin-top: 15px;
+}
+
+#ncx_logs_title_table {
+    width: 100%;
+}
+
+.ncx_logs_form_container {
+    background: #fff;
+    border: 1px solid black;
+    border-color: #e5e5e5;
+    padding: 15px;
+}
+
+.botonborrartodo {
+    display: flex;
+    flex-direction: row;
+    justify-content: center;
+}
+
+.filelogs {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+.logs {
+    display: flex;
+    flex-direction: row;
+    justify-content: center; /* Deja espacio entre los elementos */
+    align-items: center; /* alinea de forma vertical */
+    flex-basis: calc(33.3% - 1rem);
+    border-style: solid;
+    border-color: orange;
+    /*border-color: #B5B5B5;*/
+    border-width: 0.1rem;
+    margin-top: 5px;
+    margin-bottom: 5px;
+}

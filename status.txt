@@ -1,0 +1,2393 @@
+On branch main
+Changes to be committed:
+  (use "git restore --staged <file>..." to unstage)
+	deleted:    .DS_Store
+	deleted:    .htaccess
+	deleted:    wp-config.php
+	deleted:    wp-content/advanced-cache.php
+
+Changes not staged for commit:
+  (use "git add/rm <file>..." to update what will be committed)
+  (use "git restore <file>..." to discard changes in working directory)
+	modified:   .gitignore
+	deleted:    README.md
+	modified:   license.txt
+	modified:   wp-activate.php
+	deleted:    wp-admin/.DS_Store
+	modified:   wp-admin/about.php
+	modified:   wp-admin/admin-ajax.php
+	modified:   wp-admin/admin-footer.php
+	modified:   wp-admin/admin-functions.php
+	modified:   wp-admin/admin-header.php
+	modified:   wp-admin/admin-post.php
+	modified:   wp-admin/admin.php
+	modified:   wp-admin/async-upload.php
+	modified:   wp-admin/comment.php
+	modified:   wp-admin/contribute.php
+	modified:   wp-admin/credits.php
+	modified:   wp-admin/css/about-rtl.css
+	modified:   wp-admin/css/about-rtl.min.css
+	modified:   wp-admin/css/about.css
+	modified:   wp-admin/css/about.min.css
+	modified:   wp-admin/css/admin-menu-rtl.css
+	modified:   wp-admin/css/admin-menu-rtl.min.css
+	modified:   wp-admin/css/admin-menu.css
+	modified:   wp-admin/css/admin-menu.min.css
+	modified:   wp-admin/css/code-editor-rtl.css
+	modified:   wp-admin/css/code-editor-rtl.min.css
+	modified:   wp-admin/css/code-editor.css
+	modified:   wp-admin/css/code-editor.min.css
+	modified:   wp-admin/css/color-picker-rtl.css
+	modified:   wp-admin/css/color-picker-rtl.min.css
+	modified:   wp-admin/css/color-picker.css
+	modified:   wp-admin/css/color-picker.min.css
+	modified:   wp-admin/css/colors/_admin.scss
+	modified:   wp-admin/css/colors/_mixins.scss
+	modified:   wp-admin/css/colors/_variables.scss
+	modified:   wp-admin/css/colors/blue/colors-rtl.css
+	modified:   wp-admin/css/colors/blue/colors-rtl.min.css
+	modified:   wp-admin/css/colors/blue/colors.css
+	modified:   wp-admin/css/colors/blue/colors.min.css
+	modified:   wp-admin/css/colors/blue/colors.scss
+	modified:   wp-admin/css/colors/coffee/colors-rtl.css
+	modified:   wp-admin/css/colors/coffee/colors-rtl.min.css
+	modified:   wp-admin/css/colors/coffee/colors.css
+	modified:   wp-admin/css/colors/coffee/colors.min.css
+	modified:   wp-admin/css/colors/coffee/colors.scss
+	modified:   wp-admin/css/colors/ectoplasm/colors-rtl.css
+	modified:   wp-admin/css/colors/ectoplasm/colors-rtl.min.css
+	modified:   wp-admin/css/colors/ectoplasm/colors.css
+	modified:   wp-admin/css/colors/ectoplasm/colors.min.css
+	modified:   wp-admin/css/colors/ectoplasm/colors.scss
+	modified:   wp-admin/css/colors/light/colors-rtl.css
+	modified:   wp-admin/css/colors/light/colors-rtl.min.css
+	modified:   wp-admin/css/colors/light/colors.css
+	modified:   wp-admin/css/colors/light/colors.min.css
+	modified:   wp-admin/css/colors/light/colors.scss
+	modified:   wp-admin/css/colors/midnight/colors-rtl.css
+	modified:   wp-admin/css/colors/midnight/colors-rtl.min.css
+	modified:   wp-admin/css/colors/midnight/colors.css
+	modified:   wp-admin/css/colors/midnight/colors.min.css
+	modified:   wp-admin/css/colors/midnight/colors.scss
+	modified:   wp-admin/css/colors/modern/colors-rtl.css
+	modified:   wp-admin/css/colors/modern/colors-rtl.min.css
+	modified:   wp-admin/css/colors/modern/colors.css
+	modified:   wp-admin/css/colors/modern/colors.min.css
+	modified:   wp-admin/css/colors/modern/colors.scss
+	modified:   wp-admin/css/colors/ocean/colors-rtl.css
+	modified:   wp-admin/css/colors/ocean/colors-rtl.min.css
+	modified:   wp-admin/css/colors/ocean/colors.css
+	modified:   wp-admin/css/colors/ocean/colors.min.css
+	modified:   wp-admin/css/colors/ocean/colors.scss
+	modified:   wp-admin/css/colors/sunrise/colors-rtl.css
+	modified:   wp-admin/css/colors/sunrise/colors-rtl.min.css
+	modified:   wp-admin/css/colors/sunrise/colors.css
+	modified:   wp-admin/css/colors/sunrise/colors.min.css
+	modified:   wp-admin/css/colors/sunrise/colors.scss
+	modified:   wp-admin/css/common-rtl.css
+	modified:   wp-admin/css/common-rtl.min.css
+	modified:   wp-admin/css/common.css
+	modified:   wp-admin/css/common.min.css
+	modified:   wp-admin/css/customize-controls-rtl.css
+	modified:   wp-admin/css/customize-controls-rtl.min.css
+	modified:   wp-admin/css/customize-controls.css
+	modified:   wp-admin/css/customize-controls.min.css
+	modified:   wp-admin/css/customize-nav-menus-rtl.css
+	modified:   wp-admin/css/customize-nav-menus-rtl.min.css
+	modified:   wp-admin/css/customize-nav-menus.css
+	modified:   wp-admin/css/customize-nav-menus.min.css
+	modified:   wp-admin/css/customize-widgets-rtl.css
+	modified:   wp-admin/css/customize-widgets-rtl.min.css
+	modified:   wp-admin/css/customize-widgets.css
+	modified:   wp-admin/css/customize-widgets.min.css
+	modified:   wp-admin/css/dashboard-rtl.css
+	modified:   wp-admin/css/dashboard-rtl.min.css
+	modified:   wp-admin/css/dashboard.css
+	modified:   wp-admin/css/dashboard.min.css
+	modified:   wp-admin/css/deprecated-media-rtl.css
+	modified:   wp-admin/css/deprecated-media-rtl.min.css
+	modified:   wp-admin/css/deprecated-media.css
+	modified:   wp-admin/css/deprecated-media.min.css
+	modified:   wp-admin/css/edit-rtl.css
+	modified:   wp-admin/css/edit-rtl.min.css
+	modified:   wp-admin/css/edit.css
+	modified:   wp-admin/css/edit.min.css
+	modified:   wp-admin/css/farbtastic-rtl.css
+	modified:   wp-admin/css/farbtastic.css
+	modified:   wp-admin/css/forms-rtl.css
+	modified:   wp-admin/css/forms-rtl.min.css
+	modified:   wp-admin/css/forms.css
+	modified:   wp-admin/css/forms.min.css
+	modified:   wp-admin/css/install-rtl.css
+	modified:   wp-admin/css/install-rtl.min.css
+	modified:   wp-admin/css/install.css
+	modified:   wp-admin/css/install.min.css
+	modified:   wp-admin/css/l10n-rtl.css
+	modified:   wp-admin/css/l10n-rtl.min.css
+	modified:   wp-admin/css/l10n.css
+	modified:   wp-admin/css/l10n.min.css
+	modified:   wp-admin/css/list-tables-rtl.css
+	modified:   wp-admin/css/list-tables-rtl.min.css
+	modified:   wp-admin/css/list-tables.css
+	modified:   wp-admin/css/list-tables.min.css
+	modified:   wp-admin/css/login-rtl.css
+	modified:   wp-admin/css/login-rtl.min.css
+	modified:   wp-admin/css/login.css
+	modified:   wp-admin/css/login.min.css
+	modified:   wp-admin/css/media-rtl.css
+	modified:   wp-admin/css/media-rtl.min.css
+	modified:   wp-admin/css/media.css
+	modified:   wp-admin/css/media.min.css
+	modified:   wp-admin/css/nav-menus-rtl.css
+	modified:   wp-admin/css/nav-menus-rtl.min.css
+	modified:   wp-admin/css/nav-menus.css
+	modified:   wp-admin/css/nav-menus.min.css
+	modified:   wp-admin/css/revisions-rtl.css
+	modified:   wp-admin/css/revisions-rtl.min.css
+	modified:   wp-admin/css/revisions.css
+	modified:   wp-admin/css/revisions.min.css
+	modified:   wp-admin/css/site-health-rtl.css
+	modified:   wp-admin/css/site-health-rtl.min.css
+	modified:   wp-admin/css/site-health.css
+	modified:   wp-admin/css/site-health.min.css
+	modified:   wp-admin/css/site-icon-rtl.css
+	modified:   wp-admin/css/site-icon-rtl.min.css
+	modified:   wp-admin/css/site-icon.css
+	modified:   wp-admin/css/site-icon.min.css
+	modified:   wp-admin/css/themes-rtl.css
+	modified:   wp-admin/css/themes-rtl.min.css
+	modified:   wp-admin/css/themes.css
+	modified:   wp-admin/css/themes.min.css
+	modified:   wp-admin/css/widgets-rtl.css
+	modified:   wp-admin/css/widgets-rtl.min.css
+	modified:   wp-admin/css/widgets.css
+	modified:   wp-admin/css/widgets.min.css
+	modified:   wp-admin/custom-background.php
+	modified:   wp-admin/custom-header.php
+	modified:   wp-admin/customize.php
+	modified:   wp-admin/edit-comments.php
+	modified:   wp-admin/edit-form-advanced.php
+	modified:   wp-admin/edit-form-blocks.php
+	modified:   wp-admin/edit-form-comment.php
+	modified:   wp-admin/edit-link-form.php
+	modified:   wp-admin/edit-tag-form.php
+	modified:   wp-admin/edit-tags.php
+	modified:   wp-admin/edit.php
+	modified:   wp-admin/erase-personal-data.php
+	modified:   wp-admin/export-personal-data.php
+	modified:   wp-admin/export.php
+	modified:   wp-admin/freedoms.php
+	modified:   wp-admin/images/about-release-badge.svg
+	modified:   wp-admin/images/about-texture.png
+	modified:   wp-admin/images/arrows-2x.png
+	modified:   wp-admin/images/browser-rtl.png
+	modified:   wp-admin/images/browser.png
+	modified:   wp-admin/images/icons32-2x.png
+	modified:   wp-admin/images/icons32-vs-2x.png
+	modified:   wp-admin/images/icons32-vs.png
+	modified:   wp-admin/images/icons32.png
+	modified:   wp-admin/images/imgedit-icons-2x.png
+	modified:   wp-admin/images/imgedit-icons.png
+	modified:   wp-admin/images/list-2x.png
+	modified:   wp-admin/images/list.png
+	modified:   wp-admin/images/mask.png
+	modified:   wp-admin/images/media-button-2x.png
+	modified:   wp-admin/images/media-button.png
+	modified:   wp-admin/images/menu-2x.png
+	modified:   wp-admin/images/menu-vs-2x.png
+	modified:   wp-admin/images/menu-vs.png
+	modified:   wp-admin/images/menu.png
+	modified:   wp-admin/images/no.png
+	modified:   wp-admin/images/post-formats.png
+	modified:   wp-admin/images/post-formats32-vs.png
+	modified:   wp-admin/images/post-formats32.png
+	modified:   wp-admin/images/w-logo-blue.png
+	modified:   wp-admin/images/w-logo-white.png
+	modified:   wp-admin/images/wheel.png
+	modified:   wp-admin/import.php
+	modified:   wp-admin/includes/admin-filters.php
+	modified:   wp-admin/includes/ajax-actions.php
+	modified:   wp-admin/includes/bookmark.php
+	modified:   wp-admin/includes/class-bulk-plugin-upgrader-skin.php
+	modified:   wp-admin/includes/class-bulk-theme-upgrader-skin.php
+	modified:   wp-admin/includes/class-bulk-upgrader-skin.php
+	modified:   wp-admin/includes/class-core-upgrader.php
+	modified:   wp-admin/includes/class-custom-background.php
+	modified:   wp-admin/includes/class-custom-image-header.php
+	modified:   wp-admin/includes/class-file-upload-upgrader.php
+	modified:   wp-admin/includes/class-ftp.php
+	modified:   wp-admin/includes/class-language-pack-upgrader-skin.php
+	modified:   wp-admin/includes/class-language-pack-upgrader.php
+	modified:   wp-admin/includes/class-pclzip.php
+	modified:   wp-admin/includes/class-plugin-installer-skin.php
+	modified:   wp-admin/includes/class-plugin-upgrader-skin.php
+	modified:   wp-admin/includes/class-plugin-upgrader.php
+	modified:   wp-admin/includes/class-theme-installer-skin.php
+	modified:   wp-admin/includes/class-theme-upgrader-skin.php
+	modified:   wp-admin/includes/class-theme-upgrader.php
+	modified:   wp-admin/includes/class-walker-category-checklist.php
+	modified:   wp-admin/includes/class-walker-nav-menu-checklist.php
+	modified:   wp-admin/includes/class-walker-nav-menu-edit.php
+	modified:   wp-admin/includes/class-wp-application-passwords-list-table.php
+	modified:   wp-admin/includes/class-wp-automatic-updater.php
+	modified:   wp-admin/includes/class-wp-comments-list-table.php
+	modified:   wp-admin/includes/class-wp-community-events.php
+	modified:   wp-admin/includes/class-wp-debug-data.php
+	modified:   wp-admin/includes/class-wp-filesystem-base.php
+	modified:   wp-admin/includes/class-wp-filesystem-direct.php
+	modified:   wp-admin/includes/class-wp-filesystem-ftpext.php
+	modified:   wp-admin/includes/class-wp-filesystem-ftpsockets.php
+	modified:   wp-admin/includes/class-wp-filesystem-ssh2.php
+	modified:   wp-admin/includes/class-wp-importer.php
+	modified:   wp-admin/includes/class-wp-internal-pointers.php
+	modified:   wp-admin/includes/class-wp-links-list-table.php
+	modified:   wp-admin/includes/class-wp-list-table.php
+	modified:   wp-admin/includes/class-wp-media-list-table.php
+	modified:   wp-admin/includes/class-wp-ms-sites-list-table.php
+	modified:   wp-admin/includes/class-wp-ms-themes-list-table.php
+	modified:   wp-admin/includes/class-wp-ms-users-list-table.php
+	modified:   wp-admin/includes/class-wp-plugin-install-list-table.php
+	modified:   wp-admin/includes/class-wp-plugins-list-table.php
+	modified:   wp-admin/includes/class-wp-post-comments-list-table.php
+	modified:   wp-admin/includes/class-wp-posts-list-table.php
+	modified:   wp-admin/includes/class-wp-privacy-data-export-requests-list-table.php
+	modified:   wp-admin/includes/class-wp-privacy-data-removal-requests-list-table.php
+	modified:   wp-admin/includes/class-wp-privacy-policy-content.php
+	modified:   wp-admin/includes/class-wp-privacy-requests-table.php
+	modified:   wp-admin/includes/class-wp-screen.php
+	modified:   wp-admin/includes/class-wp-site-health-auto-updates.php
+	modified:   wp-admin/includes/class-wp-site-health.php
+	modified:   wp-admin/includes/class-wp-site-icon.php
+	modified:   wp-admin/includes/class-wp-terms-list-table.php
+	modified:   wp-admin/includes/class-wp-theme-install-list-table.php
+	modified:   wp-admin/includes/class-wp-themes-list-table.php
+	modified:   wp-admin/includes/class-wp-upgrader-skin.php
+	modified:   wp-admin/includes/class-wp-upgrader.php
+	modified:   wp-admin/includes/class-wp-users-list-table.php
+	modified:   wp-admin/includes/comment.php
+	modified:   wp-admin/includes/credits.php
+	modified:   wp-admin/includes/dashboard.php
+	modified:   wp-admin/includes/deprecated.php
+	modified:   wp-admin/includes/export.php
+	modified:   wp-admin/includes/file.php
+	modified:   wp-admin/includes/image-edit.php
+	modified:   wp-admin/includes/image.php
+	modified:   wp-admin/includes/import.php
+	modified:   wp-admin/includes/list-table.php
+	modified:   wp-admin/includes/media.php
+	modified:   wp-admin/includes/menu.php
+	modified:   wp-admin/includes/meta-boxes.php
+	modified:   wp-admin/includes/misc.php
+	modified:   wp-admin/includes/ms-admin-filters.php
+	modified:   wp-admin/includes/ms.php
+	modified:   wp-admin/includes/nav-menu.php
+	modified:   wp-admin/includes/network.php
+	modified:   wp-admin/includes/noop.php
+	modified:   wp-admin/includes/options.php
+	modified:   wp-admin/includes/plugin-install.php
+	modified:   wp-admin/includes/plugin.php
+	modified:   wp-admin/includes/post.php
+	modified:   wp-admin/includes/privacy-tools.php
+	modified:   wp-admin/includes/revision.php
+	modified:   wp-admin/includes/schema.php
+	modified:   wp-admin/includes/screen.php
+	modified:   wp-admin/includes/taxonomy.php
+	modified:   wp-admin/includes/template.php
+	modified:   wp-admin/includes/theme-install.php
+	modified:   wp-admin/includes/theme.php
+	modified:   wp-admin/includes/translation-install.php
+	modified:   wp-admin/includes/update-core.php
+	modified:   wp-admin/includes/update.php
+	modified:   wp-admin/includes/upgrade.php
+	modified:   wp-admin/includes/user.php
+	modified:   wp-admin/includes/widgets.php
+	modified:   wp-admin/install.php
+	modified:   wp-admin/js/accordion.js
+	modified:   wp-admin/js/accordion.min.js
+	modified:   wp-admin/js/application-passwords.js
+	modified:   wp-admin/js/code-editor.js
+	modified:   wp-admin/js/code-editor.min.js
+	modified:   wp-admin/js/color-picker.js
+	modified:   wp-admin/js/comment.js
+	modified:   wp-admin/js/comment.min.js
+	modified:   wp-admin/js/common.js
+	modified:   wp-admin/js/common.min.js
+	modified:   wp-admin/js/custom-background.js
+	modified:   wp-admin/js/custom-header.js
+	modified:   wp-admin/js/customize-controls.js
+	modified:   wp-admin/js/customize-controls.min.js
+	modified:   wp-admin/js/customize-nav-menus.js
+	modified:   wp-admin/js/customize-nav-menus.min.js
+	modified:   wp-admin/js/customize-widgets.js
+	modified:   wp-admin/js/customize-widgets.min.js
+	modified:   wp-admin/js/dashboard.js
+	modified:   wp-admin/js/dashboard.min.js
+	modified:   wp-admin/js/edit-comments.js
+	modified:   wp-admin/js/edit-comments.min.js
+	modified:   wp-admin/js/editor-expand.js
+	modified:   wp-admin/js/editor.js
+	modified:   wp-admin/js/editor.min.js
+	modified:   wp-admin/js/image-edit.js
+	modified:   wp-admin/js/image-edit.min.js
+	modified:   wp-admin/js/inline-edit-post.js
+	modified:   wp-admin/js/inline-edit-post.min.js
+	modified:   wp-admin/js/inline-edit-tax.js
+	modified:   wp-admin/js/link.js
+	modified:   wp-admin/js/link.min.js
+	modified:   wp-admin/js/media.js
+	modified:   wp-admin/js/media.min.js
+	modified:   wp-admin/js/nav-menu.js
+	modified:   wp-admin/js/nav-menu.min.js
+	modified:   wp-admin/js/password-strength-meter.js
+	modified:   wp-admin/js/password-strength-meter.min.js
+	modified:   wp-admin/js/password-toggle.js
+	modified:   wp-admin/js/plugin-install.js
+	modified:   wp-admin/js/plugin-install.min.js
+	modified:   wp-admin/js/post.js
+	modified:   wp-admin/js/post.min.js
+	modified:   wp-admin/js/postbox.js
+	modified:   wp-admin/js/postbox.min.js
+	modified:   wp-admin/js/privacy-tools.js
+	modified:   wp-admin/js/privacy-tools.min.js
+	modified:   wp-admin/js/revisions.js
+	modified:   wp-admin/js/revisions.min.js
+	modified:   wp-admin/js/site-health.js
+	modified:   wp-admin/js/site-health.min.js
+	modified:   wp-admin/js/site-icon.js
+	modified:   wp-admin/js/site-icon.min.js
+	modified:   wp-admin/js/svg-painter.js
+	modified:   wp-admin/js/svg-painter.min.js
+	modified:   wp-admin/js/tags-box.js
+	modified:   wp-admin/js/tags-suggest.js
+	modified:   wp-admin/js/tags.js
+	modified:   wp-admin/js/tags.min.js
+	modified:   wp-admin/js/theme-plugin-editor.js
+	modified:   wp-admin/js/theme-plugin-editor.min.js
+	modified:   wp-admin/js/theme.js
+	modified:   wp-admin/js/theme.min.js
+	modified:   wp-admin/js/updates.js
+	modified:   wp-admin/js/updates.min.js
+	modified:   wp-admin/js/user-profile.js
+	modified:   wp-admin/js/user-profile.min.js
+	modified:   wp-admin/js/user-suggest.js
+	modified:   wp-admin/js/widgets.js
+	modified:   wp-admin/js/widgets/custom-html-widgets.js
+	modified:   wp-admin/js/widgets/custom-html-widgets.min.js
+	modified:   wp-admin/js/widgets/media-audio-widget.js
+	modified:   wp-admin/js/widgets/media-gallery-widget.js
+	modified:   wp-admin/js/widgets/media-image-widget.js
+	modified:   wp-admin/js/widgets/media-video-widget.js
+	modified:   wp-admin/js/widgets/media-widgets.js
+	modified:   wp-admin/js/widgets/media-widgets.min.js
+	modified:   wp-admin/js/widgets/text-widgets.js
+	modified:   wp-admin/js/word-count.js
+	modified:   wp-admin/link-add.php
+	modified:   wp-admin/link-manager.php
+	modified:   wp-admin/link-parse-opml.php
+	modified:   wp-admin/link.php
+	modified:   wp-admin/load-scripts.php
+	modified:   wp-admin/load-styles.php
+	modified:   wp-admin/maint/repair.php
+	modified:   wp-admin/media-new.php
+	modified:   wp-admin/media-upload.php
+	modified:   wp-admin/media.php
+	modified:   wp-admin/menu-header.php
+	modified:   wp-admin/menu.php
+	modified:   wp-admin/ms-delete-site.php
+	modified:   wp-admin/ms-options.php
+	modified:   wp-admin/my-sites.php
+	modified:   wp-admin/nav-menus.php
+	modified:   wp-admin/network.php
+	modified:   wp-admin/network/edit.php
+	modified:   wp-admin/network/index.php
+	modified:   wp-admin/network/menu.php
+	modified:   wp-admin/network/settings.php
+	modified:   wp-admin/network/site-info.php
+	modified:   wp-admin/network/site-new.php
+	modified:   wp-admin/network/site-settings.php
+	modified:   wp-admin/network/site-themes.php
+	modified:   wp-admin/network/site-users.php
+	modified:   wp-admin/network/sites.php
+	modified:   wp-admin/network/themes.php
+	modified:   wp-admin/network/upgrade.php
+	modified:   wp-admin/network/user-new.php
+	modified:   wp-admin/network/users.php
+	modified:   wp-admin/options-discussion.php
+	modified:   wp-admin/options-general.php
+	modified:   wp-admin/options-head.php
+	modified:   wp-admin/options-media.php
+	modified:   wp-admin/options-permalink.php
+	modified:   wp-admin/options-privacy.php
+	modified:   wp-admin/options-reading.php
+	modified:   wp-admin/options-writing.php
+	modified:   wp-admin/options.php
+	modified:   wp-admin/plugin-editor.php
+	modified:   wp-admin/plugin-install.php
+	modified:   wp-admin/plugins.php
+	modified:   wp-admin/post-new.php
+	modified:   wp-admin/post.php
+	modified:   wp-admin/press-this.php
+	modified:   wp-admin/privacy.php
+	modified:   wp-admin/revision.php
+	modified:   wp-admin/setup-config.php
+	modified:   wp-admin/site-editor.php
+	modified:   wp-admin/site-health-info.php
+	modified:   wp-admin/site-health.php
+	modified:   wp-admin/theme-editor.php
+	modified:   wp-admin/theme-install.php
+	modified:   wp-admin/themes.php
+	modified:   wp-admin/update-core.php
+	modified:   wp-admin/update.php
+	modified:   wp-admin/upgrade.php
+	modified:   wp-admin/upload.php
+	modified:   wp-admin/user-edit.php
+	modified:   wp-admin/user-new.php
+	modified:   wp-admin/user/menu.php
+	modified:   wp-admin/users.php
+	modified:   wp-admin/widgets-form-blocks.php
+	modified:   wp-admin/widgets-form.php
+	modified:   wp-config-sample.php
+	deleted:    wp-content/advanced-cache-backup.php
+	deleted:    wp-content/themes/altr-child/assets/css/bootstrap.css
+	deleted:    wp-content/themes/altr-child/assets/css/bootstrap.min.css
+	deleted:    wp-content/themes/altr-child/assets/css/custom-styles.css
+	deleted:    wp-content/themes/altr-child/assets/css/custom-styles.min.css
+	deleted:    wp-content/themes/altr-child/assets/css/editor-style.css
+	deleted:    wp-content/themes/altr-child/assets/css/hc-offcanvas-nav.carbon.min.css
+	deleted:    wp-content/themes/altr-child/assets/css/hc-offcanvas-nav.css
+	deleted:    wp-content/themes/altr-child/assets/css/styles.css
+	deleted:    wp-content/themes/altr-child/assets/css/styles.min.css
+	deleted:    wp-content/themes/altr-child/assets/css/woocommerce.css
+	deleted:    wp-content/themes/altr-child/assets/js/accordion.js
+	deleted:    wp-content/themes/altr-child/assets/js/accordion.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-add-to-cart.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-add-to-cart.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-cart.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-cart.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-home-top-slider.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-home-top-slider.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-mini-cart.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-mini-cart.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-site-menu.js
+	deleted:    wp-content/themes/altr-child/assets/js/custom-site-menu.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/login-page.js
+	deleted:    wp-content/themes/altr-child/assets/js/observer.js
+	deleted:    wp-content/themes/altr-child/assets/js/utils.js
+	deleted:    wp-content/themes/altr-child/assets/js/woocommerce-pos/receipt.js
+	deleted:    wp-content/themes/altr-child/assets/js/woocommerce-pos/receipt.min.js
+	deleted:    wp-content/themes/altr-child/assets/js/woocommerce/archieve-product.js
+	deleted:    wp-content/themes/altr-child/assets/js/woocommerce/archieve-product.min.js
+	deleted:    wp-content/themes/altr-child/assets/json/faqs.json
+	deleted:    wp-content/themes/altr-child/assets/php/utils.php
+	deleted:    wp-content/themes/altr-child/assets/php/woo-api.php
+	deleted:    wp-content/themes/altr-child/assets/php/woo-gifts.php
+	deleted:    wp-content/themes/altr-child/footer.php
+	deleted:    wp-content/themes/altr-child/functions.php
+	deleted:    wp-content/themes/altr-child/header-builders.php
+	deleted:    wp-content/themes/altr-child/header.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/classes/check_rule_condition.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/classes/front-order-in_use.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/classes/front-order-original.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/classes/front-order.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/functions/core_functions-in_use.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/functions/core_functions-original.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/views/carousel/child-in_use.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/views/carousel/child-original.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/views/carousel/parent-in_use.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/frontend/views/carousel/parent-original.php
+	deleted:    wp-content/themes/altr-child/ithemeland-free-gifts-for-woo/ithemeland-free-gifts-for-woocommerce-lite.pot
+	deleted:    wp-content/themes/altr-child/readme.txt
+	deleted:    wp-content/themes/altr-child/screenshot.png
+	deleted:    wp-content/themes/altr-child/sidebar.php
+	deleted:    wp-content/themes/altr-child/style.css
+	deleted:    wp-content/themes/altr-child/style.ctcbackup.css
+	deleted:    wp-content/themes/altr-child/wc_price_handler.php
+	deleted:    wp-content/themes/altr-child/woocommerce-pos/payment.php
+	deleted:    wp-content/themes/altr-child/woocommerce-pos/receipt.php
+	deleted:    wp-content/themes/altr-child/woocommerce-rest-api.php
+	deleted:    wp-content/themes/altr-child/woocommerce/archive-product.php
+	deleted:    wp-content/themes/altr-child/woocommerce/cart/cart-empty.php
+	deleted:    wp-content/themes/altr-child/woocommerce/cart/cart-shipping.php
+	deleted:    wp-content/themes/altr-child/woocommerce/cart/cart-totals.php
+	deleted:    wp-content/themes/altr-child/woocommerce/cart/cart.php
+	deleted:    wp-content/themes/altr-child/woocommerce/cart/mini-cart.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/form-checkout.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/form-coupon.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/form-pay.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/order-received.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/payment-method.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/review-order.php
+	deleted:    wp-content/themes/altr-child/woocommerce/checkout/thankyou.php
+	deleted:    wp-content/themes/altr-child/woocommerce/content-product.php
+	deleted:    wp-content/themes/altr-child/woocommerce/content-single-product.php
+	deleted:    wp-content/themes/altr-child/woocommerce/global/quantity-input.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/add-to-cart.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/loop-end.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/loop-start.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/no-products-found.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/orderby.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/pagination.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/price.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/rating.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/result-count.php
+	deleted:    wp-content/themes/altr-child/woocommerce/loop/sale-flash.php
+	deleted:    wp-content/themes/altr-child/woocommerce/myaccount/form-login.php
+	deleted:    wp-content/themes/altr-child/woocommerce/myaccount/my-address.php
+	deleted:    wp-content/themes/altr-child/woocommerce/myaccount/navigation.php
+	deleted:    wp-content/themes/altr-child/woocommerce/myaccount/orders.php
+	deleted:    wp-content/themes/altr-child/woocommerce/myaccount/view-order.php
+	deleted:    wp-content/themes/altr-child/woocommerce/order/order-details-customer.php
+	deleted:    wp-content/themes/altr-child/woocommerce/order/order-details-item.php
+	deleted:    wp-content/themes/altr-child/woocommerce/order/order-details.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/add-to-cart/simple.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/add-to-cart/variable.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/add-to-cart/variation-add-to-cart-button.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/add-to-cart/variation.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/price.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/product-attributes.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/product-image.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/rating.php
+	deleted:    wp-content/themes/altr-child/woocommerce/single-product/tabs/additional-information.php
+	deleted:    wp-content/themes/altr-child/woocommerce/wc-formatting-functions.php
+	modified:   wp-cron.php
+	deleted:    wp-includes/.DS_Store
+	modified:   wp-includes/ID3/getid3.lib.php
+	modified:   wp-includes/ID3/getid3.php
+	modified:   wp-includes/ID3/module.audio-video.asf.php
+	modified:   wp-includes/ID3/module.audio-video.matroska.php
+	modified:   wp-includes/ID3/module.audio-video.quicktime.php
+	modified:   wp-includes/ID3/module.audio-video.riff.php
+	modified:   wp-includes/ID3/module.audio.flac.php
+	modified:   wp-includes/ID3/module.audio.mp3.php
+	modified:   wp-includes/ID3/module.audio.ogg.php
+	modified:   wp-includes/ID3/module.tag.apetag.php
+	modified:   wp-includes/ID3/module.tag.id3v1.php
+	modified:   wp-includes/ID3/module.tag.id3v2.php
+	modified:   wp-includes/ID3/module.tag.lyrics3.php
+	modified:   wp-includes/ID3/readme.txt
+	modified:   wp-includes/IXR/class-IXR-client.php
+	modified:   wp-includes/IXR/class-IXR-error.php
+	modified:   wp-includes/IXR/class-IXR-introspectionserver.php
+	modified:   wp-includes/IXR/class-IXR-message.php
+	modified:   wp-includes/IXR/class-IXR-server.php
+	modified:   wp-includes/IXR/class-IXR-value.php
+	modified:   wp-includes/PHPMailer/Exception.php
+	modified:   wp-includes/PHPMailer/PHPMailer.php
+	modified:   wp-includes/PHPMailer/SMTP.php
+	modified:   wp-includes/Requests/src/Cookie.php
+	modified:   wp-includes/Requests/src/Exception/Transport/Curl.php
+	modified:   wp-includes/Requests/src/IdnaEncoder.php
+	modified:   wp-includes/Requests/src/Ipv6.php
+	modified:   wp-includes/Requests/src/Iri.php
+	modified:   wp-includes/Requests/src/Requests.php
+	modified:   wp-includes/Requests/src/Response.php
+	modified:   wp-includes/Requests/src/Response/Headers.php
+	modified:   wp-includes/Requests/src/Session.php
+	modified:   wp-includes/Requests/src/Ssl.php
+	modified:   wp-includes/Requests/src/Transport/Curl.php
+	modified:   wp-includes/Requests/src/Transport/Fsockopen.php
+	modified:   wp-includes/Requests/src/Utility/CaseInsensitiveDictionary.php
+	modified:   wp-includes/Requests/src/Utility/FilteredIterator.php
+	deleted:    wp-includes/SimplePie/Author.php
+	deleted:    wp-includes/SimplePie/Cache.php
+	deleted:    wp-includes/SimplePie/Cache/Base.php
+	deleted:    wp-includes/SimplePie/Cache/DB.php
+	deleted:    wp-includes/SimplePie/Cache/File.php
+	deleted:    wp-includes/SimplePie/Cache/Memcache.php
+	deleted:    wp-includes/SimplePie/Cache/Memcached.php
+	deleted:    wp-includes/SimplePie/Cache/MySQL.php
+	deleted:    wp-includes/SimplePie/Cache/Redis.php
+	deleted:    wp-includes/SimplePie/Caption.php
+	deleted:    wp-includes/SimplePie/Category.php
+	deleted:    wp-includes/SimplePie/Content/Type/Sniffer.php
+	deleted:    wp-includes/SimplePie/Copyright.php
+	deleted:    wp-includes/SimplePie/Core.php
+	deleted:    wp-includes/SimplePie/Credit.php
+	deleted:    wp-includes/SimplePie/Decode/HTML/Entities.php
+	deleted:    wp-includes/SimplePie/Enclosure.php
+	deleted:    wp-includes/SimplePie/Exception.php
+	deleted:    wp-includes/SimplePie/File.php
+	deleted:    wp-includes/SimplePie/HTTP/Parser.php
+	deleted:    wp-includes/SimplePie/IRI.php
+	deleted:    wp-includes/SimplePie/Item.php
+	deleted:    wp-includes/SimplePie/Locator.php
+	deleted:    wp-includes/SimplePie/Misc.php
+	deleted:    wp-includes/SimplePie/Net/IPv6.php
+	deleted:    wp-includes/SimplePie/Parse/Date.php
+	deleted:    wp-includes/SimplePie/Parser.php
+	deleted:    wp-includes/SimplePie/Rating.php
+	deleted:    wp-includes/SimplePie/Registry.php
+	deleted:    wp-includes/SimplePie/Restriction.php
+	deleted:    wp-includes/SimplePie/Sanitize.php
+	deleted:    wp-includes/SimplePie/Source.php
+	deleted:    wp-includes/SimplePie/XML/Declaration/Parser.php
+	deleted:    wp-includes/SimplePie/gzdecode.php
+	modified:   wp-includes/Text/Diff.php
+	modified:   wp-includes/Text/Diff/Renderer.php
+	modified:   wp-includes/admin-bar.php
+	deleted:    wp-includes/assets/script-loader-packages.min.php
+	modified:   wp-includes/assets/script-loader-packages.php
+	deleted:    wp-includes/assets/script-loader-react-refresh-entry.min.php
+	deleted:    wp-includes/assets/script-loader-react-refresh-entry.php
+	deleted:    wp-includes/assets/script-loader-react-refresh-runtime.min.php
+	deleted:    wp-includes/assets/script-loader-react-refresh-runtime.php
+	modified:   wp-includes/atomlib.php
+	modified:   wp-includes/author-template.php
+	modified:   wp-includes/block-bindings.php
+	modified:   wp-includes/block-editor.php
+	modified:   wp-includes/block-patterns.php
+	modified:   wp-includes/block-patterns/query-large-title-posts.php
+	modified:   wp-includes/block-patterns/social-links-shared-background-color.php
+	modified:   wp-includes/block-supports/background.php
+	modified:   wp-includes/block-supports/border.php
+	modified:   wp-includes/block-supports/colors.php
+	modified:   wp-includes/block-supports/custom-classname.php
+	modified:   wp-includes/block-supports/dimensions.php
+	modified:   wp-includes/block-supports/duotone.php
+	modified:   wp-includes/block-supports/elements.php
+	modified:   wp-includes/block-supports/layout.php
+	modified:   wp-includes/block-supports/position.php
+	modified:   wp-includes/block-supports/settings.php
+	modified:   wp-includes/block-supports/shadow.php
+	modified:   wp-includes/block-supports/spacing.php
+	modified:   wp-includes/block-supports/typography.php
+	modified:   wp-includes/block-supports/utils.php
+	modified:   wp-includes/block-template-utils.php
+	modified:   wp-includes/block-template.php
+	modified:   wp-includes/blocks.php
+	modified:   wp-includes/blocks/archives.php
+	modified:   wp-includes/blocks/archives/block.json
+	deleted:    wp-includes/blocks/archives/editor-rtl.css
+	deleted:    wp-includes/blocks/archives/editor-rtl.min.css
+	deleted:    wp-includes/blocks/archives/editor.css
+	deleted:    wp-includes/blocks/archives/editor.min.css
+	modified:   wp-includes/blocks/archives/style-rtl.css
+	modified:   wp-includes/blocks/archives/style.css
+	modified:   wp-includes/blocks/audio/block.json
+	modified:   wp-includes/blocks/audio/editor-rtl.css
+	modified:   wp-includes/blocks/audio/editor.css
+	modified:   wp-includes/blocks/audio/style-rtl.css
+	modified:   wp-includes/blocks/audio/style-rtl.min.css
+	modified:   wp-includes/blocks/audio/style.css
+	modified:   wp-includes/blocks/audio/style.min.css
+	modified:   wp-includes/blocks/audio/theme-rtl.css
+	modified:   wp-includes/blocks/audio/theme-rtl.min.css
+	modified:   wp-includes/blocks/audio/theme.css
+	modified:   wp-includes/blocks/audio/theme.min.css
+	modified:   wp-includes/blocks/avatar.php
+	modified:   wp-includes/blocks/avatar/block.json
+	modified:   wp-includes/blocks/avatar/editor-rtl.css
+	modified:   wp-includes/blocks/avatar/editor-rtl.min.css
+	modified:   wp-includes/blocks/avatar/editor.css
+	modified:   wp-includes/blocks/avatar/editor.min.css
+	modified:   wp-includes/blocks/avatar/style-rtl.css
+	modified:   wp-includes/blocks/avatar/style.css
+	modified:   wp-includes/blocks/block.php
+	modified:   wp-includes/blocks/block/block.json
+	deleted:    wp-includes/blocks/block/editor-rtl.css
+	deleted:    wp-includes/blocks/block/editor-rtl.min.css
+	deleted:    wp-includes/blocks/block/editor.css
+	deleted:    wp-includes/blocks/block/editor.min.css
+	modified:   wp-includes/blocks/blocks-json.php
+	modified:   wp-includes/blocks/button/block.json
+	modified:   wp-includes/blocks/button/editor-rtl.css
+	modified:   wp-includes/blocks/button/editor-rtl.min.css
+	modified:   wp-includes/blocks/button/editor.css
+	modified:   wp-includes/blocks/button/editor.min.css
+	modified:   wp-includes/blocks/button/style-rtl.css
+	modified:   wp-includes/blocks/button/style-rtl.min.css
+	modified:   wp-includes/blocks/button/style.css
+	modified:   wp-includes/blocks/button/style.min.css
+	modified:   wp-includes/blocks/buttons/block.json
+	modified:   wp-includes/blocks/buttons/editor-rtl.css
+	modified:   wp-includes/blocks/buttons/editor-rtl.min.css
+	modified:   wp-includes/blocks/buttons/editor.css
+	modified:   wp-includes/blocks/buttons/editor.min.css
+	modified:   wp-includes/blocks/buttons/style-rtl.css
+	modified:   wp-includes/blocks/buttons/style-rtl.min.css
+	modified:   wp-includes/blocks/buttons/style.css
+	modified:   wp-includes/blocks/buttons/style.min.css
+	modified:   wp-includes/blocks/calendar.php
+	modified:   wp-includes/blocks/calendar/block.json
+	modified:   wp-includes/blocks/calendar/style-rtl.css
+	modified:   wp-includes/blocks/calendar/style-rtl.min.css
+	modified:   wp-includes/blocks/calendar/style.css
+	modified:   wp-includes/blocks/calendar/style.min.css
+	modified:   wp-includes/blocks/categories.php
+	modified:   wp-includes/blocks/categories/block.json
+	modified:   wp-includes/blocks/categories/editor-rtl.css
+	modified:   wp-includes/blocks/categories/editor-rtl.min.css
+	modified:   wp-includes/blocks/categories/editor.css
+	modified:   wp-includes/blocks/categories/editor.min.css
+	modified:   wp-includes/blocks/categories/style-rtl.css
+	modified:   wp-includes/blocks/categories/style-rtl.min.css
+	modified:   wp-includes/blocks/categories/style.css
+	modified:   wp-includes/blocks/categories/style.min.css
+	modified:   wp-includes/blocks/code/block.json
+	modified:   wp-includes/blocks/code/editor-rtl.css
+	modified:   wp-includes/blocks/code/editor.css
+	modified:   wp-includes/blocks/code/style-rtl.css
+	modified:   wp-includes/blocks/code/style-rtl.min.css
+	modified:   wp-includes/blocks/code/style.css
+	modified:   wp-includes/blocks/code/style.min.css
+	modified:   wp-includes/blocks/code/theme-rtl.css
+	modified:   wp-includes/blocks/code/theme.css
+	modified:   wp-includes/blocks/column/block.json
+	modified:   wp-includes/blocks/columns/block.json
+	modified:   wp-includes/blocks/columns/editor-rtl.css
+	modified:   wp-includes/blocks/columns/editor.css
+	modified:   wp-includes/blocks/columns/style-rtl.css
+	modified:   wp-includes/blocks/columns/style-rtl.min.css
+	modified:   wp-includes/blocks/columns/style.css
+	modified:   wp-includes/blocks/columns/style.min.css
+	modified:   wp-includes/blocks/comment-author-name.php
+	modified:   wp-includes/blocks/comment-author-name/block.json
+	modified:   wp-includes/blocks/comment-content.php
+	modified:   wp-includes/blocks/comment-content/block.json
+	modified:   wp-includes/blocks/comment-content/style-rtl.css
+	modified:   wp-includes/blocks/comment-content/style-rtl.min.css
+	modified:   wp-includes/blocks/comment-content/style.css
+	modified:   wp-includes/blocks/comment-content/style.min.css
+	modified:   wp-includes/blocks/comment-date.php
+	modified:   wp-includes/blocks/comment-date/block.json
+	modified:   wp-includes/blocks/comment-edit-link.php
+	modified:   wp-includes/blocks/comment-edit-link/block.json
+	modified:   wp-includes/blocks/comment-reply-link.php
+	modified:   wp-includes/blocks/comment-reply-link/block.json
+	modified:   wp-includes/blocks/comment-template.php
+	modified:   wp-includes/blocks/comment-template/block.json
+	modified:   wp-includes/blocks/comment-template/style-rtl.css
+	modified:   wp-includes/blocks/comment-template/style-rtl.min.css
+	modified:   wp-includes/blocks/comment-template/style.css
+	modified:   wp-includes/blocks/comment-template/style.min.css
+	modified:   wp-includes/blocks/comments-pagination-next.php
+	modified:   wp-includes/blocks/comments-pagination-next/block.json
+	modified:   wp-includes/blocks/comments-pagination-numbers.php
+	modified:   wp-includes/blocks/comments-pagination-numbers/block.json
+	modified:   wp-includes/blocks/comments-pagination-numbers/editor-rtl.css
+	modified:   wp-includes/blocks/comments-pagination-numbers/editor.css
+	modified:   wp-includes/blocks/comments-pagination-previous.php
+	modified:   wp-includes/blocks/comments-pagination-previous/block.json
+	modified:   wp-includes/blocks/comments-pagination.php
+	modified:   wp-includes/blocks/comments-pagination/block.json
+	modified:   wp-includes/blocks/comments-pagination/editor-rtl.css
+	modified:   wp-includes/blocks/comments-pagination/editor-rtl.min.css
+	modified:   wp-includes/blocks/comments-pagination/editor.css
+	modified:   wp-includes/blocks/comments-pagination/editor.min.css
+	modified:   wp-includes/blocks/comments-pagination/style-rtl.css
+	modified:   wp-includes/blocks/comments-pagination/style-rtl.min.css
+	modified:   wp-includes/blocks/comments-pagination/style.css
+	modified:   wp-includes/blocks/comments-pagination/style.min.css
+	modified:   wp-includes/blocks/comments-title.php
+	modified:   wp-includes/blocks/comments-title/block.json
+	modified:   wp-includes/blocks/comments-title/editor-rtl.css
+	modified:   wp-includes/blocks/comments-title/editor.css
+	modified:   wp-includes/blocks/comments.php
+	modified:   wp-includes/blocks/comments/block.json
+	modified:   wp-includes/blocks/comments/editor-rtl.css
+	modified:   wp-includes/blocks/comments/editor-rtl.min.css
+	modified:   wp-includes/blocks/comments/editor.css
+	modified:   wp-includes/blocks/comments/editor.min.css
+	modified:   wp-includes/blocks/comments/style-rtl.css
+	modified:   wp-includes/blocks/comments/style-rtl.min.css
+	modified:   wp-includes/blocks/comments/style.css
+	modified:   wp-includes/blocks/comments/style.min.css
+	modified:   wp-includes/blocks/cover.php
+	modified:   wp-includes/blocks/cover/block.json
+	modified:   wp-includes/blocks/cover/editor-rtl.css
+	modified:   wp-includes/blocks/cover/editor-rtl.min.css
+	modified:   wp-includes/blocks/cover/editor.css
+	modified:   wp-includes/blocks/cover/editor.min.css
+	modified:   wp-includes/blocks/cover/style-rtl.css
+	modified:   wp-includes/blocks/cover/style-rtl.min.css
+	modified:   wp-includes/blocks/cover/style.css
+	modified:   wp-includes/blocks/cover/style.min.css
+	modified:   wp-includes/blocks/details/block.json
+	modified:   wp-includes/blocks/details/editor-rtl.css
+	modified:   wp-includes/blocks/details/editor.css
+	modified:   wp-includes/blocks/details/style-rtl.css
+	modified:   wp-includes/blocks/details/style-rtl.min.css
+	modified:   wp-includes/blocks/details/style.css
+	modified:   wp-includes/blocks/details/style.min.css
+	modified:   wp-includes/blocks/embed/block.json
+	modified:   wp-includes/blocks/embed/editor-rtl.css
+	modified:   wp-includes/blocks/embed/editor-rtl.min.css
+	modified:   wp-includes/blocks/embed/editor.css
+	modified:   wp-includes/blocks/embed/editor.min.css
+	modified:   wp-includes/blocks/embed/style-rtl.css
+	modified:   wp-includes/blocks/embed/style-rtl.min.css
+	modified:   wp-includes/blocks/embed/style.css
+	modified:   wp-includes/blocks/embed/style.min.css
+	modified:   wp-includes/blocks/embed/theme-rtl.css
+	modified:   wp-includes/blocks/embed/theme-rtl.min.css
+	modified:   wp-includes/blocks/embed/theme.css
+	modified:   wp-includes/blocks/embed/theme.min.css
+	modified:   wp-includes/blocks/file.php
+	modified:   wp-includes/blocks/file/block.json
+	modified:   wp-includes/blocks/file/editor-rtl.css
+	modified:   wp-includes/blocks/file/editor-rtl.min.css
+	modified:   wp-includes/blocks/file/editor.css
+	modified:   wp-includes/blocks/file/editor.min.css
+	modified:   wp-includes/blocks/file/style-rtl.css
+	modified:   wp-includes/blocks/file/style-rtl.min.css
+	modified:   wp-includes/blocks/file/style.css
+	modified:   wp-includes/blocks/file/style.min.css
+	deleted:    wp-includes/blocks/file/view.asset.php
+	deleted:    wp-includes/blocks/file/view.js
+	deleted:    wp-includes/blocks/file/view.min.asset.php
+	deleted:    wp-includes/blocks/file/view.min.js
+	modified:   wp-includes/blocks/footnotes.php
+	modified:   wp-includes/blocks/footnotes/block.json
+	modified:   wp-includes/blocks/footnotes/style-rtl.css
+	modified:   wp-includes/blocks/footnotes/style.css
+	modified:   wp-includes/blocks/freeform/block.json
+	modified:   wp-includes/blocks/freeform/editor-rtl.css
+	modified:   wp-includes/blocks/freeform/editor-rtl.min.css
+	modified:   wp-includes/blocks/freeform/editor.css
+	modified:   wp-includes/blocks/freeform/editor.min.css
+	modified:   wp-includes/blocks/gallery.php
+	modified:   wp-includes/blocks/gallery/block.json
+	modified:   wp-includes/blocks/gallery/editor-rtl.css
+	modified:   wp-includes/blocks/gallery/editor-rtl.min.css
+	modified:   wp-includes/blocks/gallery/editor.css
+	modified:   wp-includes/blocks/gallery/editor.min.css
+	modified:   wp-includes/blocks/gallery/style-rtl.css
+	modified:   wp-includes/blocks/gallery/style-rtl.min.css
+	modified:   wp-includes/blocks/gallery/style.css
+	modified:   wp-includes/blocks/gallery/style.min.css
+	modified:   wp-includes/blocks/gallery/theme-rtl.css
+	modified:   wp-includes/blocks/gallery/theme-rtl.min.css
+	modified:   wp-includes/blocks/gallery/theme.css
+	modified:   wp-includes/blocks/gallery/theme.min.css
+	modified:   wp-includes/blocks/group/block.json
+	modified:   wp-includes/blocks/group/editor-rtl.css
+	modified:   wp-includes/blocks/group/editor-rtl.min.css
+	modified:   wp-includes/blocks/group/editor.css
+	modified:   wp-includes/blocks/group/editor.min.css
+	modified:   wp-includes/blocks/group/style-rtl.css
+	modified:   wp-includes/blocks/group/style-rtl.min.css
+	modified:   wp-includes/blocks/group/style.css
+	modified:   wp-includes/blocks/group/style.min.css
+	modified:   wp-includes/blocks/group/theme-rtl.css
+	modified:   wp-includes/blocks/group/theme-rtl.min.css
+	modified:   wp-includes/blocks/group/theme.css
+	modified:   wp-includes/blocks/group/theme.min.css
+	modified:   wp-includes/blocks/heading.php
+	modified:   wp-includes/blocks/heading/block.json
+	modified:   wp-includes/blocks/heading/style-rtl.css
+	modified:   wp-includes/blocks/heading/style-rtl.min.css
+	modified:   wp-includes/blocks/heading/style.css
+	modified:   wp-includes/blocks/heading/style.min.css
+	modified:   wp-includes/blocks/home-link.php
+	modified:   wp-includes/blocks/home-link/block.json
+	modified:   wp-includes/blocks/html/block.json
+	modified:   wp-includes/blocks/html/editor-rtl.css
+	modified:   wp-includes/blocks/html/editor-rtl.min.css
+	modified:   wp-includes/blocks/html/editor.css
+	modified:   wp-includes/blocks/html/editor.min.css
+	modified:   wp-includes/blocks/image.php
+	modified:   wp-includes/blocks/image/block.json
+	modified:   wp-includes/blocks/image/editor-rtl.css
+	modified:   wp-includes/blocks/image/editor-rtl.min.css
+	modified:   wp-includes/blocks/image/editor.css
+	modified:   wp-includes/blocks/image/editor.min.css
+	modified:   wp-includes/blocks/image/style-rtl.css
+	modified:   wp-includes/blocks/image/style-rtl.min.css
+	modified:   wp-includes/blocks/image/style.css
+	modified:   wp-includes/blocks/image/style.min.css
+	modified:   wp-includes/blocks/image/theme-rtl.css
+	modified:   wp-includes/blocks/image/theme-rtl.min.css
+	modified:   wp-includes/blocks/image/theme.css
+	modified:   wp-includes/blocks/image/theme.min.css
+	deleted:    wp-includes/blocks/image/view.asset.php
+	deleted:    wp-includes/blocks/image/view.js
+	deleted:    wp-includes/blocks/image/view.min.asset.php
+	deleted:    wp-includes/blocks/image/view.min.js
+	modified:   wp-includes/blocks/index.php
+	modified:   wp-includes/blocks/latest-comments.php
+	modified:   wp-includes/blocks/latest-comments/block.json
+	modified:   wp-includes/blocks/latest-comments/style-rtl.css
+	modified:   wp-includes/blocks/latest-comments/style-rtl.min.css
+	modified:   wp-includes/blocks/latest-comments/style.css
+	modified:   wp-includes/blocks/latest-comments/style.min.css
+	modified:   wp-includes/blocks/latest-posts.php
+	modified:   wp-includes/blocks/latest-posts/block.json
+	modified:   wp-includes/blocks/latest-posts/editor-rtl.css
+	modified:   wp-includes/blocks/latest-posts/editor-rtl.min.css
+	modified:   wp-includes/blocks/latest-posts/editor.css
+	modified:   wp-includes/blocks/latest-posts/editor.min.css
+	modified:   wp-includes/blocks/latest-posts/style-rtl.css
+	modified:   wp-includes/blocks/latest-posts/style-rtl.min.css
+	modified:   wp-includes/blocks/latest-posts/style.css
+	modified:   wp-includes/blocks/latest-posts/style.min.css
+	modified:   wp-includes/blocks/legacy-widget.php
+	modified:   wp-includes/blocks/list-item/block.json
+	modified:   wp-includes/blocks/list/block.json
+	modified:   wp-includes/blocks/list/style-rtl.css
+	modified:   wp-includes/blocks/list/style-rtl.min.css
+	modified:   wp-includes/blocks/list/style.css
+	modified:   wp-includes/blocks/list/style.min.css
+	modified:   wp-includes/blocks/loginout.php
+	modified:   wp-includes/blocks/loginout/block.json
+	modified:   wp-includes/blocks/media-text/block.json
+	modified:   wp-includes/blocks/media-text/editor-rtl.css
+	modified:   wp-includes/blocks/media-text/editor-rtl.min.css
+	modified:   wp-includes/blocks/media-text/editor.css
+	modified:   wp-includes/blocks/media-text/editor.min.css
+	modified:   wp-includes/blocks/media-text/style-rtl.css
+	modified:   wp-includes/blocks/media-text/style-rtl.min.css
+	modified:   wp-includes/blocks/media-text/style.css
+	modified:   wp-includes/blocks/media-text/style.min.css
+	modified:   wp-includes/blocks/missing/block.json
+	modified:   wp-includes/blocks/more/block.json
+	modified:   wp-includes/blocks/more/editor-rtl.css
+	modified:   wp-includes/blocks/more/editor-rtl.min.css
+	modified:   wp-includes/blocks/more/editor.css
+	modified:   wp-includes/blocks/more/editor.min.css
+	modified:   wp-includes/blocks/navigation-link.php
+	modified:   wp-includes/blocks/navigation-link/block.json
+	modified:   wp-includes/blocks/navigation-link/editor-rtl.css
+	modified:   wp-includes/blocks/navigation-link/editor-rtl.min.css
+	modified:   wp-includes/blocks/navigation-link/editor.css
+	modified:   wp-includes/blocks/navigation-link/editor.min.css
+	modified:   wp-includes/blocks/navigation-link/style-rtl.css
+	modified:   wp-includes/blocks/navigation-link/style-rtl.min.css
+	modified:   wp-includes/blocks/navigation-link/style.css
+	modified:   wp-includes/blocks/navigation-link/style.min.css
+	modified:   wp-includes/blocks/navigation-submenu.php
+	modified:   wp-includes/blocks/navigation-submenu/block.json
+	modified:   wp-includes/blocks/navigation-submenu/editor-rtl.css
+	modified:   wp-includes/blocks/navigation-submenu/editor-rtl.min.css
+	modified:   wp-includes/blocks/navigation-submenu/editor.css
+	modified:   wp-includes/blocks/navigation-submenu/editor.min.css
+	modified:   wp-includes/blocks/navigation.php
+	modified:   wp-includes/blocks/navigation/block.json
+	modified:   wp-includes/blocks/navigation/editor-rtl.css
+	modified:   wp-includes/blocks/navigation/editor-rtl.min.css
+	modified:   wp-includes/blocks/navigation/editor.css
+	modified:   wp-includes/blocks/navigation/editor.min.css
+	modified:   wp-includes/blocks/navigation/style-rtl.css
+	modified:   wp-includes/blocks/navigation/style-rtl.min.css
+	modified:   wp-includes/blocks/navigation/style.css
+	modified:   wp-includes/blocks/navigation/style.min.css
+	deleted:    wp-includes/blocks/navigation/view-modal.asset.php
+	deleted:    wp-includes/blocks/navigation/view-modal.min.asset.php
+	deleted:    wp-includes/blocks/navigation/view.asset.php
+	deleted:    wp-includes/blocks/navigation/view.js
+	deleted:    wp-includes/blocks/navigation/view.min.asset.php
+	deleted:    wp-includes/blocks/navigation/view.min.js
+	modified:   wp-includes/blocks/nextpage/block.json
+	modified:   wp-includes/blocks/nextpage/editor-rtl.css
+	modified:   wp-includes/blocks/nextpage/editor-rtl.min.css
+	modified:   wp-includes/blocks/nextpage/editor.css
+	modified:   wp-includes/blocks/nextpage/editor.min.css
+	modified:   wp-includes/blocks/page-list-item.php
+	modified:   wp-includes/blocks/page-list-item/block.json
+	modified:   wp-includes/blocks/page-list.php
+	modified:   wp-includes/blocks/page-list/block.json
+	modified:   wp-includes/blocks/page-list/editor-rtl.css
+	modified:   wp-includes/blocks/page-list/editor-rtl.min.css
+	modified:   wp-includes/blocks/page-list/editor.css
+	modified:   wp-includes/blocks/page-list/editor.min.css
+	modified:   wp-includes/blocks/page-list/style-rtl.css
+	modified:   wp-includes/blocks/page-list/style-rtl.min.css
+	modified:   wp-includes/blocks/page-list/style.css
+	modified:   wp-includes/blocks/page-list/style.min.css
+	modified:   wp-includes/blocks/paragraph/block.json
+	modified:   wp-includes/blocks/paragraph/editor-rtl.css
+	modified:   wp-includes/blocks/paragraph/editor-rtl.min.css
+	modified:   wp-includes/blocks/paragraph/editor.css
+	modified:   wp-includes/blocks/paragraph/editor.min.css
+	modified:   wp-includes/blocks/paragraph/style-rtl.css
+	modified:   wp-includes/blocks/paragraph/style-rtl.min.css
+	modified:   wp-includes/blocks/paragraph/style.css
+	modified:   wp-includes/blocks/paragraph/style.min.css
+	modified:   wp-includes/blocks/pattern.php
+	modified:   wp-includes/blocks/pattern/block.json
+	modified:   wp-includes/blocks/post-author-biography.php
+	modified:   wp-includes/blocks/post-author-biography/block.json
+	modified:   wp-includes/blocks/post-author-name.php
+	modified:   wp-includes/blocks/post-author-name/block.json
+	modified:   wp-includes/blocks/post-author.php
+	modified:   wp-includes/blocks/post-author/block.json
+	modified:   wp-includes/blocks/post-author/style-rtl.css
+	modified:   wp-includes/blocks/post-author/style-rtl.min.css
+	modified:   wp-includes/blocks/post-author/style.css
+	modified:   wp-includes/blocks/post-author/style.min.css
+	modified:   wp-includes/blocks/post-comments-form.php
+	modified:   wp-includes/blocks/post-comments-form/block.json
+	modified:   wp-includes/blocks/post-comments-form/editor-rtl.css
+	modified:   wp-includes/blocks/post-comments-form/editor.css
+	modified:   wp-includes/blocks/post-comments-form/style-rtl.css
+	modified:   wp-includes/blocks/post-comments-form/style-rtl.min.css
+	modified:   wp-includes/blocks/post-comments-form/style.css
+	modified:   wp-includes/blocks/post-comments-form/style.min.css
+	modified:   wp-includes/blocks/post-content.php
+	modified:   wp-includes/blocks/post-content/block.json
+	deleted:    wp-includes/blocks/post-content/editor-rtl.css
+	deleted:    wp-includes/blocks/post-content/editor-rtl.min.css
+	deleted:    wp-includes/blocks/post-content/editor.css
+	deleted:    wp-includes/blocks/post-content/editor.min.css
+	modified:   wp-includes/blocks/post-date.php
+	modified:   wp-includes/blocks/post-date/block.json
+	modified:   wp-includes/blocks/post-date/style-rtl.css
+	modified:   wp-includes/blocks/post-date/style.css
+	modified:   wp-includes/blocks/post-excerpt.php
+	modified:   wp-includes/blocks/post-excerpt/block.json
+	modified:   wp-includes/blocks/post-excerpt/editor-rtl.css
+	modified:   wp-includes/blocks/post-excerpt/editor.css
+	modified:   wp-includes/blocks/post-excerpt/style-rtl.css
+	modified:   wp-includes/blocks/post-excerpt/style-rtl.min.css
+	modified:   wp-includes/blocks/post-excerpt/style.css
+	modified:   wp-includes/blocks/post-excerpt/style.min.css
+	modified:   wp-includes/blocks/post-featured-image.php
+	modified:   wp-includes/blocks/post-featured-image/block.json
+	modified:   wp-includes/blocks/post-featured-image/editor-rtl.css
+	modified:   wp-includes/blocks/post-featured-image/editor-rtl.min.css
+	modified:   wp-includes/blocks/post-featured-image/editor.css
+	modified:   wp-includes/blocks/post-featured-image/editor.min.css
+	modified:   wp-includes/blocks/post-featured-image/style-rtl.css
+	modified:   wp-includes/blocks/post-featured-image/style-rtl.min.css
+	modified:   wp-includes/blocks/post-featured-image/style.css
+	modified:   wp-includes/blocks/post-featured-image/style.min.css
+	modified:   wp-includes/blocks/post-navigation-link.php
+	modified:   wp-includes/blocks/post-navigation-link/block.json
+	modified:   wp-includes/blocks/post-navigation-link/style-rtl.css
+	modified:   wp-includes/blocks/post-navigation-link/style-rtl.min.css
+	modified:   wp-includes/blocks/post-navigation-link/style.css
+	modified:   wp-includes/blocks/post-navigation-link/style.min.css
+	modified:   wp-includes/blocks/post-template.php
+	modified:   wp-includes/blocks/post-template/block.json
+	deleted:    wp-includes/blocks/post-template/editor-rtl.css
+	deleted:    wp-includes/blocks/post-template/editor-rtl.min.css
+	deleted:    wp-includes/blocks/post-template/editor.css
+	deleted:    wp-includes/blocks/post-template/editor.min.css
+	modified:   wp-includes/blocks/post-template/style-rtl.css
+	modified:   wp-includes/blocks/post-template/style-rtl.min.css
+	modified:   wp-includes/blocks/post-template/style.css
+	modified:   wp-includes/blocks/post-template/style.min.css
+	modified:   wp-includes/blocks/post-terms.php
+	modified:   wp-includes/blocks/post-terms/block.json
+	modified:   wp-includes/blocks/post-terms/style-rtl.css
+	modified:   wp-includes/blocks/post-terms/style.css
+	modified:   wp-includes/blocks/post-title.php
+	modified:   wp-includes/blocks/post-title/block.json
+	modified:   wp-includes/blocks/post-title/style-rtl.css
+	modified:   wp-includes/blocks/post-title/style-rtl.min.css
+	modified:   wp-includes/blocks/post-title/style.css
+	modified:   wp-includes/blocks/post-title/style.min.css
+	modified:   wp-includes/blocks/preformatted/block.json
+	modified:   wp-includes/blocks/preformatted/style-rtl.css
+	modified:   wp-includes/blocks/preformatted/style-rtl.min.css
+	modified:   wp-includes/blocks/preformatted/style.css
+	modified:   wp-includes/blocks/preformatted/style.min.css
+	modified:   wp-includes/blocks/pullquote/block.json
+	modified:   wp-includes/blocks/pullquote/editor-rtl.css
+	modified:   wp-includes/blocks/pullquote/editor-rtl.min.css
+	modified:   wp-includes/blocks/pullquote/editor.css
+	modified:   wp-includes/blocks/pullquote/editor.min.css
+	modified:   wp-includes/blocks/pullquote/style-rtl.css
+	modified:   wp-includes/blocks/pullquote/style-rtl.min.css
+	modified:   wp-includes/blocks/pullquote/style.css
+	modified:   wp-includes/blocks/pullquote/style.min.css
+	modified:   wp-includes/blocks/pullquote/theme-rtl.css
+	modified:   wp-includes/blocks/pullquote/theme-rtl.min.css
+	modified:   wp-includes/blocks/pullquote/theme.css
+	modified:   wp-includes/blocks/pullquote/theme.min.css
+	modified:   wp-includes/blocks/query-no-results.php
+	modified:   wp-includes/blocks/query-no-results/block.json
+	modified:   wp-includes/blocks/query-pagination-next.php
+	modified:   wp-includes/blocks/query-pagination-next/block.json
+	modified:   wp-includes/blocks/query-pagination-numbers.php
+	modified:   wp-includes/blocks/query-pagination-numbers/block.json
+	modified:   wp-includes/blocks/query-pagination-numbers/editor-rtl.css
+	modified:   wp-includes/blocks/query-pagination-numbers/editor.css
+	modified:   wp-includes/blocks/query-pagination-previous.php
+	modified:   wp-includes/blocks/query-pagination-previous/block.json
+	modified:   wp-includes/blocks/query-pagination.php
+	modified:   wp-includes/blocks/query-pagination/block.json
+	modified:   wp-includes/blocks/query-pagination/editor-rtl.css
+	modified:   wp-includes/blocks/query-pagination/editor-rtl.min.css
+	modified:   wp-includes/blocks/query-pagination/editor.css
+	modified:   wp-includes/blocks/query-pagination/editor.min.css
+	modified:   wp-includes/blocks/query-pagination/style-rtl.css
+	modified:   wp-includes/blocks/query-pagination/style-rtl.min.css
+	modified:   wp-includes/blocks/query-pagination/style.css
+	modified:   wp-includes/blocks/query-pagination/style.min.css
+	modified:   wp-includes/blocks/query-title.php
+	modified:   wp-includes/blocks/query-title/block.json
+	modified:   wp-includes/blocks/query-title/style-rtl.css
+	modified:   wp-includes/blocks/query-title/style.css
+	modified:   wp-includes/blocks/query.php
+	modified:   wp-includes/blocks/query/block.json
+	modified:   wp-includes/blocks/query/editor-rtl.css
+	modified:   wp-includes/blocks/query/editor-rtl.min.css
+	modified:   wp-includes/blocks/query/editor.css
+	modified:   wp-includes/blocks/query/editor.min.css
+	deleted:    wp-includes/blocks/query/view.asset.php
+	deleted:    wp-includes/blocks/query/view.js
+	deleted:    wp-includes/blocks/query/view.min.asset.php
+	deleted:    wp-includes/blocks/query/view.min.js
+	modified:   wp-includes/blocks/quote/block.json
+	modified:   wp-includes/blocks/quote/style-rtl.css
+	modified:   wp-includes/blocks/quote/style.css
+	modified:   wp-includes/blocks/quote/theme-rtl.css
+	modified:   wp-includes/blocks/quote/theme-rtl.min.css
+	modified:   wp-includes/blocks/quote/theme.css
+	modified:   wp-includes/blocks/quote/theme.min.css
+	modified:   wp-includes/blocks/read-more.php
+	modified:   wp-includes/blocks/read-more/block.json
+	modified:   wp-includes/blocks/read-more/style-rtl.css
+	modified:   wp-includes/blocks/read-more/style-rtl.min.css
+	modified:   wp-includes/blocks/read-more/style.css
+	modified:   wp-includes/blocks/read-more/style.min.css
+	modified:   wp-includes/blocks/require-dynamic-blocks.php
+	modified:   wp-includes/blocks/require-static-blocks.php
+	modified:   wp-includes/blocks/rss.php
+	modified:   wp-includes/blocks/rss/block.json
+	modified:   wp-includes/blocks/rss/editor-rtl.css
+	modified:   wp-includes/blocks/rss/editor-rtl.min.css
+	modified:   wp-includes/blocks/rss/editor.css
+	modified:   wp-includes/blocks/rss/editor.min.css
+	modified:   wp-includes/blocks/rss/style-rtl.css
+	modified:   wp-includes/blocks/rss/style-rtl.min.css
+	modified:   wp-includes/blocks/rss/style.css
+	modified:   wp-includes/blocks/rss/style.min.css
+	modified:   wp-includes/blocks/search.php
+	modified:   wp-includes/blocks/search/block.json
+	modified:   wp-includes/blocks/search/editor-rtl.css
+	modified:   wp-includes/blocks/search/editor-rtl.min.css
+	modified:   wp-includes/blocks/search/editor.css
+	modified:   wp-includes/blocks/search/editor.min.css
+	modified:   wp-includes/blocks/search/style-rtl.css
+	modified:   wp-includes/blocks/search/style-rtl.min.css
+	modified:   wp-includes/blocks/search/style.css
+	modified:   wp-includes/blocks/search/style.min.css
+	modified:   wp-includes/blocks/search/theme-rtl.css
+	modified:   wp-includes/blocks/search/theme-rtl.min.css
+	modified:   wp-includes/blocks/search/theme.css
+	modified:   wp-includes/blocks/search/theme.min.css
+	deleted:    wp-includes/blocks/search/view.asset.php
+	deleted:    wp-includes/blocks/search/view.js
+	deleted:    wp-includes/blocks/search/view.min.asset.php
+	deleted:    wp-includes/blocks/search/view.min.js
+	modified:   wp-includes/blocks/separator/block.json
+	modified:   wp-includes/blocks/separator/editor-rtl.css
+	modified:   wp-includes/blocks/separator/editor-rtl.min.css
+	modified:   wp-includes/blocks/separator/editor.css
+	modified:   wp-includes/blocks/separator/editor.min.css
+	modified:   wp-includes/blocks/separator/style-rtl.css
+	modified:   wp-includes/blocks/separator/style-rtl.min.css
+	modified:   wp-includes/blocks/separator/style.css
+	modified:   wp-includes/blocks/separator/style.min.css
+	modified:   wp-includes/blocks/separator/theme-rtl.css
+	modified:   wp-includes/blocks/separator/theme.css
+	modified:   wp-includes/blocks/shortcode.php
+	modified:   wp-includes/blocks/shortcode/block.json
+	modified:   wp-includes/blocks/shortcode/editor-rtl.css
+	modified:   wp-includes/blocks/shortcode/editor-rtl.min.css
+	modified:   wp-includes/blocks/shortcode/editor.css
+	modified:   wp-includes/blocks/shortcode/editor.min.css
+	modified:   wp-includes/blocks/site-logo.php
+	modified:   wp-includes/blocks/site-logo/block.json
+	modified:   wp-includes/blocks/site-logo/editor-rtl.css
+	modified:   wp-includes/blocks/site-logo/editor-rtl.min.css
+	modified:   wp-includes/blocks/site-logo/editor.css
+	modified:   wp-includes/blocks/site-logo/editor.min.css
+	modified:   wp-includes/blocks/site-logo/style-rtl.css
+	modified:   wp-includes/blocks/site-logo/style-rtl.min.css
+	modified:   wp-includes/blocks/site-logo/style.css
+	modified:   wp-includes/blocks/site-logo/style.min.css
+	modified:   wp-includes/blocks/site-tagline.php
+	modified:   wp-includes/blocks/site-tagline/block.json
+	modified:   wp-includes/blocks/site-tagline/editor-rtl.css
+	modified:   wp-includes/blocks/site-tagline/editor.css
+	modified:   wp-includes/blocks/site-title.php
+	modified:   wp-includes/blocks/site-title/block.json
+	modified:   wp-includes/blocks/site-title/editor-rtl.css
+	modified:   wp-includes/blocks/site-title/editor-rtl.min.css
+	modified:   wp-includes/blocks/site-title/editor.css
+	modified:   wp-includes/blocks/site-title/editor.min.css
+	modified:   wp-includes/blocks/site-title/style-rtl.css
+	modified:   wp-includes/blocks/site-title/style-rtl.min.css
+	modified:   wp-includes/blocks/site-title/style.css
+	modified:   wp-includes/blocks/site-title/style.min.css
+	modified:   wp-includes/blocks/social-link.php
+	modified:   wp-includes/blocks/social-link/block.json
+	modified:   wp-includes/blocks/social-link/editor-rtl.css
+	modified:   wp-includes/blocks/social-link/editor-rtl.min.css
+	modified:   wp-includes/blocks/social-link/editor.css
+	modified:   wp-includes/blocks/social-link/editor.min.css
+	modified:   wp-includes/blocks/social-links/block.json
+	modified:   wp-includes/blocks/social-links/editor-rtl.css
+	modified:   wp-includes/blocks/social-links/editor-rtl.min.css
+	modified:   wp-includes/blocks/social-links/editor.css
+	modified:   wp-includes/blocks/social-links/editor.min.css
+	modified:   wp-includes/blocks/social-links/style-rtl.css
+	modified:   wp-includes/blocks/social-links/style-rtl.min.css
+	modified:   wp-includes/blocks/social-links/style.css
+	modified:   wp-includes/blocks/social-links/style.min.css
+	modified:   wp-includes/blocks/spacer/editor-rtl.css
+	modified:   wp-includes/blocks/spacer/editor-rtl.min.css
+	modified:   wp-includes/blocks/spacer/editor.css
+	modified:   wp-includes/blocks/spacer/editor.min.css
+	modified:   wp-includes/blocks/spacer/style-rtl.css
+	modified:   wp-includes/blocks/spacer/style.css
+	modified:   wp-includes/blocks/table/block.json
+	modified:   wp-includes/blocks/table/editor-rtl.css
+	modified:   wp-includes/blocks/table/editor-rtl.min.css
+	modified:   wp-includes/blocks/table/editor.css
+	modified:   wp-includes/blocks/table/editor.min.css
+	modified:   wp-includes/blocks/table/style-rtl.css
+	modified:   wp-includes/blocks/table/style-rtl.min.css
+	modified:   wp-includes/blocks/table/style.css
+	modified:   wp-includes/blocks/table/style.min.css
+	modified:   wp-includes/blocks/table/theme-rtl.css
+	modified:   wp-includes/blocks/table/theme-rtl.min.css
+	modified:   wp-includes/blocks/table/theme.css
+	modified:   wp-includes/blocks/table/theme.min.css
+	modified:   wp-includes/blocks/tag-cloud.php
+	modified:   wp-includes/blocks/tag-cloud/block.json
+	modified:   wp-includes/blocks/tag-cloud/style-rtl.css
+	modified:   wp-includes/blocks/tag-cloud/style-rtl.min.css
+	modified:   wp-includes/blocks/tag-cloud/style.css
+	modified:   wp-includes/blocks/tag-cloud/style.min.css
+	modified:   wp-includes/blocks/template-part.php
+	modified:   wp-includes/blocks/template-part/editor-rtl.css
+	modified:   wp-includes/blocks/template-part/editor-rtl.min.css
+	modified:   wp-includes/blocks/template-part/editor.css
+	modified:   wp-includes/blocks/template-part/editor.min.css
+	modified:   wp-includes/blocks/template-part/theme-rtl.css
+	modified:   wp-includes/blocks/template-part/theme-rtl.min.css
+	modified:   wp-includes/blocks/template-part/theme.css
+	modified:   wp-includes/blocks/template-part/theme.min.css
+	modified:   wp-includes/blocks/term-description.php
+	modified:   wp-includes/blocks/term-description/block.json
+	modified:   wp-includes/blocks/term-description/style-rtl.css
+	modified:   wp-includes/blocks/term-description/style-rtl.min.css
+	modified:   wp-includes/blocks/term-description/style.css
+	modified:   wp-includes/blocks/term-description/style.min.css
+	modified:   wp-includes/blocks/text-columns/editor-rtl.css
+	modified:   wp-includes/blocks/text-columns/editor.css
+	modified:   wp-includes/blocks/text-columns/style-rtl.css
+	modified:   wp-includes/blocks/text-columns/style-rtl.min.css
+	modified:   wp-includes/blocks/text-columns/style.css
+	modified:   wp-includes/blocks/text-columns/style.min.css
+	modified:   wp-includes/blocks/verse/block.json
+	modified:   wp-includes/blocks/verse/style-rtl.css
+	modified:   wp-includes/blocks/verse/style-rtl.min.css
+	modified:   wp-includes/blocks/verse/style.css
+	modified:   wp-includes/blocks/verse/style.min.css
+	modified:   wp-includes/blocks/video/block.json
+	modified:   wp-includes/blocks/video/editor-rtl.css
+	modified:   wp-includes/blocks/video/editor-rtl.min.css
+	modified:   wp-includes/blocks/video/editor.css
+	modified:   wp-includes/blocks/video/editor.min.css
+	modified:   wp-includes/blocks/video/style-rtl.css
+	modified:   wp-includes/blocks/video/style-rtl.min.css
+	modified:   wp-includes/blocks/video/style.css
+	modified:   wp-includes/blocks/video/style.min.css
+	modified:   wp-includes/blocks/video/theme-rtl.css
+	modified:   wp-includes/blocks/video/theme-rtl.min.css
+	modified:   wp-includes/blocks/video/theme.css
+	modified:   wp-includes/blocks/video/theme.min.css
+	modified:   wp-includes/blocks/widget-group.php
+	modified:   wp-includes/blocks/widget-group/block.json
+	modified:   wp-includes/bookmark-template.php
+	modified:   wp-includes/bookmark.php
+	modified:   wp-includes/cache-compat.php
+	modified:   wp-includes/cache.php
+	modified:   wp-includes/canonical.php
+	modified:   wp-includes/capabilities.php
+	modified:   wp-includes/category-template.php
+	modified:   wp-includes/category.php
+	modified:   wp-includes/certificates/ca-bundle.crt
+	modified:   wp-includes/class-IXR.php
+	modified:   wp-includes/class-avif-info.php
+	modified:   wp-includes/class-feed.php
+	modified:   wp-includes/class-json.php
+	modified:   wp-includes/class-phpass.php
+	modified:   wp-includes/class-pop3.php
+	modified:   wp-includes/class-simplepie.php
+	modified:   wp-includes/class-snoopy.php
+	modified:   wp-includes/class-walker-comment.php
+	modified:   wp-includes/class-walker-nav-menu.php
+	modified:   wp-includes/class-walker-page.php
+	modified:   wp-includes/class-wp-admin-bar.php
+	modified:   wp-includes/class-wp-ajax-response.php
+	modified:   wp-includes/class-wp-application-passwords.php
+	modified:   wp-includes/class-wp-block-bindings-registry.php
+	modified:   wp-includes/class-wp-block-bindings-source.php
+	modified:   wp-includes/class-wp-block-list.php
+	modified:   wp-includes/class-wp-block-parser-block.php
+	modified:   wp-includes/class-wp-block-parser-frame.php
+	modified:   wp-includes/class-wp-block-parser.php
+	modified:   wp-includes/class-wp-block-pattern-categories-registry.php
+	modified:   wp-includes/class-wp-block-patterns-registry.php
+	modified:   wp-includes/class-wp-block-styles-registry.php
+	modified:   wp-includes/class-wp-block-supports.php
+	modified:   wp-includes/class-wp-block-template.php
+	modified:   wp-includes/class-wp-block-type-registry.php
+	modified:   wp-includes/class-wp-block-type.php
+	modified:   wp-includes/class-wp-block.php
+	modified:   wp-includes/class-wp-classic-to-block-menu-converter.php
+	modified:   wp-includes/class-wp-comment-query.php
+	modified:   wp-includes/class-wp-comment.php
+	modified:   wp-includes/class-wp-customize-control.php
+	modified:   wp-includes/class-wp-customize-manager.php
+	modified:   wp-includes/class-wp-customize-nav-menus.php
+	modified:   wp-includes/class-wp-customize-panel.php
+	modified:   wp-includes/class-wp-customize-section.php
+	modified:   wp-includes/class-wp-customize-setting.php
+	modified:   wp-includes/class-wp-customize-widgets.php
+	modified:   wp-includes/class-wp-date-query.php
+	modified:   wp-includes/class-wp-dependencies.php
+	modified:   wp-includes/class-wp-dependency.php
+	modified:   wp-includes/class-wp-duotone.php
+	modified:   wp-includes/class-wp-editor.php
+	modified:   wp-includes/class-wp-embed.php
+	modified:   wp-includes/class-wp-error.php
+	modified:   wp-includes/class-wp-fatal-error-handler.php
+	modified:   wp-includes/class-wp-feed-cache-transient.php
+	modified:   wp-includes/class-wp-feed-cache.php
+	modified:   wp-includes/class-wp-hook.php
+	modified:   wp-includes/class-wp-http-cookie.php
+	modified:   wp-includes/class-wp-http-curl.php
+	modified:   wp-includes/class-wp-http-ixr-client.php
+	modified:   wp-includes/class-wp-http-requests-hooks.php
+	modified:   wp-includes/class-wp-http-requests-response.php
+	modified:   wp-includes/class-wp-http-response.php
+	modified:   wp-includes/class-wp-http-streams.php
+	modified:   wp-includes/class-wp-http.php
+	modified:   wp-includes/class-wp-image-editor-gd.php
+	modified:   wp-includes/class-wp-image-editor-imagick.php
+	modified:   wp-includes/class-wp-image-editor.php
+	modified:   wp-includes/class-wp-list-util.php
+	modified:   wp-includes/class-wp-locale-switcher.php
+	modified:   wp-includes/class-wp-locale.php
+	modified:   wp-includes/class-wp-meta-query.php
+	modified:   wp-includes/class-wp-metadata-lazyloader.php
+	modified:   wp-includes/class-wp-navigation-fallback.php
+	modified:   wp-includes/class-wp-network-query.php
+	modified:   wp-includes/class-wp-network.php
+	modified:   wp-includes/class-wp-object-cache.php
+	modified:   wp-includes/class-wp-oembed-controller.php
+	modified:   wp-includes/class-wp-oembed.php
+	modified:   wp-includes/class-wp-paused-extensions-storage.php
+	modified:   wp-includes/class-wp-plugin-dependencies.php
+	modified:   wp-includes/class-wp-post-type.php
+	modified:   wp-includes/class-wp-post.php
+	modified:   wp-includes/class-wp-query.php
+	modified:   wp-includes/class-wp-recovery-mode-cookie-service.php
+	modified:   wp-includes/class-wp-recovery-mode-email-service.php
+	modified:   wp-includes/class-wp-recovery-mode-key-service.php
+	modified:   wp-includes/class-wp-recovery-mode-link-service.php
+	modified:   wp-includes/class-wp-recovery-mode.php
+	modified:   wp-includes/class-wp-rewrite.php
+	modified:   wp-includes/class-wp-role.php
+	modified:   wp-includes/class-wp-roles.php
+	modified:   wp-includes/class-wp-script-modules.php
+	modified:   wp-includes/class-wp-scripts.php
+	modified:   wp-includes/class-wp-session-tokens.php
+	modified:   wp-includes/class-wp-simplepie-file.php
+	modified:   wp-includes/class-wp-simplepie-sanitize-kses.php
+	modified:   wp-includes/class-wp-site-query.php
+	modified:   wp-includes/class-wp-site.php
+	modified:   wp-includes/class-wp-styles.php
+	modified:   wp-includes/class-wp-tax-query.php
+	modified:   wp-includes/class-wp-taxonomy.php
+	modified:   wp-includes/class-wp-term-query.php
+	modified:   wp-includes/class-wp-term.php
+	modified:   wp-includes/class-wp-text-diff-renderer-table.php
+	modified:   wp-includes/class-wp-textdomain-registry.php
+	modified:   wp-includes/class-wp-theme-json-data.php
+	modified:   wp-includes/class-wp-theme-json-resolver.php
+	modified:   wp-includes/class-wp-theme-json-schema.php
+	modified:   wp-includes/class-wp-theme-json.php
+	modified:   wp-includes/class-wp-theme.php
+	modified:   wp-includes/class-wp-user-meta-session-tokens.php
+	modified:   wp-includes/class-wp-user-query.php
+	modified:   wp-includes/class-wp-user-request.php
+	modified:   wp-includes/class-wp-user.php
+	modified:   wp-includes/class-wp-walker.php
+	modified:   wp-includes/class-wp-widget-factory.php
+	modified:   wp-includes/class-wp-widget.php
+	modified:   wp-includes/class-wp-xmlrpc-server.php
+	modified:   wp-includes/class-wp.php
+	modified:   wp-includes/class-wpdb.php
+	modified:   wp-includes/comment-template.php
+	modified:   wp-includes/comment.php
+	modified:   wp-includes/compat.php
+	modified:   wp-includes/cron.php
+	modified:   wp-includes/css/admin-bar-rtl.css
+	modified:   wp-includes/css/admin-bar-rtl.min.css
+	modified:   wp-includes/css/admin-bar.css
+	modified:   wp-includes/css/admin-bar.min.css
+	modified:   wp-includes/css/buttons-rtl.css
+	modified:   wp-includes/css/buttons-rtl.min.css
+	modified:   wp-includes/css/buttons.css
+	modified:   wp-includes/css/buttons.min.css
+	modified:   wp-includes/css/classic-themes.css
+	modified:   wp-includes/css/customize-preview-rtl.css
+	modified:   wp-includes/css/customize-preview-rtl.min.css
+	modified:   wp-includes/css/customize-preview.css
+	modified:   wp-includes/css/customize-preview.min.css
+	modified:   wp-includes/css/dashicons.css
+	modified:   wp-includes/css/dashicons.min.css
+	modified:   wp-includes/css/dist/block-directory/style-rtl.css
+	modified:   wp-includes/css/dist/block-directory/style-rtl.min.css
+	modified:   wp-includes/css/dist/block-directory/style.css
+	modified:   wp-includes/css/dist/block-directory/style.min.css
+	modified:   wp-includes/css/dist/block-editor/content-rtl.css
+	modified:   wp-includes/css/dist/block-editor/content-rtl.min.css
+	modified:   wp-includes/css/dist/block-editor/content.css
+	modified:   wp-includes/css/dist/block-editor/content.min.css
+	deleted:    wp-includes/css/dist/block-editor/default-editor-styles-rtl.css
+	deleted:    wp-includes/css/dist/block-editor/default-editor-styles-rtl.min.css
+	deleted:    wp-includes/css/dist/block-editor/default-editor-styles.css
+	deleted:    wp-includes/css/dist/block-editor/default-editor-styles.min.css
+	modified:   wp-includes/css/dist/block-editor/style-rtl.css
+	modified:   wp-includes/css/dist/block-editor/style-rtl.min.css
+	modified:   wp-includes/css/dist/block-editor/style.css
+	modified:   wp-includes/css/dist/block-editor/style.min.css
+	modified:   wp-includes/css/dist/block-library/classic-rtl.css
+	modified:   wp-includes/css/dist/block-library/classic-rtl.min.css
+	modified:   wp-includes/css/dist/block-library/classic.css
+	modified:   wp-includes/css/dist/block-library/classic.min.css
+	modified:   wp-includes/css/dist/block-library/common-rtl.css
+	modified:   wp-includes/css/dist/block-library/common-rtl.min.css
+	modified:   wp-includes/css/dist/block-library/common.css
+	modified:   wp-includes/css/dist/block-library/common.min.css
+	modified:   wp-includes/css/dist/block-library/editor-elements-rtl.css
+	modified:   wp-includes/css/dist/block-library/editor-elements.css
+	modified:   wp-includes/css/dist/block-library/editor-rtl.css
+	modified:   wp-includes/css/dist/block-library/editor-rtl.min.css
+	modified:   wp-includes/css/dist/block-library/editor.css
+	modified:   wp-includes/css/dist/block-library/editor.min.css
+	modified:   wp-includes/css/dist/block-library/elements-rtl.css
+	modified:   wp-includes/css/dist/block-library/elements.css
+	modified:   wp-includes/css/dist/block-library/reset-rtl.css
+	modified:   wp-includes/css/dist/block-library/reset-rtl.min.css
+	modified:   wp-includes/css/dist/block-library/reset.css
+	modified:   wp-includes/css/dist/block-library/reset.min.css
+	modified:   wp-includes/css/dist/block-library/style-rtl.css
+	modified:   wp-includes/css/dist/block-library/style-rtl.min.css
+	modified:   wp-includes/css/dist/block-library/style.css
+	modified:   wp-includes/css/dist/block-library/style.min.css
+	modified:   wp-includes/css/dist/block-library/theme-rtl.css
+	modified:   wp-includes/css/dist/block-library/theme-rtl.min.css
+	modified:   wp-includes/css/dist/block-library/theme.css
+	modified:   wp-includes/css/dist/block-library/theme.min.css
+	modified:   wp-includes/css/dist/commands/style-rtl.css
+	modified:   wp-includes/css/dist/commands/style-rtl.min.css
+	modified:   wp-includes/css/dist/commands/style.css
+	modified:   wp-includes/css/dist/commands/style.min.css
+	modified:   wp-includes/css/dist/components/style-rtl.css
+	modified:   wp-includes/css/dist/components/style-rtl.min.css
+	modified:   wp-includes/css/dist/components/style.css
+	modified:   wp-includes/css/dist/components/style.min.css
+	modified:   wp-includes/css/dist/customize-widgets/style-rtl.css
+	modified:   wp-includes/css/dist/customize-widgets/style-rtl.min.css
+	modified:   wp-includes/css/dist/customize-widgets/style.css
+	modified:   wp-includes/css/dist/customize-widgets/style.min.css
+	modified:   wp-includes/css/dist/edit-post/classic-rtl.css
+	modified:   wp-includes/css/dist/edit-post/classic-rtl.min.css
+	modified:   wp-includes/css/dist/edit-post/classic.css
+	modified:   wp-includes/css/dist/edit-post/classic.min.css
+	modified:   wp-includes/css/dist/edit-post/style-rtl.css
+	modified:   wp-includes/css/dist/edit-post/style-rtl.min.css
+	modified:   wp-includes/css/dist/edit-post/style.css
+	modified:   wp-includes/css/dist/edit-post/style.min.css
+	modified:   wp-includes/css/dist/edit-site/style-rtl.css
+	modified:   wp-includes/css/dist/edit-site/style-rtl.min.css
+	modified:   wp-includes/css/dist/edit-site/style.css
+	modified:   wp-includes/css/dist/edit-site/style.min.css
+	modified:   wp-includes/css/dist/edit-widgets/style-rtl.css
+	modified:   wp-includes/css/dist/edit-widgets/style-rtl.min.css
+	modified:   wp-includes/css/dist/edit-widgets/style.css
+	modified:   wp-includes/css/dist/edit-widgets/style.min.css
+	modified:   wp-includes/css/dist/editor/style-rtl.css
+	modified:   wp-includes/css/dist/editor/style-rtl.min.css
+	modified:   wp-includes/css/dist/editor/style.css
+	modified:   wp-includes/css/dist/editor/style.min.css
+	modified:   wp-includes/css/dist/format-library/style-rtl.css
+	modified:   wp-includes/css/dist/format-library/style-rtl.min.css
+	modified:   wp-includes/css/dist/format-library/style.css
+	modified:   wp-includes/css/dist/format-library/style.min.css
+	modified:   wp-includes/css/dist/list-reusable-blocks/style-rtl.css
+	modified:   wp-includes/css/dist/list-reusable-blocks/style-rtl.min.css
+	modified:   wp-includes/css/dist/list-reusable-blocks/style.css
+	modified:   wp-includes/css/dist/list-reusable-blocks/style.min.css
+	modified:   wp-includes/css/dist/nux/style-rtl.css
+	modified:   wp-includes/css/dist/nux/style-rtl.min.css
+	modified:   wp-includes/css/dist/nux/style.css
+	modified:   wp-includes/css/dist/nux/style.min.css
+	modified:   wp-includes/css/dist/patterns/style-rtl.css
+	modified:   wp-includes/css/dist/patterns/style-rtl.min.css
+	modified:   wp-includes/css/dist/patterns/style.css
+	modified:   wp-includes/css/dist/patterns/style.min.css
+	modified:   wp-includes/css/dist/preferences/style-rtl.css
+	modified:   wp-includes/css/dist/preferences/style-rtl.min.css
+	modified:   wp-includes/css/dist/preferences/style.css
+	modified:   wp-includes/css/dist/preferences/style.min.css
+	modified:   wp-includes/css/dist/reusable-blocks/style-rtl.css
+	modified:   wp-includes/css/dist/reusable-blocks/style-rtl.min.css
+	modified:   wp-includes/css/dist/reusable-blocks/style.css
+	modified:   wp-includes/css/dist/reusable-blocks/style.min.css
+	modified:   wp-includes/css/dist/widgets/style-rtl.css
+	modified:   wp-includes/css/dist/widgets/style-rtl.min.css
+	modified:   wp-includes/css/dist/widgets/style.css
+	modified:   wp-includes/css/dist/widgets/style.min.css
+	modified:   wp-includes/css/editor-rtl.css
+	modified:   wp-includes/css/editor-rtl.min.css
+	modified:   wp-includes/css/editor.css
+	modified:   wp-includes/css/editor.min.css
+	modified:   wp-includes/css/jquery-ui-dialog-rtl.css
+	modified:   wp-includes/css/jquery-ui-dialog-rtl.min.css
+	modified:   wp-includes/css/jquery-ui-dialog.css
+	modified:   wp-includes/css/jquery-ui-dialog.min.css
+	modified:   wp-includes/css/media-views-rtl.css
+	modified:   wp-includes/css/media-views-rtl.min.css
+	modified:   wp-includes/css/media-views.css
+	modified:   wp-includes/css/media-views.min.css
+	modified:   wp-includes/css/wp-auth-check-rtl.css
+	modified:   wp-includes/css/wp-auth-check-rtl.min.css
+	modified:   wp-includes/css/wp-auth-check.css
+	modified:   wp-includes/css/wp-auth-check.min.css
+	modified:   wp-includes/css/wp-embed-template-ie.css
+	modified:   wp-includes/css/wp-embed-template-ie.min.css
+	modified:   wp-includes/css/wp-embed-template.css
+	modified:   wp-includes/css/wp-embed-template.min.css
+	modified:   wp-includes/css/wp-pointer-rtl.css
+	modified:   wp-includes/css/wp-pointer-rtl.min.css
+	modified:   wp-includes/css/wp-pointer.css
+	modified:   wp-includes/css/wp-pointer.min.css
+	modified:   wp-includes/customize/class-wp-customize-background-image-setting.php
+	modified:   wp-includes/customize/class-wp-customize-color-control.php
+	modified:   wp-includes/customize/class-wp-customize-custom-css-setting.php
+	modified:   wp-includes/customize/class-wp-customize-date-time-control.php
+	modified:   wp-includes/customize/class-wp-customize-filter-setting.php
+	modified:   wp-includes/customize/class-wp-customize-header-image-control.php
+	modified:   wp-includes/customize/class-wp-customize-header-image-setting.php
+	modified:   wp-includes/customize/class-wp-customize-media-control.php
+	modified:   wp-includes/customize/class-wp-customize-nav-menu-control.php
+	modified:   wp-includes/customize/class-wp-customize-nav-menu-item-control.php
+	modified:   wp-includes/customize/class-wp-customize-nav-menu-item-setting.php
+	modified:   wp-includes/customize/class-wp-customize-nav-menu-setting.php
+	modified:   wp-includes/customize/class-wp-customize-partial.php
+	modified:   wp-includes/customize/class-wp-customize-selective-refresh.php
+	modified:   wp-includes/customize/class-wp-customize-site-icon-control.php
+	modified:   wp-includes/customize/class-wp-customize-themes-panel.php
+	modified:   wp-includes/customize/class-wp-customize-themes-section.php
+	modified:   wp-includes/customize/class-wp-widget-area-customize-control.php
+	modified:   wp-includes/customize/class-wp-widget-form-customize-control.php
+	modified:   wp-includes/default-constants.php
+	modified:   wp-includes/default-filters.php
+	modified:   wp-includes/default-widgets.php
+	modified:   wp-includes/deprecated.php
+	modified:   wp-includes/embed.php
+	modified:   wp-includes/error-protection.php
+	modified:   wp-includes/feed-atom-comments.php
+	modified:   wp-includes/feed-atom.php
+	modified:   wp-includes/feed-rdf.php
+	modified:   wp-includes/feed-rss2-comments.php
+	modified:   wp-includes/feed-rss2.php
+	modified:   wp-includes/feed.php
+	modified:   wp-includes/fonts.php
+	modified:   wp-includes/fonts/class-wp-font-face-resolver.php
+	modified:   wp-includes/fonts/class-wp-font-face.php
+	modified:   wp-includes/fonts/class-wp-font-library.php
+	modified:   wp-includes/fonts/class-wp-font-utils.php
+	modified:   wp-includes/formatting.php
+	modified:   wp-includes/functions.php
+	modified:   wp-includes/functions.wp-scripts.php
+	modified:   wp-includes/functions.wp-styles.php
+	modified:   wp-includes/general-template.php
+	modified:   wp-includes/global-styles-and-settings.php
+	modified:   wp-includes/html-api/class-wp-html-active-formatting-elements.php
+	modified:   wp-includes/html-api/class-wp-html-attribute-token.php
+	modified:   wp-includes/html-api/class-wp-html-open-elements.php
+	modified:   wp-includes/html-api/class-wp-html-processor-state.php
+	modified:   wp-includes/html-api/class-wp-html-processor.php
+	modified:   wp-includes/html-api/class-wp-html-span.php
+	modified:   wp-includes/html-api/class-wp-html-tag-processor.php
+	modified:   wp-includes/html-api/class-wp-html-text-replacement.php
+	modified:   wp-includes/html-api/class-wp-html-token.php
+	modified:   wp-includes/html-api/class-wp-html-unsupported-exception.php
+	modified:   wp-includes/http.php
+	modified:   wp-includes/https-detection.php
+	modified:   wp-includes/images/admin-bar-sprite-2x.png
+	modified:   wp-includes/images/crystal/archive.png
+	modified:   wp-includes/images/crystal/audio.png
+	modified:   wp-includes/images/crystal/document.png
+	modified:   wp-includes/images/crystal/interactive.png
+	modified:   wp-includes/images/crystal/spreadsheet.png
+	modified:   wp-includes/images/icon-pointer-flag-2x.png
+	modified:   wp-includes/images/icon-pointer-flag.png
+	modified:   wp-includes/images/w-logo-blue-white-bg.png
+	modified:   wp-includes/images/w-logo-blue.png
+	modified:   wp-includes/images/wpicons-2x.png
+	modified:   wp-includes/images/wpicons.png
+	modified:   wp-includes/interactivity-api/class-wp-interactivity-api-directives-processor.php
+	modified:   wp-includes/interactivity-api/class-wp-interactivity-api.php
+	modified:   wp-includes/interactivity-api/interactivity-api.php
+	modified:   wp-includes/js/admin-bar.js
+	modified:   wp-includes/js/admin-bar.min.js
+	modified:   wp-includes/js/api-request.js
+	modified:   wp-includes/js/autosave.js
+	modified:   wp-includes/js/backbone.js
+	modified:   wp-includes/js/backbone.min.js
+	modified:   wp-includes/js/codemirror/codemirror.min.css
+	modified:   wp-includes/js/codemirror/codemirror.min.js
+	modified:   wp-includes/js/codemirror/csslint.js
+	modified:   wp-includes/js/codemirror/esprima.js
+	modified:   wp-includes/js/codemirror/fakejshint.js
+	modified:   wp-includes/js/codemirror/htmlhint-kses.js
+	modified:   wp-includes/js/codemirror/htmlhint.js
+	modified:   wp-includes/js/codemirror/jsonlint.js
+	modified:   wp-includes/js/colorpicker.min.js
+	modified:   wp-includes/js/comment-reply.js
+	modified:   wp-includes/js/comment-reply.min.js
+	modified:   wp-includes/js/customize-base.js
+	modified:   wp-includes/js/customize-base.min.js
+	modified:   wp-includes/js/customize-loader.js
+	modified:   wp-includes/js/customize-loader.min.js
+	modified:   wp-includes/js/customize-models.js
+	modified:   wp-includes/js/customize-preview-nav-menus.js
+	modified:   wp-includes/js/customize-preview-nav-menus.min.js
+	modified:   wp-includes/js/customize-preview-widgets.js
+	modified:   wp-includes/js/customize-preview-widgets.min.js
+	modified:   wp-includes/js/customize-preview.js
+	modified:   wp-includes/js/customize-preview.min.js
+	modified:   wp-includes/js/customize-selective-refresh.js
+	modified:   wp-includes/js/customize-selective-refresh.min.js
+	modified:   wp-includes/js/customize-views.js
+	modified:   wp-includes/js/customize-views.min.js
+	modified:   wp-includes/js/dist/a11y.js
+	modified:   wp-includes/js/dist/a11y.min.js
+	modified:   wp-includes/js/dist/annotations.js
+	modified:   wp-includes/js/dist/annotations.min.js
+	modified:   wp-includes/js/dist/api-fetch.js
+	modified:   wp-includes/js/dist/api-fetch.min.js
+	modified:   wp-includes/js/dist/autop.js
+	modified:   wp-includes/js/dist/autop.min.js
+	modified:   wp-includes/js/dist/blob.js
+	modified:   wp-includes/js/dist/blob.min.js
+	modified:   wp-includes/js/dist/block-directory.js
+	modified:   wp-includes/js/dist/block-directory.min.js
+	modified:   wp-includes/js/dist/block-editor.js
+	modified:   wp-includes/js/dist/block-editor.min.js
+	modified:   wp-includes/js/dist/block-library.js
+	modified:   wp-includes/js/dist/block-library.min.js
+	modified:   wp-includes/js/dist/block-serialization-default-parser.js
+	modified:   wp-includes/js/dist/block-serialization-default-parser.min.js
+	modified:   wp-includes/js/dist/blocks.js
+	modified:   wp-includes/js/dist/blocks.min.js
+	modified:   wp-includes/js/dist/commands.js
+	modified:   wp-includes/js/dist/commands.min.js
+	modified:   wp-includes/js/dist/components.js
+	modified:   wp-includes/js/dist/components.min.js
+	modified:   wp-includes/js/dist/compose.js
+	modified:   wp-includes/js/dist/compose.min.js
+	modified:   wp-includes/js/dist/core-commands.js
+	modified:   wp-includes/js/dist/core-commands.min.js
+	modified:   wp-includes/js/dist/core-data.js
+	modified:   wp-includes/js/dist/core-data.min.js
+	modified:   wp-includes/js/dist/customize-widgets.js
+	modified:   wp-includes/js/dist/customize-widgets.min.js
+	modified:   wp-includes/js/dist/data-controls.js
+	modified:   wp-includes/js/dist/data-controls.min.js
+	modified:   wp-includes/js/dist/data.js
+	modified:   wp-includes/js/dist/data.min.js
+	modified:   wp-includes/js/dist/date.js
+	modified:   wp-includes/js/dist/date.min.js
+	modified:   wp-includes/js/dist/deprecated.js
+	modified:   wp-includes/js/dist/deprecated.min.js
+	modified:   wp-includes/js/dist/development/react-refresh-entry.js
+	modified:   wp-includes/js/dist/development/react-refresh-entry.min.js
+	modified:   wp-includes/js/dist/development/react-refresh-runtime.js
+	modified:   wp-includes/js/dist/development/react-refresh-runtime.min.js
+	modified:   wp-includes/js/dist/dom-ready.js
+	modified:   wp-includes/js/dist/dom-ready.min.js
+	modified:   wp-includes/js/dist/dom.js
+	modified:   wp-includes/js/dist/dom.min.js
+	modified:   wp-includes/js/dist/edit-post.js
+	modified:   wp-includes/js/dist/edit-post.min.js
+	modified:   wp-includes/js/dist/edit-site.js
+	modified:   wp-includes/js/dist/edit-site.min.js
+	modified:   wp-includes/js/dist/edit-widgets.js
+	modified:   wp-includes/js/dist/edit-widgets.min.js
+	modified:   wp-includes/js/dist/editor.js
+	modified:   wp-includes/js/dist/editor.min.js
+	modified:   wp-includes/js/dist/element.js
+	modified:   wp-includes/js/dist/element.min.js
+	modified:   wp-includes/js/dist/escape-html.js
+	modified:   wp-includes/js/dist/escape-html.min.js
+	modified:   wp-includes/js/dist/format-library.js
+	modified:   wp-includes/js/dist/format-library.min.js
+	modified:   wp-includes/js/dist/hooks.js
+	modified:   wp-includes/js/dist/hooks.min.js
+	modified:   wp-includes/js/dist/html-entities.js
+	modified:   wp-includes/js/dist/html-entities.min.js
+	modified:   wp-includes/js/dist/i18n.js
+	modified:   wp-includes/js/dist/i18n.min.js
+	deleted:    wp-includes/js/dist/interactivity-router.asset.php
+	deleted:    wp-includes/js/dist/interactivity-router.js
+	deleted:    wp-includes/js/dist/interactivity-router.min.asset.php
+	deleted:    wp-includes/js/dist/interactivity-router.min.js
+	deleted:    wp-includes/js/dist/interactivity.js
+	deleted:    wp-includes/js/dist/interactivity.min.js
+	modified:   wp-includes/js/dist/is-shallow-equal.js
+	modified:   wp-includes/js/dist/is-shallow-equal.min.js
+	modified:   wp-includes/js/dist/keyboard-shortcuts.js
+	modified:   wp-includes/js/dist/keyboard-shortcuts.min.js
+	modified:   wp-includes/js/dist/keycodes.js
+	modified:   wp-includes/js/dist/keycodes.min.js
+	modified:   wp-includes/js/dist/list-reusable-blocks.js
+	modified:   wp-includes/js/dist/list-reusable-blocks.min.js
+	modified:   wp-includes/js/dist/media-utils.js
+	modified:   wp-includes/js/dist/media-utils.min.js
+	modified:   wp-includes/js/dist/notices.js
+	modified:   wp-includes/js/dist/notices.min.js
+	modified:   wp-includes/js/dist/nux.js
+	modified:   wp-includes/js/dist/nux.min.js
+	modified:   wp-includes/js/dist/patterns.js
+	modified:   wp-includes/js/dist/patterns.min.js
+	modified:   wp-includes/js/dist/plugins.js
+	modified:   wp-includes/js/dist/plugins.min.js
+	modified:   wp-includes/js/dist/preferences-persistence.js
+	modified:   wp-includes/js/dist/preferences-persistence.min.js
+	modified:   wp-includes/js/dist/preferences.js
+	modified:   wp-includes/js/dist/preferences.min.js
+	modified:   wp-includes/js/dist/primitives.js
+	modified:   wp-includes/js/dist/primitives.min.js
+	modified:   wp-includes/js/dist/priority-queue.js
+	modified:   wp-includes/js/dist/priority-queue.min.js
+	modified:   wp-includes/js/dist/private-apis.js
+	modified:   wp-includes/js/dist/private-apis.min.js
+	modified:   wp-includes/js/dist/redux-routine.js
+	modified:   wp-includes/js/dist/redux-routine.min.js
+	modified:   wp-includes/js/dist/reusable-blocks.js
+	modified:   wp-includes/js/dist/reusable-blocks.min.js
+	modified:   wp-includes/js/dist/rich-text.js
+	modified:   wp-includes/js/dist/rich-text.min.js
+	modified:   wp-includes/js/dist/router.js
+	modified:   wp-includes/js/dist/router.min.js
+	modified:   wp-includes/js/dist/server-side-render.js
+	modified:   wp-includes/js/dist/server-side-render.min.js
+	modified:   wp-includes/js/dist/shortcode.js
+	modified:   wp-includes/js/dist/shortcode.min.js
+	modified:   wp-includes/js/dist/style-engine.js
+	modified:   wp-includes/js/dist/style-engine.min.js
+	modified:   wp-includes/js/dist/token-list.js
+	modified:   wp-includes/js/dist/token-list.min.js
+	modified:   wp-includes/js/dist/undo-manager.js
+	modified:   wp-includes/js/dist/undo-manager.min.js
+	modified:   wp-includes/js/dist/url.js
+	modified:   wp-includes/js/dist/url.min.js
+	modified:   wp-includes/js/dist/vendor/lodash.js
+	modified:   wp-includes/js/dist/vendor/lodash.min.js
+	modified:   wp-includes/js/dist/vendor/moment.js
+	modified:   wp-includes/js/dist/vendor/moment.min.js
+	modified:   wp-includes/js/dist/vendor/react-dom.js
+	modified:   wp-includes/js/dist/vendor/react-dom.min.js
+	modified:   wp-includes/js/dist/vendor/react.js
+	modified:   wp-includes/js/dist/vendor/react.min.js
+	modified:   wp-includes/js/dist/vendor/regenerator-runtime.js
+	modified:   wp-includes/js/dist/vendor/regenerator-runtime.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-dom-rect.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-element-closest.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-fetch.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-fetch.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-formdata.min.js
+	deleted:    wp-includes/js/dist/vendor/wp-polyfill-importmap.js
+	deleted:    wp-includes/js/dist/vendor/wp-polyfill-importmap.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-inert.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-inert.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-object-fit.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill-url.min.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill.js
+	modified:   wp-includes/js/dist/vendor/wp-polyfill.min.js
+	modified:   wp-includes/js/dist/viewport.js
+	modified:   wp-includes/js/dist/viewport.min.js
+	modified:   wp-includes/js/dist/warning.js
+	modified:   wp-includes/js/dist/warning.min.js
+	modified:   wp-includes/js/dist/widgets.js
+	modified:   wp-includes/js/dist/widgets.min.js
+	modified:   wp-includes/js/dist/wordcount.js
+	modified:   wp-includes/js/dist/wordcount.min.js
+	modified:   wp-includes/js/heartbeat.js
+	modified:   wp-includes/js/heartbeat.min.js
+	modified:   wp-includes/js/jquery/jquery-migrate.js
+	modified:   wp-includes/js/jquery/jquery-migrate.min.js
+	modified:   wp-includes/js/jquery/jquery.color.min.js
+	modified:   wp-includes/js/jquery/jquery.form.js
+	modified:   wp-includes/js/jquery/jquery.form.min.js
+	modified:   wp-includes/js/jquery/ui/accordion.js
+	modified:   wp-includes/js/jquery/ui/accordion.min.js
+	modified:   wp-includes/js/jquery/ui/autocomplete.js
+	modified:   wp-includes/js/jquery/ui/autocomplete.min.js
+	modified:   wp-includes/js/jquery/ui/button.js
+	modified:   wp-includes/js/jquery/ui/button.min.js
+	modified:   wp-includes/js/jquery/ui/checkboxradio.js
+	modified:   wp-includes/js/jquery/ui/checkboxradio.min.js
+	modified:   wp-includes/js/jquery/ui/controlgroup.js
+	modified:   wp-includes/js/jquery/ui/controlgroup.min.js
+	modified:   wp-includes/js/jquery/ui/core.js
+	modified:   wp-includes/js/jquery/ui/core.min.js
+	modified:   wp-includes/js/jquery/ui/datepicker.js
+	modified:   wp-includes/js/jquery/ui/datepicker.min.js
+	modified:   wp-includes/js/jquery/ui/dialog.js
+	modified:   wp-includes/js/jquery/ui/dialog.min.js
+	modified:   wp-includes/js/jquery/ui/draggable.js
+	modified:   wp-includes/js/jquery/ui/draggable.min.js
+	modified:   wp-includes/js/jquery/ui/droppable.js
+	modified:   wp-includes/js/jquery/ui/droppable.min.js
+	modified:   wp-includes/js/jquery/ui/effect-blind.js
+	modified:   wp-includes/js/jquery/ui/effect-blind.min.js
+	modified:   wp-includes/js/jquery/ui/effect-bounce.js
+	modified:   wp-includes/js/jquery/ui/effect-bounce.min.js
+	modified:   wp-includes/js/jquery/ui/effect-clip.js
+	modified:   wp-includes/js/jquery/ui/effect-clip.min.js
+	modified:   wp-includes/js/jquery/ui/effect-drop.js
+	modified:   wp-includes/js/jquery/ui/effect-drop.min.js
+	modified:   wp-includes/js/jquery/ui/effect-explode.js
+	modified:   wp-includes/js/jquery/ui/effect-explode.min.js
+	modified:   wp-includes/js/jquery/ui/effect-fade.js
+	modified:   wp-includes/js/jquery/ui/effect-fade.min.js
+	modified:   wp-includes/js/jquery/ui/effect-fold.js
+	modified:   wp-includes/js/jquery/ui/effect-fold.min.js
+	modified:   wp-includes/js/jquery/ui/effect-highlight.js
+	modified:   wp-includes/js/jquery/ui/effect-highlight.min.js
+	modified:   wp-includes/js/jquery/ui/effect-puff.js
+	modified:   wp-includes/js/jquery/ui/effect-puff.min.js
+	modified:   wp-includes/js/jquery/ui/effect-pulsate.js
+	modified:   wp-includes/js/jquery/ui/effect-pulsate.min.js
+	modified:   wp-includes/js/jquery/ui/effect-scale.js
+	modified:   wp-includes/js/jquery/ui/effect-scale.min.js
+	modified:   wp-includes/js/jquery/ui/effect-shake.js
+	modified:   wp-includes/js/jquery/ui/effect-shake.min.js
+	modified:   wp-includes/js/jquery/ui/effect-size.js
+	modified:   wp-includes/js/jquery/ui/effect-size.min.js
+	modified:   wp-includes/js/jquery/ui/effect-slide.js
+	modified:   wp-includes/js/jquery/ui/effect-slide.min.js
+	modified:   wp-includes/js/jquery/ui/effect-transfer.js
+	modified:   wp-includes/js/jquery/ui/effect-transfer.min.js
+	modified:   wp-includes/js/jquery/ui/effect.js
+	modified:   wp-includes/js/jquery/ui/effect.min.js
+	modified:   wp-includes/js/jquery/ui/menu.js
+	modified:   wp-includes/js/jquery/ui/menu.min.js
+	modified:   wp-includes/js/jquery/ui/mouse.js
+	modified:   wp-includes/js/jquery/ui/mouse.min.js
+	modified:   wp-includes/js/jquery/ui/progressbar.js
+	modified:   wp-includes/js/jquery/ui/progressbar.min.js
+	modified:   wp-includes/js/jquery/ui/resizable.js
+	modified:   wp-includes/js/jquery/ui/resizable.min.js
+	modified:   wp-includes/js/jquery/ui/selectable.js
+	modified:   wp-includes/js/jquery/ui/selectable.min.js
+	modified:   wp-includes/js/jquery/ui/selectmenu.js
+	modified:   wp-includes/js/jquery/ui/selectmenu.min.js
+	modified:   wp-includes/js/jquery/ui/slider.js
+	modified:   wp-includes/js/jquery/ui/slider.min.js
+	modified:   wp-includes/js/jquery/ui/sortable.js
+	modified:   wp-includes/js/jquery/ui/sortable.min.js
+	modified:   wp-includes/js/jquery/ui/spinner.js
+	modified:   wp-includes/js/jquery/ui/spinner.min.js
+	modified:   wp-includes/js/jquery/ui/tabs.js
+	modified:   wp-includes/js/jquery/ui/tabs.min.js
+	modified:   wp-includes/js/jquery/ui/tooltip.js
+	modified:   wp-includes/js/jquery/ui/tooltip.min.js
+	modified:   wp-includes/js/json2.js
+	modified:   wp-includes/js/json2.min.js
+	modified:   wp-includes/js/mce-view.js
+	modified:   wp-includes/js/media-audiovideo.js
+	modified:   wp-includes/js/media-audiovideo.min.js
+	modified:   wp-includes/js/media-editor.js
+	modified:   wp-includes/js/media-editor.min.js
+	modified:   wp-includes/js/media-grid.js
+	modified:   wp-includes/js/media-grid.min.js
+	modified:   wp-includes/js/media-models.js
+	modified:   wp-includes/js/media-models.min.js
+	modified:   wp-includes/js/media-views.js
+	modified:   wp-includes/js/media-views.min.js
+	modified:   wp-includes/js/plupload/handlers.js
+	modified:   wp-includes/js/plupload/handlers.min.js
+	modified:   wp-includes/js/plupload/moxie.js
+	modified:   wp-includes/js/quicktags.js
+	modified:   wp-includes/js/swfobject.js
+	modified:   wp-includes/js/swfupload/handlers.js
+	modified:   wp-includes/js/swfupload/handlers.min.js
+	modified:   wp-includes/js/swfupload/license.txt
+	modified:   wp-includes/js/swfupload/swfupload.js
+	modified:   wp-includes/js/thickbox/thickbox.css
+	modified:   wp-includes/js/thickbox/thickbox.js
+	modified:   wp-includes/js/tinymce/skins/wordpress/wp-content.css
+	modified:   wp-includes/js/tinymce/wp-tinymce.js
+	modified:   wp-includes/js/tw-sack.js
+	modified:   wp-includes/js/twemoji.js
+	modified:   wp-includes/js/twemoji.min.js
+	modified:   wp-includes/js/underscore.js
+	modified:   wp-includes/js/underscore.min.js
+	modified:   wp-includes/js/utils.js
+	modified:   wp-includes/js/wp-ajax-response.js
+	modified:   wp-includes/js/wp-ajax-response.min.js
+	modified:   wp-includes/js/wp-api.js
+	modified:   wp-includes/js/wp-auth-check.js
+	modified:   wp-includes/js/wp-auth-check.min.js
+	modified:   wp-includes/js/wp-backbone.js
+	modified:   wp-includes/js/wp-custom-header.js
+	modified:   wp-includes/js/wp-embed-template.js
+	modified:   wp-includes/js/wp-embed-template.min.js
+	modified:   wp-includes/js/wp-embed.js
+	modified:   wp-includes/js/wp-emoji-loader.js
+	modified:   wp-includes/js/wp-emoji-loader.min.js
+	modified:   wp-includes/js/wp-emoji-release.min.js
+	modified:   wp-includes/js/wp-emoji.js
+	modified:   wp-includes/js/wp-emoji.min.js
+	modified:   wp-includes/js/wp-list-revisions.js
+	modified:   wp-includes/js/wp-lists.js
+	modified:   wp-includes/js/wp-pointer.js
+	modified:   wp-includes/js/wp-sanitize.js
+	modified:   wp-includes/js/wp-sanitize.min.js
+	modified:   wp-includes/js/wp-util.js
+	modified:   wp-includes/js/wp-util.min.js
+	modified:   wp-includes/js/wplink.js
+	modified:   wp-includes/js/wplink.min.js
+	modified:   wp-includes/kses.php
+	modified:   wp-includes/l10n.php
+	modified:   wp-includes/l10n/class-wp-translation-controller.php
+	modified:   wp-includes/l10n/class-wp-translation-file-mo.php
+	modified:   wp-includes/l10n/class-wp-translation-file.php
+	modified:   wp-includes/l10n/class-wp-translations.php
+	modified:   wp-includes/link-template.php
+	modified:   wp-includes/load.php
+	modified:   wp-includes/media-template.php
+	modified:   wp-includes/media.php
+	modified:   wp-includes/meta.php
+	modified:   wp-includes/ms-blogs.php
+	modified:   wp-includes/ms-default-constants.php
+	modified:   wp-includes/ms-deprecated.php
+	modified:   wp-includes/ms-files.php
+	modified:   wp-includes/ms-functions.php
+	modified:   wp-includes/ms-load.php
+	modified:   wp-includes/ms-network.php
+	modified:   wp-includes/ms-settings.php
+	modified:   wp-includes/ms-site.php
+	modified:   wp-includes/nav-menu-template.php
+	modified:   wp-includes/nav-menu.php
+	modified:   wp-includes/option.php
+	modified:   wp-includes/pluggable-deprecated.php
+	modified:   wp-includes/pluggable.php
+	modified:   wp-includes/plugin.php
+	modified:   wp-includes/pomo/entry.php
+	modified:   wp-includes/pomo/mo.php
+	modified:   wp-includes/pomo/plural-forms.php
+	modified:   wp-includes/pomo/po.php
+	modified:   wp-includes/pomo/streams.php
+	modified:   wp-includes/pomo/translations.php
+	modified:   wp-includes/post-formats.php
+	modified:   wp-includes/post-template.php
+	modified:   wp-includes/post-thumbnail-template.php
+	modified:   wp-includes/post.php
+	modified:   wp-includes/query.php
+	modified:   wp-includes/rest-api.php
+	modified:   wp-includes/rest-api/class-wp-rest-request.php
+	modified:   wp-includes/rest-api/class-wp-rest-response.php
+	modified:   wp-includes/rest-api/class-wp-rest-server.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-application-passwords-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-attachments-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-autosaves-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-block-directory-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-block-pattern-categories-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-block-patterns-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-block-renderer-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-block-types-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-blocks-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-comments-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-edit-site-export-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-font-collections-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-font-faces-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-font-families-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-global-styles-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-global-styles-revisions-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-menu-items-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-menu-locations-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-menus-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-navigation-fallback-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-pattern-directory-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-plugins-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-post-statuses-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-post-types-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-posts-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-revisions-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-search-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-settings-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-sidebars-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-taxonomies-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-template-autosaves-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-template-revisions-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-templates-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-terms-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-themes-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-url-details-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-users-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-widget-types-controller.php
+	modified:   wp-includes/rest-api/endpoints/class-wp-rest-widgets-controller.php
+	modified:   wp-includes/rest-api/fields/class-wp-rest-meta-fields.php
+	modified:   wp-includes/rest-api/search/class-wp-rest-post-format-search-handler.php
+	modified:   wp-includes/rest-api/search/class-wp-rest-post-search-handler.php
+	modified:   wp-includes/rest-api/search/class-wp-rest-term-search-handler.php
+	modified:   wp-includes/revision.php
+	modified:   wp-includes/rewrite.php
+	modified:   wp-includes/rss-functions.php
+	modified:   wp-includes/rss.php
+	modified:   wp-includes/script-loader.php
+	modified:   wp-includes/script-modules.php
+	modified:   wp-includes/shortcodes.php
+	modified:   wp-includes/sitemaps.php
+	modified:   wp-includes/sitemaps/class-wp-sitemaps-provider.php
+	modified:   wp-includes/sitemaps/class-wp-sitemaps-renderer.php
+	modified:   wp-includes/sitemaps/class-wp-sitemaps-stylesheet.php
+	modified:   wp-includes/sitemaps/class-wp-sitemaps.php
+	modified:   wp-includes/sitemaps/providers/class-wp-sitemaps-posts.php
+	modified:   wp-includes/sitemaps/providers/class-wp-sitemaps-taxonomies.php
+	modified:   wp-includes/sitemaps/providers/class-wp-sitemaps-users.php
+	modified:   wp-includes/sodium_compat/autoload.php
+	modified:   wp-includes/sodium_compat/lib/php72compat.php
+	modified:   wp-includes/sodium_compat/lib/ristretto255.php
+	modified:   wp-includes/sodium_compat/lib/sodium_compat.php
+	modified:   wp-includes/sodium_compat/lib/stream-xchacha20.php
+	modified:   wp-includes/sodium_compat/src/Compat.php
+	deleted:    wp-includes/sodium_compat/src/Core/Base64/Common.php
+	modified:   wp-includes/sodium_compat/src/Core/Base64/Original.php
+	modified:   wp-includes/sodium_compat/src/Core/Base64/UrlSafe.php
+	modified:   wp-includes/sodium_compat/src/Core/ChaCha20.php
+	modified:   wp-includes/sodium_compat/src/Core/ChaCha20/Ctx.php
+	modified:   wp-includes/sodium_compat/src/Core/ChaCha20/IetfCtx.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519/Fe.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519/Ge/Cached.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519/Ge/P1p1.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519/Ge/P2.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519/Ge/P3.php
+	modified:   wp-includes/sodium_compat/src/Core/Curve25519/Ge/Precomp.php
+	modified:   wp-includes/sodium_compat/src/Core/Ed25519.php
+	modified:   wp-includes/sodium_compat/src/Core/HChaCha20.php
+	modified:   wp-includes/sodium_compat/src/Core/Poly1305.php
+	modified:   wp-includes/sodium_compat/src/Core/Ristretto255.php
+	modified:   wp-includes/sodium_compat/src/Core/SecretStream/State.php
+	modified:   wp-includes/sodium_compat/src/Core/Util.php
+	modified:   wp-includes/sodium_compat/src/Core/X25519.php
+	modified:   wp-includes/sodium_compat/src/Core/XChaCha20.php
+	modified:   wp-includes/sodium_compat/src/Core32/ChaCha20.php
+	modified:   wp-includes/sodium_compat/src/Core32/ChaCha20/Ctx.php
+	modified:   wp-includes/sodium_compat/src/Core32/Curve25519.php
+	modified:   wp-includes/sodium_compat/src/Core32/Ed25519.php
+	modified:   wp-includes/sodium_compat/src/Core32/SecretStream/State.php
+	modified:   wp-includes/sodium_compat/src/Crypto.php
+	modified:   wp-includes/sodium_compat/src/File.php
+	modified:   wp-includes/sodium_compat/src/PHP52/SplFixedArray.php
+	modified:   wp-includes/style-engine.php
+	modified:   wp-includes/style-engine/class-wp-style-engine-css-declarations.php
+	modified:   wp-includes/style-engine/class-wp-style-engine-css-rule.php
+	modified:   wp-includes/style-engine/class-wp-style-engine-css-rules-store.php
+	modified:   wp-includes/style-engine/class-wp-style-engine-processor.php
+	modified:   wp-includes/style-engine/class-wp-style-engine.php
+	modified:   wp-includes/taxonomy.php
+	modified:   wp-includes/template-loader.php
+	modified:   wp-includes/template.php
+	modified:   wp-includes/theme-compat/header.php
+	modified:   wp-includes/theme-i18n.json
+	modified:   wp-includes/theme-previews.php
+	modified:   wp-includes/theme-templates.php
+	modified:   wp-includes/theme.json
+	modified:   wp-includes/theme.php
+	modified:   wp-includes/update.php
+	modified:   wp-includes/user.php
+	modified:   wp-includes/vars.php
+	modified:   wp-includes/version.php
+	modified:   wp-includes/widgets.php
+	modified:   wp-includes/widgets/class-wp-nav-menu-widget.php
+	modified:   wp-includes/widgets/class-wp-widget-archives.php
+	modified:   wp-includes/widgets/class-wp-widget-categories.php
+	modified:   wp-includes/widgets/class-wp-widget-custom-html.php
+	modified:   wp-includes/widgets/class-wp-widget-links.php
+	modified:   wp-includes/widgets/class-wp-widget-media-audio.php
+	modified:   wp-includes/widgets/class-wp-widget-media-gallery.php
+	modified:   wp-includes/widgets/class-wp-widget-media-image.php
+	modified:   wp-includes/widgets/class-wp-widget-media-video.php
+	modified:   wp-includes/widgets/class-wp-widget-media.php
+	modified:   wp-includes/widgets/class-wp-widget-recent-comments.php
+	modified:   wp-includes/widgets/class-wp-widget-recent-posts.php
+	modified:   wp-includes/widgets/class-wp-widget-rss.php
+	modified:   wp-includes/widgets/class-wp-widget-tag-cloud.php
+	modified:   wp-includes/widgets/class-wp-widget-text.php
+	modified:   wp-includes/wp-diff.php
+	modified:   wp-links-opml.php
+	modified:   wp-load.php
+	modified:   wp-login.php
+	modified:   wp-mail.php
+	modified:   wp-settings.php
+	modified:   wp-signup.php
+	modified:   wp-trackback.php
+	modified:   xmlrpc.php
+
+Untracked files:
+  (use "git add <file>..." to include in what will be committed)
+	composer.json
+	composer.lock
+	llms.txt
+	readme.html
+	status.txt
+	wp-admin/css/colors/_tokens.scss
+	wp-admin/css/view-transitions.css
+	wp-admin/css/view-transitions.min.css
+	wp-admin/css/wp-tooltip-rtl.css
+	wp-admin/css/wp-tooltip-rtl.min.css
+	wp-admin/css/wp-tooltip.css
+	wp-admin/css/wp-tooltip.min.css
+	wp-admin/font-library.php
+	wp-admin/images/about-header-credits-rtl.svg
+	wp-admin/images/about-header-credits.svg
+	wp-admin/images/about-header-default-rtl.svg
+	wp-admin/images/about-header-default.svg
+	wp-admin/images/about-header-freedoms-rtl.svg
+	wp-admin/images/about-header-freedoms.svg
+	wp-admin/images/about-header-get-involved-rtl.svg
+	wp-admin/images/about-header-get-involved.svg
+	wp-admin/images/about-header-privacy-rtl.svg
+	wp-admin/images/about-header-privacy.svg
+	wp-admin/images/w-logo-gray.png
+	wp-admin/images/wordpress-logo-gray.svg
+	wp-admin/js/media-frame-upload.js
+	wp-admin/js/media-frame-upload.min.js
+	wp-admin/js/media-new-upload.js
+	wp-admin/js/media-new-upload.min.js
+	wp-admin/js/media-upload-pipeline.js
+	wp-admin/js/media-upload-pipeline.min.js
+	wp-admin/options-connectors.php
+	wp-admin/upgrade-functions.php
+	wp-admin/user/contribute.php
+	wp-content/addons.txt
+	wp-content/languages/
+	wp-content/mu-plugins/
+	wp-content/plugins/
+	wp-content/settings/
+	wp-content/themes/altr_child/
+	wp-content/themes/entr/
+	wp-content/themes/ipsum/
+	wp-content/themes/twentytwentyfive/
+	wp-includes/PHPMailer/DSNConfigurator.php
+	wp-includes/PHPMailer/OAuth.php
+	wp-includes/PHPMailer/OAuthTokenProvider.php
+	wp-includes/PHPMailer/POP3.php
+	wp-includes/Requests/src/Utility/Trim.php
+	wp-includes/SimplePie/autoloader.php
+	wp-includes/SimplePie/library/
+	wp-includes/SimplePie/src/
+	wp-includes/Text/Exception.php
+	wp-includes/abilities-api.php
+	wp-includes/abilities-api/
+	wp-includes/abilities.php
+	wp-includes/abilities/
+	wp-includes/ai-client.php
+	wp-includes/ai-client/
+	wp-includes/assets/icon-library-manifest.php
+	wp-includes/assets/script-modules-packages.php
+	wp-includes/block-bindings/post-data.php
+	wp-includes/block-bindings/term-data.php
+	wp-includes/block-patterns/navigation-overlay-accent-bg.php
+	wp-includes/block-patterns/navigation-overlay-black-bg.php
+	wp-includes/block-patterns/navigation-overlay-centered-with-extras.php
+	wp-includes/block-patterns/navigation-overlay-centered.php
+	wp-includes/block-patterns/navigation-overlay.php
+	wp-includes/block-supports/anchor.php
+	wp-includes/block-supports/aria-label.php
+	wp-includes/block-supports/auto-register.php
+	wp-includes/block-supports/block-style-variations.php
+	wp-includes/block-supports/block-visibility.php
+	wp-includes/block-supports/custom-css.php
+	wp-includes/block-supports/states.php
+	wp-includes/blocks/accordion-heading/
+	wp-includes/blocks/accordion-item.php
+	wp-includes/blocks/accordion-item/
+	wp-includes/blocks/accordion-panel/
+	wp-includes/blocks/accordion.php
+	wp-includes/blocks/accordion/
+	wp-includes/blocks/breadcrumbs.php
+	wp-includes/blocks/breadcrumbs/
+	wp-includes/blocks/button.php
+	wp-includes/blocks/comment-author-name/style-rtl.css
+	wp-includes/blocks/comment-author-name/style-rtl.min.css
+	wp-includes/blocks/comment-author-name/style.css
+	wp-includes/blocks/comment-author-name/style.min.css
+	wp-includes/blocks/comment-date/style-rtl.css
+	wp-includes/blocks/comment-date/style-rtl.min.css
+	wp-includes/blocks/comment-date/style.css
+	wp-includes/blocks/comment-date/style.min.css
+	wp-includes/blocks/comment-edit-link/style-rtl.css
+	wp-includes/blocks/comment-edit-link/style-rtl.min.css
+	wp-includes/blocks/comment-edit-link/style.css
+	wp-includes/blocks/comment-edit-link/style.min.css
+	wp-includes/blocks/comment-reply-link/style-rtl.css
+	wp-includes/blocks/comment-reply-link/style-rtl.min.css
+	wp-includes/blocks/comment-reply-link/style.css
+	wp-includes/blocks/comment-reply-link/style.min.css
+	wp-includes/blocks/comments-pagination-next/style-rtl.css
+	wp-includes/blocks/comments-pagination-next/style-rtl.min.css
+	wp-includes/blocks/comments-pagination-next/style.css
+	wp-includes/blocks/comments-pagination-next/style.min.css
+	wp-includes/blocks/comments-pagination-previous/style-rtl.css
+	wp-includes/blocks/comments-pagination-previous/style-rtl.min.css
+	wp-includes/blocks/comments-pagination-previous/style.css
+	wp-includes/blocks/comments-pagination-previous/style.min.css
+	wp-includes/blocks/details.php
+	wp-includes/blocks/icon.php
+	wp-includes/blocks/icon/
+	wp-includes/blocks/list.php
+	wp-includes/blocks/loginout/style-rtl.css
+	wp-includes/blocks/loginout/style-rtl.min.css
+	wp-includes/blocks/loginout/style.css
+	wp-includes/blocks/loginout/style.min.css
+	wp-includes/blocks/math/
+	wp-includes/blocks/media-text.php
+	wp-includes/blocks/navigation-link/shared/
+	wp-includes/blocks/navigation-overlay-close.php
+	wp-includes/blocks/navigation-overlay-close/
+	wp-includes/blocks/paragraph.php
+	wp-includes/blocks/playlist-track.php
+	wp-includes/blocks/playlist-track/
+	wp-includes/blocks/playlist.php
+	wp-includes/blocks/playlist/
+	wp-includes/blocks/post-author-biography/style-rtl.css
+	wp-includes/blocks/post-author-biography/style-rtl.min.css
+	wp-includes/blocks/post-author-biography/style.css
+	wp-includes/blocks/post-author-biography/style.min.css
+	wp-includes/blocks/post-author-name/style-rtl.css
+	wp-includes/blocks/post-author-name/style-rtl.min.css
+	wp-includes/blocks/post-author-name/style.css
+	wp-includes/blocks/post-author-name/style.min.css
+	wp-includes/blocks/post-author/editor-rtl.css
+	wp-includes/blocks/post-author/editor-rtl.min.css
+	wp-includes/blocks/post-author/editor.css
+	wp-includes/blocks/post-author/editor.min.css
+	wp-includes/blocks/post-comments-count.php
+	wp-includes/blocks/post-comments-count/
+	wp-includes/blocks/post-comments-link.php
+	wp-includes/blocks/post-comments-link/
+	wp-includes/blocks/post-content/style-rtl.css
+	wp-includes/blocks/post-content/style-rtl.min.css
+	wp-includes/blocks/post-content/style.css
+	wp-includes/blocks/post-content/style.min.css
+	wp-includes/blocks/post-time-to-read.php
+	wp-includes/blocks/post-time-to-read/
+	wp-includes/blocks/query-no-results/style-rtl.css
+	wp-includes/blocks/query-no-results/style-rtl.min.css
+	wp-includes/blocks/query-no-results/style.css
+	wp-includes/blocks/query-no-results/style.min.css
+	wp-includes/blocks/query-total.php
+	wp-includes/blocks/query-total/
+	wp-includes/blocks/site-tagline/style-rtl.css
+	wp-includes/blocks/site-tagline/style-rtl.min.css
+	wp-includes/blocks/site-tagline/style.css
+	wp-includes/blocks/site-tagline/style.min.css
+	wp-includes/blocks/tab-list.php
+	wp-includes/blocks/tab-list/
+	wp-includes/blocks/tab-panel.php
+	wp-includes/blocks/tab-panel/
+	wp-includes/blocks/tab-panels/
+	wp-includes/blocks/tabs.php
+	wp-includes/blocks/tabs/
+	wp-includes/blocks/term-count.php
+	wp-includes/blocks/term-count/
+	wp-includes/blocks/term-name.php
+	wp-includes/blocks/term-name/
+	wp-includes/blocks/term-template.php
+	wp-includes/blocks/term-template/
+	wp-includes/blocks/terms-query/
+	wp-includes/blocks/video.php
+	wp-includes/build/
+	wp-includes/class-wp-block-metadata-registry.php
+	wp-includes/class-wp-block-processor.php
+	wp-includes/class-wp-block-templates-registry.php
+	wp-includes/class-wp-connector-registry.php
+	wp-includes/class-wp-entity-actions-registry.php
+	wp-includes/class-wp-entity-fields-registry.php
+	wp-includes/class-wp-exception.php
+	wp-includes/class-wp-filter-sentinel.php
+	wp-includes/class-wp-icon-collections-registry.php
+	wp-includes/class-wp-icons-registry.php
+	wp-includes/class-wp-phpmailer.php
+	wp-includes/class-wp-speculation-rules.php
+	wp-includes/class-wp-token-map.php
+	wp-includes/class-wp-url-pattern-prefixer.php
+	wp-includes/class-wp-view-config-data.php
+	wp-includes/compat-utf8.php
+	wp-includes/connectors.php
+	wp-includes/css/dist/base-styles/
+	wp-includes/css/dist/core-data/
+	wp-includes/css/dist/media-utils/
+	wp-includes/css/dist/notices/
+	wp-includes/css/dist/registry.php
+	wp-includes/css/dist/theme/
+	wp-includes/css/wp-block-template-skip-link-rtl.css
+	wp-includes/css/wp-block-template-skip-link-rtl.min.css
+	wp-includes/css/wp-block-template-skip-link.css
+	wp-includes/css/wp-block-template-skip-link.min.css
+	wp-includes/css/wp-empty-template-alert.css
+	wp-includes/css/wp-empty-template-alert.min.css
+	wp-includes/entity-actions.php
+	wp-includes/entity-fields.php
+	wp-includes/entity-utils.php
+	wp-includes/html-api/class-wp-html-decoder.php
+	wp-includes/html-api/class-wp-html-doctype-info.php
+	wp-includes/html-api/class-wp-html-stack-event.php
+	wp-includes/html-api/html5-named-character-references.php
+	wp-includes/icons.php
+	wp-includes/images/icon-library/
+	wp-includes/images/w-logo-gray-white-bg.png
+	wp-includes/images/w-logo-gray-white-bg.svg
+	wp-includes/interactivity-api/class-wp-interactivity-dangerous-html.php
+	wp-includes/js/codemirror/espree.min.js
+	wp-includes/js/dist/base-styles.js
+	wp-includes/js/dist/base-styles.min.js
+	wp-includes/js/dist/block-serialization-spec-parser.js
+	wp-includes/js/dist/block-serialization-spec-parser.min.js
+	wp-includes/js/dist/react-i18n.js
+	wp-includes/js/dist/react-i18n.min.js
+	wp-includes/js/dist/script-modules/
+	wp-includes/js/dist/theme.js
+	wp-includes/js/dist/theme.min.js
+	wp-includes/js/dist/upload-media.js
+	wp-includes/js/dist/upload-media.min.js
+	wp-includes/js/swfobject.min.js
+	wp-includes/js/tinymce/plugins/
+	wp-includes/js/tinymce/skins/wordpress/images/script.svg
+	wp-includes/js/tinymce/skins/wordpress/images/style.svg
+	wp-includes/js/wp-tooltip.js
+	wp-includes/js/wp-tooltip.min.js
+	wp-includes/json-schema.php
+	wp-includes/php-ai-client/
+	wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-categories-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-list-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-abilities-v1-run-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-entity-actions-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-entity-fields-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-icon-collections-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-icons-controller.php
+	wp-includes/rest-api/endpoints/class-wp-rest-view-config-controller.php
+	wp-includes/rest-api/fields/class-wp-rest-revision-meta-fields.php
+	wp-includes/sodium_compat/lib/php84compat.php
+	wp-includes/sodium_compat/lib/php84compat_const.php
+	wp-includes/sodium_compat/src/Core/AEGIS/
+	wp-includes/sodium_compat/src/Core/AEGIS128L.php
+	wp-includes/sodium_compat/src/Core/AEGIS256.php
+	wp-includes/sodium_compat/src/Core/AES.php
+	wp-includes/sodium_compat/src/Core/AES/
+	wp-includes/speculative-loading.php
+	wp-includes/utf8.php
+	wp-includes/view-config.php
+	wp-includes/view-transitions.php
+

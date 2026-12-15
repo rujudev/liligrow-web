@@ -1,0 +1,420 @@
+# Translation of Plugins - Show only lowest prices in variable products for WooCommerce - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - Show only lowest prices in variable products for WooCommerce - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-03-30 00:12:36+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - Show only lowest prices in variable products for WooCommerce - Stable (latest release)\n"
+
+#: show-lowest-woo-variable-prices.php:418
+msgid "CSS class applied to the price wrapper. We recommend keeping the default class and only changing it if the price text does not display correctly with your theme."
+msgstr "CSS aplicado a la envoltura del precio. Recomendamos mantener la clase por defecto y únicamente cambiarla si el texto del precio no se muestra correctamente con tu tema."
+
+#. translators: %1$s: opening link tag, %2$s: closing link tag
+#: show-lowest-woo-variable-prices.php:267
+msgid "Show only lowest prices is active! You can customize the prefix text, display options and more in the %1$ssettings page%2$s."
+msgstr "¡Mostrar los precios más bajos está activo! Puedes personalizar el texto del prefijo, las opciones de visualización y más en la %1$spágina de ajustes%2$s."
+
+#. translators: SiteGround affiliate URL. Change this URL in translations to
+#. use a localized landing page.
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:217
+msgid "https://stgrnd.co/telladowpbox"
+msgstr "https://www.siteground.es/go/ayudawp"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:214
+msgid "Google Cloud servers, automatic geo-located daily backups, and 24/7 expert support. Speed, security, and migration tools included."
+msgstr "Servidores de Google Cloud, copias de seguridad diarias automáticas con geolocalización y soporte técnico especializado 24/7. Velocidad, seguridad y herramientas de migración incluidas."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:213
+msgid "Hosting built for WordPress"
+msgstr "Alojamiento web creado para WordPress"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:208
+msgid "Request a quote"
+msgstr "Solicitar presupuesto"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:207
+msgid "Need a custom plugin, theme modifications, or specific functionality? We build tailored WordPress solutions for your needs."
+msgstr "¿Necesitas un plugin personalizado, modificaciones en un tema o una funcionalidad específica? Creamos soluciones WordPress a medida de tus necesidades."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:206
+msgid "Custom development"
+msgstr "Desarrollo personalizado"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:201
+msgid "Get help now"
+msgstr "Consigue ayuda ya"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:200
+msgid "Fast recovery service for compromised WordPress sites. We clean malware, fix vulnerabilities, and restore your site security."
+msgstr "Servicio rápido de recuperación de sitios WordPress comprometidos. Limpiamos malware, corregimos vulnerabilidades restauramos la seguridad de tu sitio."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:199
+msgid "Hacked website?"
+msgstr "¿Han hackeado tu web?"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:194
+msgid "Book a session"
+msgstr "Reserva una sesión"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:193
+msgid "One-on-one online sessions to solve your WordPress doubts, get expert advice, and make better decisions for your project."
+msgstr "Sesiones online personalizadas para resolver tus dudas sobre WordPress, obtener asesoramiento experto y tomar las mejores decisiones para tu proyecto."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:192
+msgid "WordPress consultancy"
+msgstr "Consultoría WordPress"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:187
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:215
+msgid "Learn more"
+msgstr "Más información"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:186
+msgid "Professional WordPress maintenance: security monitoring, regular backups, performance optimization, and priority support."
+msgstr "Mantenimiento WordPress profesional: monitorización de seguridad, backups periódicos, optimización del rendimiento y soporte preferente."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:185
+msgid "Need help with your website?"
+msgstr "¿Necesitas ayuda con tu web?"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:171
+msgid "Install Periscopio"
+msgstr "Instalar Periscopio"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:170
+msgid "Add your own custom feeds and links to the news and events dashboard widget and replace WordPress default one."
+msgstr "Añade tus propios feeds personalizados y enlaces al widget de escritorio de noticias y eventos, y reemplaza el que viene por defecto con WordPress."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:169
+msgid "Custom Dashboard News"
+msgstr "Noticas personalizadas en el escritorio"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:165
+msgid "Install Scheduled Posts Showcase"
+msgstr "Instalar entradas programadas"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:164
+msgid "Display your scheduled and future posts on the frontend to gain and retain visits."
+msgstr "Muestra tus entradas programadas y futuras en la parte visible de la web para conseguir y retener visitas."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:163
+msgid "Show visitors what is coming up next"
+msgstr "Muestra a los visitantes lo que se publicará próximamente"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:159
+msgid "Install Divi Lightbox"
+msgstr "Instalar Divi Lightbox"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:158
+msgid "Add native lightbox functionality to Divi theme images. No jQuery, fast loading, fully customizable."
+msgstr "Añade la funcionalidad nativa de caja de luz a las imágenes del tema Divi. Sin jQuery, carga rápida, totalmente personalizable."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:157
+msgid "Lightbox for Divi"
+msgstr "Caja de luz para Divi"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:153
+msgid "Install Easy Store"
+msgstr "Instalar Easy Store"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:152
+msgid "Clean up WordPress admin for Store Managers. Hide unnecessary menus, keep only orders, products, and customers, plus quick access shortcuts."
+msgstr "Optimiza la administración de WordPress para los gestores de tienda. Oculta menús innecesarios, deja solo pedidos, productos y clientes, además de enlaces directos de acceso rápido."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:151
+msgid "Simplify store management"
+msgstr "Simplifica la gestión de tu tienda"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:147
+msgid "Install Sale Scheduler"
+msgstr "Instalar Sale Scheduler"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:146
+msgid "Set multiple future sale prices for WooCommerce products. Plan promotions in advance with start and end dates."
+msgstr "Configura múltiples precios de venta futuros para productos de WooCommerce. Planifica promociones con antelación con fechas de inicio y finalización."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:145
+msgid "Schedule sale prices"
+msgstr "Programa precios de oferta"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:141
+msgid "Install SEO Read More"
+msgstr "Instalar SEO Read More"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:140
+msgid "Customize excerpt \"read more\" links with buttons, custom text, and nofollow option. Improve CTR and SEO."
+msgstr "Personaliza los enlaces «Leer más» de los extractos con botones, texto personalizado y opción nofollow. Mejora el CTR y el SEO."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:139
+msgid "Better read more links"
+msgstr "Mejores enlaces de leer más"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:135
+msgid "Install Search Replace Blocks"
+msgstr "Instalar Search Replace Blocks"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:134
+msgid "Find and replace text across all your Gutenberg blocks. Bulk edit content without touching the database directly."
+msgstr "Busca y reemplaza texto en todos tus bloques Gutenberg. Edita contenidos en lotes sin tocar directamente la base de datos."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:133
+msgid "Search & replace in blocks"
+msgstr "Busca y reemplaza en bloques"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:129
+msgid "Install Widget Visibility"
+msgstr "Instalar Widget Visibility"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:128
+msgid "Show or hide widgets based on pages, post types, categories, user roles, and more. Works with any theme."
+msgstr "Muestra u oculta widgets según las páginas, los tipos de contenido, las categorías, los perfiles de usuario y mucho más. Funciona con cualquier tema."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:127
+msgid "Smart widget display"
+msgstr "Visualización inteligente de widgets"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:123
+msgid "Install Post Visibility"
+msgstr "Instalar Post Visibility"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:122
+msgid "Hide posts from homepage, archives, feeds, or REST API while keeping them accessible via direct URL."
+msgstr "Oculta publicaciones de la página de inicio, archivos, feeds o API REST, manteniendo el acceso a ellas a través de la URL directa."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:121
+msgid "Control post visibility"
+msgstr "Visibilidad de publicaciones"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:117
+msgid "Install Sitemap Customizer"
+msgstr "Instalar Sitemap Customizer"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:116
+msgid "Control WordPress native sitemap: exclude post types, taxonomies, specific posts, and authors. No bloat, just options."
+msgstr "Controla el mapa del sitio nativo de WordPress: excluye tipos de contenido, taxonomías, publicaciones específicas y autores. Sin extras innecesarios, solo opciones."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:115
+msgid "Customize your sitemap"
+msgstr "Personaliza tu mapa del sitio"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:111
+msgid "Install Scheduler Cleaner"
+msgstr "Instalar Scheduler Cleaner"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:110
+msgid "Remove millions of completed, failed, and old actions from WooCommerce Action Scheduler. Reduce database size instantly."
+msgstr "Elimina millones de acciones completadas, fallidas y antiguas del programador de acciones de WooCommerce. Reduce el tamaño de la base de datos al instante."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:109
+msgid "Clean Action Scheduler"
+msgstr "Limpia el programador de acciones"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:105
+msgid "Install Auto Capitalize"
+msgstr "Instalar Auto Capitalize"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:104
+msgid "Auto-capitalize names and addresses in WordPress and WooCommerce. Keep invoices and reports professionally formatted."
+msgstr "Capitaliza automáticamente nombres y direcciones en WordPress y WooCommerce. Mantén las facturas y los informes con un formato profesional."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:103
+msgid "Fix customer names"
+msgstr "Corrige nombres de clientes"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:99
+msgid "Install Anti-Cache Kit"
+msgstr "Instalar Kit Anti-Caché"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:98
+msgid "Bypass all caching during development. Auto-detects cache plugins, enables debug mode, and includes maintenance screen."
+msgstr "Desactiva todas la cachés mientas desarrollas. Detecta automáticamente los plugins de caché, activa el modo de debug e incluye una pantalla de mantenimiento."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:97
+msgid "Development toolkit"
+msgstr "Kit de herramientas para desarrollo"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:93
+msgid "Install No Gutenberg"
+msgstr "Instalar No Gutenberg"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:92
+msgid "Completely remove Gutenberg, FSE styles, and block widgets. Restore the classic editing experience with better performance."
+msgstr "Elimina por completo Gutenberg, los estilos FSE y los widgets de bloques. Recupera la experiencia de edición clásica con un mejor rendimiento."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:91
+msgid "Back to Classic Editor"
+msgstr "Vuelve al editor clásico"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:87
+msgid "Install Zero Config Performance"
+msgstr "Instalar Zero Config Performance"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:86
+msgid "Comprehensive performance optimizations: critical CSS, lazy loading, cache rules, and 30+ tweaks with zero configuration."
+msgstr "Optimizaciones integrales de rendimiento: CSS crítico, carga diferida, reglas de caché y más de 30 ajustes sin necesidad de configuración."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:85
+msgid "Speed up your WordPress"
+msgstr "Acelera tu WordPress"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:81
+msgid "Install AI Content Signals"
+msgstr "Instalar AI Content Signals"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:80
+msgid "Cloudflare-endorsed plugin to define how AI systems can use your content: for training, search results, or both."
+msgstr "Plugin avalado por Cloudflare para definir cómo los sistemas de IA pueden utilizar tu contenido: para entrenamiento, resultados de búsqueda o ambos."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:79
+msgid "Control AI content usage"
+msgstr "Controla como la IA usa tu contenido"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:75
+msgid "Install AI Share & Summarize"
+msgstr "Instalar AI Share & Summarize"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:74
+msgid "Add social sharing and AI summarize buttons. Help visitors share your content and let AIs learn from your site while getting backlinks."
+msgstr "Añade botones para compartir en redes sociales y resumir con IA. Ayuda a los visitantes a compartir tu contenido y deja que las IA aprendan de tu sitio web mientras obtienes enlaces entrantes."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:73
+msgid "Boost your AI presence"
+msgstr "Refuerza tu presencia en la IA"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:69
+msgid "Install VigIA"
+msgstr "Instalar VigIA"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:68
+msgid "Track which AI bots visit your site, analyze their behavior, and take control with blocking rules and robots.txt management."
+msgstr "Controla qué bots de IA visitan ti web, analiza su comportamiento y toma el control con reglas de bloqueo y gestión de robots.txt."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:67
+msgid "Monitor AI crawler activity"
+msgstr "Monitoriza la actividad de los rastreadores de IA"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:63
+msgid "Install Gozer"
+msgstr "Instalar Gozer"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:62
+msgid "Force visitors to log in before accessing your site with extensive exception controls for pages, posts, and user roles."
+msgstr "Fuerza a los visitantes a iniciar sesión antes de poder acceder a tu sitio, con amplios controles de excepciones para páginas, entradas y perfiles de usuario."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:61
+msgid "Restrict site access"
+msgstr "Restringe el acceso a tu sitio"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:57
+msgid "Install Vigilante"
+msgstr "Instalar Vigilante"
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:56
+msgid "All-in-one security plugin: firewall, login protection, security headers, 2FA, file integrity monitoring, and activity logging."
+msgstr "Plugin de seguridad todo en uno: cortafuegos, modo bajo ataque, protección de inicio de sesión, cabeceras de seguridad, 2FA, monitorización de integridad de archivos y registro de actividad."
+
+#: includes/class-ayudawp-lowest-prices-promo-banner.php:55
+msgid "Complete WordPress security"
+msgstr "Seguridad WordPress completa"
+
+#: show-lowest-woo-variable-prices.php:202
+msgid "Show only lowest prices in variable products requires WooCommerce to be installed and active."
+msgstr "«Show only lowest prices in variable products» requiere que WooCommerce esté instalado y activo."
+
+#. Plugin Name of the plugin
+#: show-lowest-woo-variable-prices.php
+msgid "Show only lowest prices in variable products for WooCommerce"
+msgstr "Mostrar solo los precios más bajos en productos variables de WooCommerce"
+
+#: show-lowest-woo-variable-prices.php:486
+msgid "Settings"
+msgstr "Ajustes"
+
+#: show-lowest-woo-variable-prices.php:466
+msgid "Save Settings"
+msgstr "Guardar ajustes"
+
+#: show-lowest-woo-variable-prices.php:458
+msgid "Clean up your WooCommerce variable product prices and boost your sales."
+msgstr "Limpia tus precios de productos variables de WooCommerce e impulsa tus ventas."
+
+#: show-lowest-woo-variable-prices.php:457
+msgid "Show only lowest prices in variable products"
+msgstr "Mostrar solo los precios más bajos en los productos variables"
+
+#: show-lowest-woo-variable-prices.php:407
+msgid "Add a space between the prefix and the price."
+msgstr "Añade un espacio entre el prefijo y el precio."
+
+#: show-lowest-woo-variable-prices.php:396
+msgid "Show the prefix even when all variations have the same price."
+msgstr "Muestra el prefijo aunque todas las variaciones tengan el mismo precio."
+
+#: show-lowest-woo-variable-prices.php:385
+msgid "Text to show before the lowest price. Leave empty to show no prefix."
+msgstr "Texto a mostrar antes del precio más bajo. Déjalo vacío para no mostrar ningún prefijo."
+
+#: show-lowest-woo-variable-prices.php:374
+msgid "Configure how the lowest prices are displayed in your WooCommerce variable products."
+msgstr "Configura cómo mostrar los precios más bajos en tus productos variables de WooCommerce."
+
+#: show-lowest-woo-variable-prices.php:345
+msgid "Custom CSS Class"
+msgstr "Clase CSS personalizada"
+
+#: show-lowest-woo-variable-prices.php:336
+msgid "Add space after prefix"
+msgstr "Añadir espacio después del prefijo"
+
+#: show-lowest-woo-variable-prices.php:327
+msgid "Show prefix when all prices are the same"
+msgstr "Mostrar el prefijo cuando todos los precios sean iguales"
+
+#: show-lowest-woo-variable-prices.php:318
+msgid "Prefix Text"
+msgstr "Texto del prefijo"
+
+#: show-lowest-woo-variable-prices.php:310
+msgid "General Settings"
+msgstr "Ajustes generales"
+
+#: show-lowest-woo-variable-prices.php:291
+msgid "Lowest Prices"
+msgstr "Precios más bajos"
+
+#: show-lowest-woo-variable-prices.php:290
+msgid "Lowest Prices Settings"
+msgstr "Ajustes de precios más bajos"
+
+#: show-lowest-woo-variable-prices.php:117
+#: show-lowest-woo-variable-prices.php:149
+#: show-lowest-woo-variable-prices.php:382
+#: show-lowest-woo-variable-prices.php:384
+msgid "From"
+msgstr "Desde"
+
+#. Author URI of the plugin
+#: show-lowest-woo-variable-prices.php
+msgid "https://ayudawp.com"
+msgstr "https://ayudawp.com"
+
+#. Author of the plugin
+#: show-lowest-woo-variable-prices.php
+msgid "Fernando Tellado"
+msgstr "Fernando Tellado"
+
+#. Description of the plugin
+#: show-lowest-woo-variable-prices.php
+msgid "Shows only the lowest price and sale in variable WooCommerce products with customizable prefix and advanced options."
+msgstr "Muestra solo el precio más bajo y los descuentos en productos variables de WooCommerce, con prefijo personalizable y opciones avanzadas."
+
+#. Plugin URI of the plugin
+#: show-lowest-woo-variable-prices.php
+msgid "https://servicios.ayudawp.com"
+msgstr "https://servicios.ayudawp.com"

@@ -1,0 +1,197 @@
+.tabItem {
+    display: block;
+    background: #FFFFF0;
+    border: 1px solid #CCCCCC;
+    padding: 10px;
+    padding-top: 20px;
+}
+
+.columna1 {
+    width: 250px;
+    text-align: left;
+    vertical-align: top;
+    font-size: 0.9em;
+    font-weight: bold;
+}
+
+.columna2 {
+    text-align: left;
+
+}
+
+p.tip {
+    text-align: left;
+    color: #7e7e7eed;
+    font-size: 0.8em;
+}
+
+p.tipseparator{
+    border-bottom: 1px solid #ff5100;
+    width: 100%;
+}
+
+fieldset, legend {
+    display: block;
+    background: #FFFFFF;
+    border: 1px solid #ff5100;
+    border-radius: 5px;
+    padding: 10px;
+    padding-top: 20px;
+}
+
+legend {
+    padding: 5px;
+}
+
+fieldset {
+    padding: 10px;
+}
+
+.fieldset_title {
+    font-size: 1.2em;
+    font-weight: bold;
+    margin-left: 10px;
+}
+
+form .error {
+    color: #ff0000;
+}
+
+label.error {
+    margin-left: 5px;
+}
+
+/** DANIEL BARREIRO: 17102019 **/
+/* VERSION CONFIG */
+.new-version {
+    background-color: #ffdccc;
+    border-left: 3px solid #ff5000;
+    padding: 0.5em;
+    padding-left: 1em;
+}
+
+.new-version a {
+    color: #ff5000;
+}
+
+#accordion span {
+    color: #ff5000;
+    cursor: pointer;
+    line-height: 2;
+}
+
+#accordion span:hover {
+    color: #333;
+    text-decoration: underline;
+}
+
+#contentChangelog {
+    display: none;
+    max-height: 200px;
+    overflow: auto;
+    background-color: #fff;
+    border-left: 3px solid #ff5000;
+    padding-left: 0.5em;
+    margin: 0.5em 0;
+}
+
+/** / **/
+
+.ncx_button_small {
+    margin-top: 10px;
+    margin-right: 10px;
+}
+
+.ncx_button_cancel {
+    background: #fff !important;
+    color: #ff5000 !important;
+}
+
+.ncx_button_cancel:hover {
+    background: #ff5000 !important;
+    color: #fff !important;
+}
+
+/* Añadir nuevo servicio nacex */
+.addNewServiceNacexStd .add-newservice, .addNewServiceNacexShp .add-newservice {
+    background-color: #28a745 !important;
+    border-color: #28a745 !important;
+    color: #fff !important;
+}
+
+.addNewServiceNacexStd .add-newservice:hover, .addNewServiceNacexShp .add-newservice:hover {
+    background-color: #218838 !important;
+    border-color: #1e7e34 !important;
+    color: #fff !important;
+}
+
+/* Eliminar nuevo servicio nacex */
+.removeNewServiceNacexStd .remove-newservice, .removeNewServiceNacexShp .remove-newservice {
+    background-color: #bd2130 !important;
+    border-color: #b21f2d !important;
+    color: #fff !important;
+}
+
+.removeNewServiceNacexStd .remove-newservice:hover, .removeNewServiceNacexShp .remove-newservice:hover {
+    background-color: #c82333 !important;
+    border-color: #bd2130 !important;
+    color: #fff !important;
+}
+
+/* Editar nuevo servicio nacex */
+.editNewServiceNacexStd .edit-newservice, .editNewServiceNacexShp .edit-newservice {
+    background-color: #f8f9fa !important;
+    border-color: #f8f9fa !important;
+    color: #212529 !important;
+}
+
+.editNewServiceNacexStd .edit-newservice:hover, .editNewServiceNacexShp .edit-newservice:hover {
+    background-color: #e2e6ea !important;
+    border-color: #dae0e5 !important;
+    color: #212529 !important;
+}
+
+.ncx_button {
+    padding: 5px;
+    padding-top: 6px;
+    cursor: pointer;
+    border-radius: 5px;
+}
+
+/* Efectos de los botones */
+#newservice p span {
+    max-width: 0;
+    -webkit-transition: max-width 1s;
+    transition: max-width 1s;
+    display: inline-block;
+    vertical-align: top;
+    white-space: nowrap;
+    overflow: hidden;
+}
+
+#newservice p:hover span {
+    max-width: 7rem;
+}
+
+/* Estilos botones */
+#newservice {
+    display: block;
+    margin-right: 1em;
+    float: left;
+}
+
+#newservice:last-child {
+    margin-right: 0;
+}
+
+#addStdService, #addShpService,
+#removeStdService, #removeShpService,
+#editStdService, #editShpService {
+    clear: left;
+}
+
+.columna3 {
+    padding-left: 2em;
+}
+
+/* ----- */

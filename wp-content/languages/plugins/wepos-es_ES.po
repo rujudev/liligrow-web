@@ -1,0 +1,656 @@
+# Translation of Plugins - wePOS &#8211; Point Of Sale (POS) for WooCommerce &amp; Dokan - Stable (latest release) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - wePOS &#8211; Point Of Sale (POS) for WooCommerce &amp; Dokan - Stable (latest release) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2026-06-08 16:56:05+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/4.0.3\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - wePOS &#8211; Point Of Sale (POS) for WooCommerce &amp; Dokan - Stable (latest release)\n"
+
+#: dependencies/Appsero/Insights.php:725
+msgid "Once Weekly"
+msgstr "Una vez a la semana"
+
+#: languages/wepos.php:91
+msgid "Product is out of stock!"
+msgstr "¡Producto agotado!"
+
+#: languages/wepos.php:90
+msgid "This product is out of stock."
+msgstr "Este producto está agotado."
+
+#: languages/wepos.php:102
+msgid "Confirm"
+msgstr "Confirmar"
+
+#: templates/woocommerce-dependency-notice.php:20
+msgid "WooCommerce Missing"
+msgstr "Falta WooCommerce"
+
+#. translators: 1$-2$: opening and closing <strong> tags, 3$-4$: link tags,
+#. takes to woocommerce plugin on wp.org, 5$-6$: opening and closing link tags,
+#. leads to plugins.php in admin
+#: templates/woocommerce-dependency-notice.php:39
+msgid "%1$swePOS is inactive.%2$s The %3$sWooCommerce plugin%4$s must be active for wePOS to work. Please %5$sactivate WooCommerce &raquo;%6$s"
+msgstr "%1$swePOS está inactivo.%2$s El %3$splugin WooCommerce %4$s debe estar activo para que funcione wePOS. Por favor, %5$sactiva WooCommerce &raquo;%6$s"
+
+#. translators: 1$-2$: opening and closing <strong> tags, 3$-4$: link tags,
+#. takes to woocommerce plugin on wp.org, 5$-6$: opening and closing link tags,
+#. leads to plugins.php in admin
+#: templates/woocommerce-dependency-notice.php:29
+msgid "%1$swePOS is inactive.%2$s The %3$sWooCommerce plugin%4$s must be active for wePOS to work. Please %5$sinstall WooCommerce &raquo;%6$s"
+msgstr "%1$swePOS está inactivo.%2$s The %3$sel plugin WooCommerce %4$s debe estar activo para que funcione wePOS. Por favor, %5$sinstala WooCommerce &raquo;%6$s"
+
+#: includes/Admin/LimitedTimePromotion.php:162
+msgid "You have no permission to do that"
+msgstr "No tienes permisos para hacer eso"
+
+#: includes/Admin/LimitedTimePromotion.php:77
+msgid "Get Deals &rarr;"
+msgstr "Conseguir ofertas &rarr;"
+
+#: languages/wepos.php:56 build/wepos-react.js:1
+msgid "Taxable"
+msgstr "Imponible"
+
+#: includes/Admin/Products.php:193 languages/wepos.php:58
+#: build/wepos-components.js:53 build/wepos-components.js:260
+#: build/wepos-components.js:275 build/wepos-react.js:1
+msgid "Cancel"
+msgstr "Cancelar"
+
+#: includes/REST/Manager.php:179
+msgid "The item %s already out of stock. Please remove this from cart"
+msgstr "El artículo %s ya no tiene existencias. Por favor, elimínalo del carrito"
+
+#: includes/REST/CustomerController.php:51
+msgid "New user password."
+msgstr "Nueva contraseña."
+
+#: includes/REST/CustomerController.php:46
+msgid "New user username."
+msgstr "Nuevo nombre de usuario."
+
+#: includes/REST/CustomerController.php:42
+msgid "New user email address."
+msgstr "Nueva dirección de correo electrónico."
+
+#: includes/Admin/Admin.php:123
+msgid "Is POS"
+msgstr "Es un TPV"
+
+#: includes/Dokan.php:419
+msgid "Show POS menu in vendor dashboard"
+msgstr "Mostrar menú del TPV en el escritorio del vendedor "
+
+#: includes/Dokan.php:418
+msgid "Show POS menu"
+msgstr "Mostrar menú del TPV"
+
+#: includes/REST/PaymentController.php:66
+msgid "Sorry, you cannot access this resources."
+msgstr "Lo siento, no puedes acceder a estos recursos."
+
+#: includes/REST/ProductController.php:65 includes/REST/TaxController.php:47
+msgid "Sorry, you are not allowed view this resource."
+msgstr "Lo siento, no tienes permiso para ver este recurso."
+
+#: includes/Admin/Updates.php:80
+msgid "It is strongly recommended that you backup your database before proceeding. Are you sure you wish to run the updater now?"
+msgstr "Se recomienda encarecidamente que, antes de continuar, hagas una copia de seguridad de tu base de datos. ¿Seguro que quieres ejecutar ahora el actualizador?"
+
+#: includes/Admin/Updates.php:75
+msgid "Run the updater"
+msgstr "Ejecutar el actualizador"
+
+#: includes/Admin/Updates.php:74
+msgid "We need to update your install to the latest version"
+msgstr "Necesitamos actualizar tu instalación a la última versión"
+
+#: languages/wepos.php:55 build/wepos-react.js:1
+msgid "Total"
+msgstr "Total"
+
+#: languages/wepos.php:39
+msgid "Price :"
+msgstr "Precio:"
+
+#: languages/wepos.php:40
+msgid "Sku :"
+msgstr "Sku:"
+
+#: languages/wepos.php:37 build/wepos-react.js:1
+msgid "Select a category"
+msgstr "Seleccionar una categoría"
+
+#: languages/wepos.php:32 build/wepos-react.js:1
+msgid "Zip/Postal Code (optional)"
+msgstr "Código postal (opcional)"
+
+#: languages/wepos.php:30 build/wepos-react.js:1
+msgid "States (optional)"
+msgstr "Provincias (opcional)"
+
+#: languages/wepos.php:29 build/wepos-react.js:1
+msgid "Select a state"
+msgstr "Selecciona una provincia"
+
+#: languages/wepos.php:27
+msgid "No country found"
+msgstr "No se ha encontrado ningún país"
+
+#: languages/wepos.php:26 build/wepos-react.js:1
+msgid "Select a country"
+msgstr "Selecciona un país"
+
+#: languages/wepos.php:87
+msgid "All categories"
+msgstr "Todas las categorías"
+
+#. translators: 1: Cash tendered amount 2: Cash change amount.
+#: includes/Gateways/Cash.php:116
+msgid "Cash tendered amount: %1$s, Change amount: %2$s"
+msgstr "Cantidad ofrecida en efectivo: %1$s, Cambiar cantidad: %2$s"
+
+#: includes/Gateways/Cash.php:112
+msgid "Payment collected via cash"
+msgstr "Pago efectuado en efectivo"
+
+#: includes/Gateways/Cash.php:74
+msgid "Pay with cash"
+msgstr "Pago en efectivo"
+
+#: includes/Gateways/Cash.php:73
+msgid "Payment method description that marchent see in pos checkout page"
+msgstr "Descripción del método de pago que el vendedor ve en la página de finalizar cuenta del TPV."
+
+#: includes/Gateways/Cash.php:71
+msgid "Description"
+msgstr "Descripción"
+
+#: includes/Gateways/Cash.php:66
+msgid "Payment method description that the marchent see in pos checkout"
+msgstr "Descripción del método de pago que el vendedor ve en la página de finalizar cuenta del TPV"
+
+#: includes/Gateways/Cash.php:64
+msgid "Title"
+msgstr "Título"
+
+#: includes/Gateways/Cash.php:58
+msgid "Enable cash gateway"
+msgstr "Activar pago en efectivo"
+
+#: includes/Gateways/Cash.php:57
+msgid "Enable/Disable"
+msgstr "Activar/desactivar"
+
+#: includes/Gateways/Cash.php:43
+msgid "Have your customers pay with cash"
+msgstr "Haz que tus clientes paguen en efectivo"
+
+#: includes/Admin/Products.php:70 includes/Admin/Products.php:101
+msgid "Enter your unique barcode number or text for this product"
+msgstr "Introduce tu número único del código de barras o el texto para este producto"
+
+#: includes/Admin/Products.php:67 includes/Admin/Products.php:98
+msgid "Barcode"
+msgstr "Código de barras"
+
+#: includes/Admin/Settings.php:89
+msgid "Setting has been saved successfully."
+msgstr "Los ajustes han sido guardados correctamente."
+
+#: includes/Admin/Settings.php:72
+msgid "Setting not saved properly"
+msgstr "Los ajustes no se han guardado correctamente"
+
+#: includes/Admin/Settings.php:61
+msgid "You are not authorized to perform this action."
+msgstr "No estás autorizado para realizar esta acción."
+
+#: includes/Admin/LimitedTimePromotion.php:166 includes/Admin/Settings.php:39
+#: includes/Admin/Settings.php:66
+msgid "Invalid nonce"
+msgstr "Nonce no válido"
+
+#: includes/Admin/Settings.php:33
+msgid "You have no permission to get settings value"
+msgstr "No tienes permiso para obtener el valor de los ajustes"
+
+#: includes/Admin/Admin.php:43 includes/Dokan.php:396 includes/Frontend.php:139
+msgid "View POS"
+msgstr "Ver TPV"
+
+#: includes/functions.php:238
+msgid "Thank you"
+msgstr "Gracias"
+
+#: includes/functions.php:236
+msgid "Enter your order receipt footer text"
+msgstr "Introduce tu texto del pie de página del recibo del pedido"
+
+#: includes/functions.php:235
+msgid "Order receipt footer"
+msgstr "Pié de pagina del recibo del pedido"
+
+#: includes/functions.php:229
+msgid "Enter your order receipt header"
+msgstr "Introduce tu cabecera del recibo del pedido"
+
+#: includes/functions.php:228
+msgid "Order receipt header"
+msgstr "Cabecera del recibo del pedido"
+
+#: includes/functions.php:207
+msgid "Custom field"
+msgstr "Campo personalizado"
+
+#: includes/functions.php:206 build/wepos-react.js:1
+msgid "SKU"
+msgstr "SKU"
+
+#: includes/functions.php:205 build/wepos-react.js:1
+msgid "ID"
+msgstr "ID"
+
+#: includes/functions.php:201
+msgid "Choose your barcode field. If you select <code>Custom Field</code> then you need to set barcode number manually in product edit page"
+msgstr "Elige el campo del código de barras. Si seleccionas <code>campo personalizado</code> necesitarás establecer manualmente el número del código de barras en la página de edición del producto"
+
+#: includes/functions.php:200
+msgid "Barcode Scanner field"
+msgstr "Campo del escáner de código de barras"
+
+#: includes/Dokan.php:424 includes/functions.php:195
+msgid "No"
+msgstr "No"
+
+#: includes/Dokan.php:423 includes/functions.php:194
+msgid "Yes"
+msgstr "Sí"
+
+#: includes/functions.php:190
+msgid "Choose if tax caluclate for fee in POS cart and checkout"
+msgstr "Elige si los impuestos se calculan para la cuota en el carrito y al finalizar compra en el TPV"
+
+#: includes/functions.php:189
+msgid "Calculate tax for Fee"
+msgstr "Calcular impuestos para la cuota"
+
+#: includes/functions.php:160
+msgid "Receipts"
+msgstr "Recibos"
+
+#: includes/functions.php:155 build/wepos-appearance.js:1
+msgid "General"
+msgstr "General"
+
+#: includes/functions.php:132
+msgid "- select -"
+msgstr "- seleccionar -"
+
+#: includes/REST/PaymentController.php:114
+msgid "No payment gateway found for processing this payment"
+msgstr "No se ha encontrado ninguna pasarela de pago para procesar este pago"
+
+#: includes/REST/PaymentController.php:102
+msgid "No order found"
+msgstr "No se ha encontrado ningún pedido"
+
+#: includes/Frontend.php:120
+msgid "Point of Sale"
+msgstr "Punto de venta"
+
+#: languages/wepos.php:86 build/wepos-react.js:1
+msgid "Change money"
+msgstr "Cambiar dinero"
+
+#: includes/Gateways/Cash.php:42 includes/Gateways/Cash.php:67
+#: languages/wepos.php:85 build/wepos-react.js:1
+msgid "Cash"
+msgstr "Efectivo"
+
+#: languages/wepos.php:84
+msgid "No gateway found"
+msgstr "No se ha encontrado ninguna pasarela de pago"
+
+#: languages/wepos.php:83 build/wepos-react.js:1
+msgid "Pay"
+msgstr "Pagar"
+
+#: languages/wepos.php:81 build/wepos-react.js:1
+msgid "Sale Summary"
+msgstr "Resumen de la venta"
+
+#: languages/wepos.php:80
+msgid "Close anything"
+msgstr "Cerrar todo"
+
+#: languages/wepos.php:79
+msgid "Show/Close(Toggle) Help"
+msgstr "Mostrar/Cerrar (alternar) ayuda"
+
+#: languages/wepos.php:77 build/wepos-react.js:1
+msgid "Process Payment"
+msgstr "Procesar pago"
+
+#: languages/wepos.php:76
+msgid "Go to payment receipt"
+msgstr "Ir al recibo del pago"
+
+#: languages/wepos.php:75
+msgid "Empty your cart"
+msgstr "Vacía tu carrito"
+
+#: languages/wepos.php:74
+msgid "Create New Sale"
+msgstr "Crear nueva venta"
+
+#: languages/wepos.php:73
+msgid "Add new Customer"
+msgstr "Añadir nuevo cliente"
+
+#: languages/wepos.php:72
+msgid "Customer Search"
+msgstr "Buscar cliente"
+
+#: languages/wepos.php:71
+msgid "Add Customer note"
+msgstr "Añadir nota del cliente"
+
+#: languages/wepos.php:70
+msgid "Add Discount in cart"
+msgstr "Añadir descuento en el carrito"
+
+#: languages/wepos.php:69
+msgid "Add Fee in cart"
+msgstr "Añadir cuota en el carrito"
+
+#: languages/wepos.php:68
+msgid "Toggle Product View"
+msgstr "Alternar vista del producto"
+
+#: languages/wepos.php:67
+msgid "Scan Product"
+msgstr "Escanear producto"
+
+#: languages/wepos.php:66
+msgid "Search Product"
+msgstr "Buscar producto"
+
+#: languages/wepos.php:65 build/wepos-react.js:1
+msgid "Shortcut Keys"
+msgstr "Atajos de teclado"
+
+#: languages/wepos.php:64 build/wepos-react.js:1
+msgid "New Sale"
+msgstr "Nueva venta"
+
+#: languages/wepos.php:63 build/wepos-react.js:1
+msgid "Sale Completed"
+msgstr "Venta completada"
+
+#: languages/wepos.php:62
+msgid "Pay Now"
+msgstr "Pagar ahora"
+
+#: languages/wepos.php:57 build/wepos-components.js:260
+msgid "Apply"
+msgstr "Aplicar"
+
+#: languages/wepos.php:54 build/wepos-react.js:1
+msgid "Fee Name"
+msgstr "Nombre de la cuota"
+
+#: languages/wepos.php:50
+msgid "Quantity"
+msgstr "Cantidad"
+
+#: languages/wepos.php:49 build/wepos-react.js:1
+msgid "Price"
+msgstr "Precio"
+
+#: languages/wepos.php:48 build/wepos-react.js:1
+msgid "Qty"
+msgstr "Cant"
+
+#: languages/wepos.php:46 build/wepos-react.js:1
+msgid "Logout"
+msgstr "Salir"
+
+#: languages/wepos.php:45 build/wepos-react.js:1
+msgid "Help"
+msgstr "Ayuda"
+
+#: languages/wepos.php:44 build/wepos-react.js:1
+msgid "Empty Cart"
+msgstr "Vaciar carrito"
+
+#: languages/wepos.php:43 build/wepos-react.js:1
+msgid "No Product Found"
+msgstr "No se ha encontrado ningún producto"
+
+#: languages/wepos.php:38
+msgid "Not found"
+msgstr "No encontrado"
+
+#: languages/wepos.php:14 build/wepos-react.js:1
+msgid "Add Note"
+msgstr "Añadir nota"
+
+#: languages/wepos.php:98 build/wepos-react.js:1
+msgid "Change Money"
+msgstr "Cambiar dinero"
+
+#: languages/wepos.php:97 build/wepos-react.js:1
+msgid "Cash Given"
+msgstr "Efectivo entregado"
+
+#: languages/wepos.php:96 build/wepos-react.js:1
+msgid "Payment method"
+msgstr "Método de pago"
+
+#: languages/wepos.php:82 build/wepos-react.js:1
+msgid "Order Total"
+msgstr "Total del pedido"
+
+#: languages/wepos.php:61 build/wepos-react.js:1
+msgid "Tax"
+msgstr "Impuestos"
+
+#: languages/wepos.php:51 build/wepos-react.js:1
+msgid "Subtotal"
+msgstr "Subtotal"
+
+#: languages/wepos.php:93 build/wepos-react.js:1
+msgid "Order Date"
+msgstr "Fecha del pedido"
+
+#: languages/wepos.php:92 build/wepos-react.js:1
+msgid "Order ID"
+msgstr "ID del pedido"
+
+#: languages/wepos.php:78 build/wepos-react.js:1
+msgid "Print Receipt"
+msgstr "Imprimir recibo"
+
+#: languages/wepos.php:36 build/wepos-react.js:1
+msgid "Add"
+msgstr "Añadir"
+
+#: languages/wepos.php:34 build/wepos-react.js:1
+msgid "Add Customer"
+msgstr "Añadir cliente"
+
+#: languages/wepos.php:33 build/wepos-react.js:1
+msgid "Phone (optional)"
+msgstr "Teléfono (opcional)"
+
+#: languages/wepos.php:31 build/wepos-react.js:1
+msgid "City (optional)"
+msgstr "Ciudad (opcional)"
+
+#: languages/wepos.php:25 build/wepos-react.js:1
+msgid "Address 2 (optional)"
+msgstr "Dirección 2 (opcional)"
+
+#: languages/wepos.php:24 build/wepos-react.js:1
+msgid "Address 1"
+msgstr "Dirección 1"
+
+#: languages/wepos.php:22 build/wepos-react.js:1
+msgid "Last Name"
+msgstr "Apellidos"
+
+#: languages/wepos.php:20 build/wepos-react.js:1
+msgid "Add New Customer"
+msgstr "Añadir nuevo cliente"
+
+#: languages/wepos.php:16 build/wepos-react.js:1
+msgid "No customer found"
+msgstr "No se ha encontrado ningún cliente"
+
+#: languages/wepos.php:15 build/wepos-react.js:1
+msgid "Search customer"
+msgstr "Buscar cliente"
+
+#: languages/wepos.php:42 build/wepos-react.js:1
+msgid "Add Product"
+msgstr "Añadir producto"
+
+#: languages/wepos.php:41 build/wepos-react.js:1
+msgid "Select Variations"
+msgstr "Seleccionar variaciones"
+
+#: languages/wepos.php:19 build/wepos-react.js:1
+msgid "to dismiss"
+msgstr "para descartar"
+
+#: languages/wepos.php:18 build/wepos-react.js:1
+msgid "to select"
+msgstr "para seleccionar"
+
+#: languages/wepos.php:17 build/wepos-react.js:1
+msgid "to navigate"
+msgstr "para navegar"
+
+#: languages/wepos.php:99 build/wepos-react.js:1
+msgid "No product found"
+msgstr "No se ha encontrado ningún producto"
+
+#: languages/wepos.php:47 build/wepos-react.js:1
+msgid "Product"
+msgstr "Producto"
+
+#: languages/wepos.php:35
+msgid "Please enter an email address for customer"
+msgstr "Por favor, introduce una dirección de correo electrónico del cliente"
+
+#: languages/wepos.php:101 build/wepos-react.js:1
+msgid "Search product by typing"
+msgstr "Buscar producto tecleando"
+
+#: languages/wepos.php:100 build/wepos-react.js:1
+msgid "Scan your product"
+msgstr "Escanea tu producto"
+
+#: languages/wepos.php:59 build/wepos-react.js:1
+msgid "Fee"
+msgstr "Cuota"
+
+#: languages/wepos.php:53 build/wepos-react.js:1
+msgid "Discount"
+msgstr "Descuento"
+
+#: languages/wepos.php:13
+msgid "Please select an image,"
+msgstr "Por favor, selecciona una imagen"
+
+#: languages/wepos.php:12
+msgid "Select an image"
+msgstr "Selecciona una imagen"
+
+#: languages/wepos.php:10 build/wepos-admin-react.js:1
+#: build/wepos-appearance.js:1
+msgid "Save Changes"
+msgstr "Guardar cambios"
+
+#: languages/wepos.php:9
+msgid "Dismiss this notice."
+msgstr "Descartar este aviso."
+
+#: includes/Admin/Admin.php:37 languages/wepos.php:8
+#: build/wepos-admin-react.js:1
+msgid "Settings"
+msgstr "Ajustes"
+
+#: languages/wepos.php:6
+msgid "Active"
+msgstr "Activo"
+
+#: languages/wepos.php:5 build/wepos-components.js:1
+#: build/wepos-components.js:13 build/wepos-components.js:270
+#: build/wepos-react.js:1
+msgid "Close"
+msgstr "Cerrar"
+
+#: languages/wepos.php:4
+msgid "Clear"
+msgstr "Vaciar"
+
+#: languages/wepos.php:3
+msgid "Select Color"
+msgstr "Seleccionar color"
+
+#: languages/wepos.php:7
+msgid "Select"
+msgstr "Seleccionar"
+
+#: languages/wepos.php:11
+msgid "Choose your file"
+msgstr "Elige tu archivo."
+
+#. Author URI of the plugin
+#: wepos.php
+msgid "https://wedevs.com/"
+msgstr "https://wedevs.com/"
+
+#. Author of the plugin
+#: wepos.php
+msgid "weDevs"
+msgstr "weDevs"
+
+#. Plugin URI of the plugin
+#: wepos.php
+msgid "https://wedevs.com/wepos"
+msgstr "https://wedevs.com/wepos"
+
+#: languages/wepos.php:23 build/wepos-react.js:1
+msgid "Email*"
+msgstr "Correo electrónico*"
+
+#: languages/wepos.php:21 build/wepos-react.js:1
+msgid "First Name*"
+msgstr "Nombre *"
+
+#: includes/Admin/Updates.php:74
+msgid "wePOS Data Update Required"
+msgstr "Se necesita una actualización de datos de wePOS"
+
+#: includes/Admin/Admin.php:27 build/wepos-admin-react.js:1
+msgid "wePOS"
+msgstr "wePOS"
+
+#. Description of the plugin
+#: wepos.php
+msgid "A beautiful and fast Point of Sale (POS) system for WooCommerce & Dokan"
+msgstr "Un bonito y rápido sistema de punto de venta (TPV) para WooCommerce & Dokan"
+
+#. Plugin Name of the plugin
+#: wepos.php
+msgid "wePOS - Point Of Sale (POS) for WooCommerce & Dokan"
+msgstr "wePOS - Point Of Sale (POS) for WooCommerce & Dokan"

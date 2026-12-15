@@ -1,0 +1,483 @@
+[2.7.6.1]
+Mejorar observaciones, comentarios de cliente e instrucciones adicionales
+Mejorar la gestión de los estados de los pedidos al generar expediciones
+Solucionar problemas con el estado de las expediciones Nacex C@mbio
+Mejora de rendimiento
+Solucionar problema con la llamada de headers al recuperar el archivo de puntos
+Mejorar salida de errores en los masivos
+Corregir fecha de expedición en masivos y unitaria
+Solucionar problema con la unidad de peso y nuestras rates
+Observaciones por defecto no están en masiva ni unitaria
+Corregir desajustes en la selección de roles de la configuración
+Mejora de la funcionalidad de actualización de estado de pedidos y expediciones por BBDD (añadido Cron)
+Solucionar problema con la visualización del botón Nacex C@mbio
+Añadir opción de Cobro en Tercera en las expediciones Internacionales
+Arreglar problemas con las fechas del listado de salida de albaranes
+Mejorar la gestión de los caracteres especiales en las peticiones WS
+[2.7.6]
+Implementación del control de llamadas WS sin usuario identificado
+Mejora de la asignación de permisos del plugin por roles de usuario
+Actualizaciones de estados de pedido y de expediciones por BBDD
+[2.7.5.2]
+Corregir en checkout primera carga fallo abrir popup NacexShop
+[2.7.5.1]
+Observaciones por defecto no se muestran
+Corregir problema de doble expedición
+[2.7.5]
+Modificar estado del pedido al imprimir la Etiqueta normal con servicio 44
+Añadir opción de mostrar/ocultar descripción de transportistas en el frontend
+Ocultar campo para insertar api de google maps
+Añadir un control para ocultar el botón de Imprimir al estar en un estado distinto en trayecto.
+Esta version del módulo es compatible con php 8.0 y 8.1
+Se han corregido algunos fatal errores al crear expediciones con y sin servicio 44 usando PHP 8.1.
+Se han controlado algunos resultados null tanto en controladores como en vistas.
+Se ha corregido un error de permisos con la creación de archivos.
+Corregir error en la consulta del listado de albaranes
+Corregir problema de mensajes por defecto de Prealerta y el fallo en envío de expediciones
+
+[2.7.4]
+Corregido un error de warnings y que no se mostraban bien los metodos de envios al añadir una zona.
+Añadido el servicio 44: sistema que genera etiquetas de devolución para Estandart y NacexShop
+Corregir error 400 al seleccionar un punto NacexShop
+Añadir 2 carpetas nuevas en files para guardar las etiquetas de devolución
+Mejora de Estilos para la Configuración
+Corregir error en los pedidos que no generaban expediciones en la BBDD
+Cambiar funcionalidad NacexShop a la hora de selecciónar un punto.
+
+[2.7.3]
+Revisar país en la conexión WS sin necesidad de guardar la configuración del módulo
+Corregir campo dirección de 60 caracteres cuando envía a WS
+Añadir opción de cambiar iconos del frontend y color de la descripción de servicios
+Corregir algunos problemas con el hook woocommerce_before_checkout_form y su contenido
+Solucionar problema con el check_connection cuando no es España
+Nueva funcionalidad para asignar permisos a los roles y que puedan acceder al plugin
+
+[2.7.2]
+Cambiar URL's de http a https
+Mejorar las llamadas del Ajax porque había clientes que tenían problemas con ello
+Encapsular las llamadas de los estilos a cuando sólo es administrador para que no dé ningún conflicto como pasaba con el nacexMasivo y los estilos.
+Modificar el parámetro de la zona para que no diera errores de consulta de BBDD de las tarifas (rates)
+Mejorar código de algunas condiciones
+
+[2.7.1]
+Solucionar problemas con CORS en el admin a la hora de mostrar el formulario en el pedido del admin
+Añadir el servicio 22
+Solucionar problemas con campo reembolso sin haber especificado un método de pago en configuración
+Arreglar acualización de estados de pedido desde cambio de estado de la expedición desde Diana
+Solucionar estado expedición en blanco y que no se guardan en BBDD en algunos casos
+Corregir problema con las instrucciones adicionales
+Traducciones a EN y PT
+Añadir compatibilidad con módulo wp-lister-ebay
+Modificar nombres de impresoras en la selección
+Corregir llamada a getAgencia para CP de Portugal
+Añadir programar fecha de expedición al documentar expedición
+
+[2.7.0]
+Añadir enlace a configuración desde plugins
+Añadir funcionalidad sin conexión a WS
+Añadir cambio de estado cuando se ha entregado el pedido
+
+[2.6.5.6.1]
+Añadir que cuando se selecciona el servicio 04 a la hora de documentar expediciones se marca el tipo de envío correspondiente
+
+[2.6.5.6]
+Solucionar problema con la repetición de camiones en los pedidos (crea registro de expedición en BBDD)
+
+[2.6.5.5]
+Arreglar error de precio de servicio que se pueda poner con decimales
+Solucionar problema con las zonas con provincia y errores que provocaba
+Solventado problema a la hora de crear expediciones cuando se generaban pedidos desde el administrador
+
+[2.6.5.4]
+Solucionar problema con comentarios de clientes en observaciones
+
+[2.6.5.3]
+Arreglar error con los pesos y las unidades que no hacía la conversión a Kg
+
+[2.6.5.2]
+Solucionar problema con las etiquetas de las descripciones de los servicios
+
+[2.6.5.1]
+Solucionar problema con los masivos que sólo se generaban 2 aunque tuvieras seleccionados 5
+
+[2.6.5]
+Corregir errores de IVA en los servicios
+Añadir funcionalidad de que el cliente pueda añadir los servicios que necesite
+
+[2.6.4.2]
+Corregir problema con los comentarios de los clientes en la generación de masivos y unitaria
+
+[2.6.4.1]
+Corregir Instrucciones adicionales: ahora se muestra el texto de la referencia y la cantidad del producto si así está configurado
+Corregir problema con algunas referencias de Arrays sin comillas
+
+[2.6.4]
+Arreglar peso en los productos con . decimal para hacer un getValoracion válido
+Solucionar problema que algunos estilos se ven mal en el frontend
+Añadir cambio de estado cuando la expedición se ha completado
+
+[2.6.3]
+Solucionar problema con el listado de salidas y las fechas de baja de los pedidos con multiples expediciones
+Crear compatibilidad con Multisite
+Arreglar posibilidad que pongan reembolso cuando no hay método configurado y pagado de cualquier forma
+Solucionar problema con Multisite y la instalación/activación del módulo
+Mostrar mensajes de éxito o error al generar expediciones en la vista de pedido
+Solucionar problema con los bultos en Masivo y en Unitaria
+Corregir valor por defecto del reembolso
+Añadir compatibilidad con multisite
+Corregir importe máximo contrareembolso para los SHOP
+
+[2.6.2]
+Añadir documentar múltiples expediciones de un pedido en masivo y unitaria
+Solucionar problema compatibilidad método NACEX 10:00
+Corregir errores de sesión y de cURL que se mostraban en "Salud del sitio"
+Eliminada funcionalidad de versiones por FTP
+Añadir funcionalidad de la captura de observaciones y los comentarios de los clientes en el formulario de generación de expedición
+
+[2.6.1]
+
+Solucionar problemas con el símbolo de la moneda
+Añadir servicio 01 a la lista de los estándar
+Solucionar problemas de los bultos en el putExpedicion
+Añadir columna de Estado de pedido a la tabla de Masivos
+Añadir funcionalidad de selector de múltiples pedidos según el tipo de servicio
+Corregir problema CP de Portugal
+Arreglar error en visualización de pedido de administrador
+Añadir filtro por estado de pedido en Masivo
+Cambiar valores de la columna "Método de envío" en Masivo
+Modificar visualización de colmna "Nacex" en listado de pedidos
+Añadir columna "Método de envío" en listado de pedidos
+Eliminar el borrar las zonas al desinstalar el módulo
+Solucionar problemas con la impresión de etiquetas
+
+[2.6.0]
+
+Añadida funcionalidad de formulario "Atención al cliente"
+Resaltado apartado Nacex en el menú de administración
+Eliminado manual de usuario del módulo y lo consulta desde FTP
+Añadida versión en el nombre del módulo en el menú de administración
+Añadido botón en configuración para instalar las zonas de envío
+Corregida impresión de etiquetas
+Corregida funcionalidad de pedidos de terceros en unitaria
+Solucionado el marcar todos los pedidos de masivo y que no aparezca el servicio para poder generarlos
+Ahora se permite escoger servicio en las expediciones de Terceros
+
+[2.5.6]
+
+Corregida funcionalidad del importe del campo reembolso al documentar una expedición con pago contrareembolso
+
+[2.5.5]
+
+Solucionado el error de que cuando se selecciona que muestre los métodos con importe 0 se muestra amount">
+Solucionado los warnings que se mostraban de varios carriers
+Añadido un reload de los métodos de envío en el carrito/checkout porque depende qué plantillas tiene problemas con ello
+
+[2.5.4]
+
+Solucionado error:  En la pantalla de masivo y unitario, al seleccionar prealerta EMAIL mostraba error
+y no documentaba la expedición. 
+
+[2.5.3]
+
+Solucionado error: En los prealertas email no enviaba el correo correctamente (eliminaba los puntos) en el putExpedition
+Solucionado error: Los textos con tilde se eliminaban en la llamada putExpedition.
+
+[2.5.2]
+
+Modificado el modo de conexión FTP
+
+[2.5.1]
+
+Solucionado error: En la pantalla de gestión de tarifas, al añadir una nueva a mano, no aparecen todos los metodos de envio disponibles.
+Solucionado error: Al acceder a la pantalla de configuración, siempre cargaba la opcion de bandeja y tipo de papel, sin tener en cuenta el modelo de impresora.
+Solucionado error: Al documentar un envio con contrareembolso desde la pantalla del pedido, no lo incluia en la llamada de WebService.
+Solucionado error: Si se selecciona un servicio PLUS BAG en el CheckOut, se desactiva el contrareembolso como metodo de pago.
+Solucionado error: Al activar el plugin 'Woocomerce Admin' no aparecian los mensajes de error de Webservice en la pantalla del detalle de pedido. 
+Solucionado error: No comprobaba nuevas versiones del FTP.
+
+[2.5.0]
+
+Solucionado error en la busqueda del fichero droppoint.
+En la configuración inicial se activan los log.
+Añadimos horario en el listado de tiendas NacexShop.
+Modificado el codigo para la impresión de etiquetas desde cada pedido.
+Modificamos la casilla Modelo Impresora, ahora es un desplegable para seleccionar.
+Añadimos a la pantalla de configuración el tipo de papel (A4, A6, ETIQUETA).
+La opción de tipo de papel y bandeja, solo aparecen para el tipo de impresora PDF_B.
+Implementamos la impresión de etiquetas en formato A6.
+Solucionado error en la busqueda de Masivo cuando se modificaba una fecha a mano.
+Solucionado error de cambio de estado desde la pantalla de unitario y masivo.
+En el listado fin de dia, al entrar en la pantalla solo carga las expediciones del dia, no todas. 
+Solucionado error en la busqueda del listado fin de dia cuando se modificaba una fecha a mano.
+Añadimos confirmación en la eliminación de ficheros log.
+Cambiamos el desglose del carrito, ahora aparece los gastos de manipulación y Total Envio sumados al total.
+Añadimos botón de Gestion de tarifas desde la pantalla de configuración.
+Añadimos opción bandeja y tipo de papel solo para el tipo de impresora PDF_B.
+El selector de servicio en Masivo y Unitario es por nombre y no por codigo de servicio.
+Añadimos campo Departamento en la pantalla de Masivo y Unitario.
+Solucionado error getEstadoExpedicion tras un putExpedicion.
+Nueva funcionalidad de iconos en la pantalla de pedidos, dependiendo del valor del campo "Mostrar formulario Generar Expedición para transportistas externos" en la configuración.
+Implementamos la opción "Mostrar estado de la expedición en el Frontend:" de la pantalla de configuración, para mostrar el tracking en el detalle del pedido (FRONTEND - Pantalla Cliente).
+Eliminamos la opción "Actualizar automáticamente el tracking en el pedido" de la pantalla de configuración.
+Añadimos el tracking del envio en el backend, dentro de la estado de cada pedido.
+Solucionado error "Mostrar tarifa coste 0", Dependiendo de la opción marcada, muestra los transportistas gratis o no.
+Solucionado error en la pantalla de impresión de masivo tras generarlos, ahora si marcas un pedido sin numero de albaran, marca un alert.
+Cambio en el xml del CancelExpedition, quitamos el environtment.
+Solucionado error: Al marcar varias casillas de pedidos en masivo y despues marcar solamente una, desaparece del formulario el campo del servicio.
+Solucionado error: En la gestión de tarifas si escogemos una zona solo debería permitir elegir los métodos de envío que hayan en ella, ahora salen todos.
+Añadimos el desglose linea a linea y totales, tras la importación del csv en la gestion de tarifas.
+Solucionado error: Si se activa la opción de transportistas externos y usamos el icono del listado para documentarlo, nos lleva a unitaria y da un error.
+Solucionado error: Si se activa la opción de transportistas externos y vamos a la opción de masivo da un error al intentar seleccionar el pedido.
+Solucionado error: Al volver a documentar un pedido que ha sido cancelado, el estado que muestra en el listado de pedidos sigue siendo cancelado.
+Quitamos el nombre de los desarrolladores en la info del plugin, ahora aparece Nacex development.
+Solucionado error: Al generar expedición desde Masivo, en la pantalla de impresión si se deseleccionaba la casilla y se volvia a seleccionar, daba error.
+Añadimos timeout tras putExpedition para evitar el fallo getEstadoExpedition
+Solucionado error: Si no se habia generado envio, al consultar el pedido desde el frontend daba error.
+
+
+[2.4.0]
+
+Añadimos en la configuración del módulo la posibilidad de añadir una Key para la API de Google Maps, pudiendo seleccionar el punto Nacexshop con el Mapa de Google.
+Añadimos la comprobación de versión en la pantalla de configuración.
+En la pantalla de configuración, añadimos ANDORRA como país de recogida.
+Solucionado error en la comprobación de conexión webservice desde la pantalla de configuración.
+Se añade confirmación para la eliminación de ficheros log.
+Rediseño de la pagina Listado de salidas.
+Solucionado error en impresión Listado de salidas (Entre pagina y pagina no corta codigo de barras).
+Añadido Total Expediciones, Total Bultos y Total Kilos en la pagina Listado de Salidas.
+
+[2.3.0]
+
+Se cambia la pantalla de selección de puntos Nacexshop. En vez de saltar la web de Nacex, saca un listado con los puntos más cercanos.
+
+[2.2.5]
+
+Añadimos el parametro environment (Estadisticas) en todas las llamadas del modulo.
+Solucionamos error de llamada constante a la funcion getFicheroNacexShop.
+Añadimos log a la funcion getFicheroNacexshop.
+Añadimos en la pantalla de configuración URL con el Manual de Configuración del usuario.
+
+[2.2.4]
+
+Solucionado error de envio reembolso en unitario y masivo.
+Solucionado error de envio observaciones en unitario y masivo.
+Añadimos en la pantalla de configuración URL con el manual de instalación ioNA.
+
+[2.2.3]
+
+Solucionado error que no dejaba documentar envios internacionales.
+Reestructuradas las consultas de la pantalla de masivo para poder generar expediciones e imprimirlas (Solucionado error indicado por Ismael).
+Reestructuradas las consultas de la pantalla de unitario para poder generar expediciones e imprimirlas.
+Solucionado error al pulsar intro en la pantalla de unitario.
+Solucionado error, al desactivar o desinstalar modulo y volverlo a instalar no hacia configuración inicial en la pantalla de configuración.
+Solucionado error, al desactivar o desinstalar modulo y volverlo a instalar instalaba las tablas rates y rates_his.
+Añadimos opción de descarga iona desde la pagina de configuración.
+Solucionado error de validación de contraseña en la pantalla de configuración.
+En configuración inicial, dejamos marcada la opción de SIN SEGURO.
+
+[2.2.2]
+
+Se eliminan los servicios 28 y 90.
+Solucionado error de impresion en la pantalla de Masivo.
+En el checkout añadimos información de los gastos de manipulación.
+En el checkout evitamos que salgan metodos de envio que no pertenecen a su zona. (Standard, Internacional, Shop)
+Añadimos estado de envio, impresion y documentación desde la pantalla de pedidos.
+En el checkout añadimos comentario con los gastos de manipulación.
+
+[2.2.0]
+
+Se añade la opción de Nacex Unitario.
+Se añade la opción de ver logs.
+Se cambia la busqueda de Nacex Masivo, antes buscaba por referencia, ahora busca por fechas.
+Se añade el campo estadisticas (Environment) en la llamada putExpedicion.
+
+[2.1.0]
+
+Se envia la referencia personalizada por Webservice.
+Se almacena la referencia personalizada al realizar el envio y se muestra en la pantalla de pedidos.
+Se tiene en cuenta el contrareembolso en todos los servicios para las llamadas de webservice.
+Solucionado error al cambiar el importe del contrarrembolso, ya que siempre tenia en cuenta el valor del pedido.
+Solucionado error en la pantalla del pedido, ya que solo se mostraba el contrarrembolso si se habia seleccionado en la compra, pero si luego lo documentabas desde la pantalla de pedidos no se veia.
+Solucionado error al imprimir las etiquetas, ya que si imprimias varias veces la etiqueta cogia como persona de entrega el campo población.
+Solucionado error al generar un envio, ya que si cancelabas la expedición y la volvias a documentar, cogia como persona de entrega el campo población.
+Se tiene en cuenta los gastos de manipulación en el precio del transporte.
+Se tiene en cuenta el IVA en el precio del transporte.
+Solucionado error de Kilos y bultos, ya que no los tenia en cuenta a la hora de valorar el envio.
+Solucionado error al configurar los kilos fijos, ya que no los tenia en cuenta al crear la expedición.
+Cuando el envio es gratuito, en el transportista muestra GRATIS.
+Solucionado error que no permitia imprimir envios internacionales porque el boton estaba desactivado.
+Solucionado error: Campo ATT no se tiene en cuenta en las etiquetas Standard, Shop e Internacional.
+Añadida la opción de Nacex C@mbio.
+Añadimos la opción para gestionar Table Rates (Standard, Shop e Internacional) desde una unica pestaña.
+Añadimos la importación de ficheros CSV con Table Rates.
+Solucionado error con el cálculo precio mínimo gratuito, tanto con Tablerates, precio fijo y webservices, se tiene en cuenta IVA y CUPONES.
+Solucionado error: Masivo no devuelve numero de expedición al generar la expedición.
+Solucionado error: Masivo, permite seleccionar distintos tipo de envio (std, shop e internacial) y documentarlos juntos.
+Solucionado error: Masivo, no mandaba el numero de telefono al marcar el prealerta.
+Solucionado error: Masivo, al generar las expediciones generaba lineas basura en la BB.DD.
+Masivo, no permite seleccionar bultos, los coge de articulos de cesta o de peso fijo.
+
+[2.0]
+Rediseño de la lógica de los métodos de envío.
+Cambio del estado del Pedido al Imprimir y cancelar al generarlo desde el detalle del pedido.
+URL de WebService establecida por defeccto en la configuración del módulo.
+URL de Iona establecida por defeccto en la configuración del módulo.
+Borrada opción de applet de la configuración del módulo.
+Borrado de las zonas y métodos de envío al desinstalar el módulo.
+Quitada la opción de permitir selección específica del servicio.
+Creación de las zonas borradas al guardar configuración del módulo.
+Control del cambio de método de envío dentro del pedido.
+Opción transportistas externos quitada desde la configuración.
+Detalle pedido al cambiar el método de envío refresca nuestro formulario de creación.
+Creación aviso para el control de la cantidad de métodos de envío en el pedido.
+Creación aviso para el control del método de envío en el pedido para cuando no es Nacex.
+Cambiado texto en formulario configuración en la opción "Limpiar la base de datos al desactivar el plugin".
+Creación de la opción de masivos de expedidiones:
+
+    Rediseño del formulario.
+    Quitado comportamiento de buscar al entrar.
+    Sustituido rangos de fechas por filtro id pedido.
+    Añadido campo nombre en el listado de pedidos.
+    Añadido link al detalle del pedido.
+    Añadido control de ajuste del formulario de creación masiva según el tipo de servicio.
+    Añadido control de selección de elementos de lista por tipo servicio.
+    Ajuste del controlador frontal para la compatibilidad de ser llamado desde un AJAX.
+    Ajuste del controlador frontal para desde la petición AJAX llamar al controlador correspondiente 
+        dependiendo del servicio a generar. 
+    Rediseñada la llamada a Iona, primero se llama a WS para recuperar el estado de las expediciones.
+    Ajustados los mensajes del controlador forntal para ser mostrados en el cuerpo de la generación masiva
+        de envíos con el estilo de woocommerce.
+    Añadida Opción reimpresión etiquetas para mostrar simplemente la lista de expediciones creadas.   
+    Eliminados filtros de generación masiva.  
+    Agregada opción impresión al generar las expediciones.
+    Cambiada llamada a Iona, ahora se envía la etiqueta recuperada de WS directamente.
+    Añadido scrollTo para al acabar de imprimir y crear expediciones vuelva a la cabecera de la página para 
+        poder ver los mensajes de OK/KO. 
+    Agregados totales (Total Albaranes Enviados a Imprimir/Total Albaranes con Error/Total Albaranes Impresos)
+        a la opción Imprimir.    
+    Cuadrar tabla de masivo.      
+    Optimización del código.
+    Añadido Cambio de estado al imprimir desde el masivo.
+    Añadido NacexShop al crear envíos.
+    Añadidas estadísticas en la creación de envíos.
+    Se centra la cabecera para unificar estilos.    
+    Se quitan las opciones de agregar/quitar campos.
+    Agregados hr para la separación de los resultados.
+
+Quitar campo servicio del formulario de creación internacional en detalle pedido.
+Rediseñado control saved_order_items, se quedaba colgado en determinadas situaciones y se llama a
+    window.location.reload dentro de un setTimeout para dar tiempo a leer el mensaje.
+Optimizado fichero expedition_controller.php para la generación de internacionales.   
+Optimizada funcion change_status(), se pasa dicha función a la clase Nacex_Shipping_Utilities y se ajustan las llamadas a dicho método.  
+Agregado cambio de estado en el detalle del pedidoo para internacionales / nacexShop.
+Agregado control al imprimir en IONA, llamamos a getinfoenvio y si el estado es positivo enviamos la etiqueta a Iona.
+Corregido comportamiento al dar error de elementos seleccionados en el masivo, si da error no cambia el botón "Crear Expedicion" a "Imprimir Expediciones".    
+Ajustada traza en fichero log del método log_db_get_results. Ahora sólo muestra la query.
+Opción table rate en método de envío, añadido comportamiento para abrir la configuración en una nueva ventana.
+Opción table rate en método de envío, añadido texto al botón.
+
+[1.0.3]28/03/2019
+
+Control max en reembolso.Fichero nacex_standard_generate_expedition.php línea 195 se añade max"2500".
+Se añade Importe Reembolso. Fichero nacex_shop_generate_expedition línea 165.
+
+[1.0.2]27/03/2019
+
+  - Activado transportista Nacex en envío Manual si el transportista externo está activado. Fichero Expedition_meta_box línea 61 se añade control para que continúe sino encuentra expediciones.
+                                                                                            Fichero nacex_international_generate_expedition línea 11 si el país es vacío.  
+                                                                                            Fichero Expedition_controller línea 254 sino se recupera expedición de la tabla nacex_expediciones se crea la entrada y el objeto.
+
+[1.0]22/03/2019
+
+  - Activado control sobre parámetro nacex_force_genform. Fichero Expedition_meta_box.php línea 45.
+  - Control del País para nacex_force_genform==SI. Fichero nacex_standard_generate_expedition.php línea 6.
+  - Control del País para nacex_force_genform==SI. Fichero nacex_international_generate_expedition.php línea 6.
+  - Control del shop_codigo para nacex_force_genform==SI. Fichero nacex_shop_generate_expedition.php línea 6.
+  - Activado control sobre parámetro nacex_force_genform para formulario de información expedición. expedition_meta_box_standard.php línea 36.
+  - Activado control sobre parámetro nacex_force_genform para formulario de información expedición. expedition_meta_box_international.php línea 36.
+  - Activado control sobre parámetro nacex_force_genform para formulario de información expedición. expedition_meta_box_shop.php línea 36.
+
+[0.9.9]01/03/2019
+
+  - Creación y control en formulario de creación de internacionales de declaración de contenido. nacex_international_generate_expedition.php línea 128.
+  - Inicialización importe declarado en formulario de creación de internacionales.nacex_international_generate_expedition.php línea 138.
+  - XML para putexpedición se pasa declaración de contenido. expedition_dto.php línea 153.  
+  
+[0.9.8] 03/10/2018 E-commerce team stepped in.
+  - Eliminada la opción "Permitir el cálculo automático...". En fichero configuration.php
+  - Modificado la validación de reembolso en el pedido para evitar mostrar siempre el importe. En los ficheros nacex_standard_generate_expedition.php y nacex_shop_generete_expedition.php
+  - Eliminada la validación de reembolso en el pedido en envíos internacionales. En el fichero nacex_international_generate_expedition.php
+  - Corregida la inicialización del campo de prealerta para mostrar SMS o E-mail en el pedido. En los ficheros nacex_standard_generate_expedition.php, nacex_international_generate_expedition.php y nacex_shop_generete_expedition.php 
+  - Agregar pago contra reembolso en el proceso de compra con servicios Nacex-shop. En el fichero Checkout_controller.php
+  - Eliminar pago contra reembolso en el proceso de compra con servicios internacionales. Checkout_controller.php
+  - Creacion de zonas internacionales. En el fichero nacex_zones_controller.php
+  - Activacio del formulario del metodo de envio en servicios internacionales. En el fichero constants_holder.php
+  - Remapeo del codigo de servicio para generacion de expediciones internacionales. En el fichero Expedition_controller.php
+  - TODO no aparecemos como opción de envío. Solventado error creación envío manual en fichero expedition_meta_box.php.
+
+[0.9.7] 18/07/2018  mexposito stepped in.
+	- Controlada la carga de de los métodos de pago disponibles y salida de errores al log.
+	- Escapado mensaje info en nacex_carrier (64) cuando no hay zonas.
+	- Escapado mensaje info en el método maybe_show_notice
+	- Actualizados los iconos de servicios
+	- Modificados los métodos render del plugin para evitar el mensaje Deprecated. También los mensajes Notice.
+	- Ajustado el código para evitar los mesajes "only variables should be passed by reference"
+	- Corregida la carga de ID y CP de punto Nacexshop en la vista de edición de pedido 
+	- Se eliminan del listado de salidas las expediciones anuladas y entregadas 
+	- Se oculta el listado de transportistas (se muestra al hacer click en transportistas) en generación masiva de envíos
+	- Se utiliza la librería jquery-barcode en deliviery_notes para no llamar a la web Nacex y agilizar el proceso
+
+[0.9.6] 27/06/2018
+	- Se añade información detallada sobre los errores de la base de datos en el log de Nacex.
+	- Tratamiento de un posible error con una FOREIGN KEY al crear las tablas de tarifas en la base de datos.
+
+[0.9.5] 12/06/2018
+    - Tratamiento de un posible error con una FOREIGN KEY al crear la tabla de expediciones en la base de datos.
+    - Formato de los logs modificado.
+
+[0.9.4] 11/05/2018
+	- Añadida selección de bandeja para la impresión con IONA.
+	- Permitir generación de envíos parciales.
+	- Añadida posibilidad de hacer cambio de artículos (expedición E-NACEX y en estado OK).
+	- Añadidos dos servicios de Canarias (24 y 48 horas).
+	- Ahora solo es posible cancelar una expedición e imprimir etiquetas cuando su estado es en TRÁNSITO.
+	- Soporte para PHP 5.6
+	- Personalización de las observaciones de entrega y las instrucciones adicionales a través de un archivo plantilla que contenga un script en PHP.
+
+[0.9.3] 06/04/2018
+	- Añadido listado albaranes
+	- Añadida documentación masiva
+	- Permitir direcciones de correo electrónico en el campo 'Usuario Web Service' de la pantalla de configuración del plugin.
+	- Campo añadido para modificar la descripción de un transportista.
+	- Creación automática al instalar el plugin de las zonas de envío dónde entregan los servicios Nacex Estándar y NacexShop.
+	- Añadido campo para asignar las zonas de envío a los transportistas Nacecx.
+	- Eliminado el método de cálculo del importe del envío a través del Web Service para los servicios Nacex Internacionales.
+	- Cambio de estrategia para comprobar la validez del envío de un paquete por parte de los transportistas Nacex.
+	- Eliminado el tipo de los parámetros de algunos métodos que provoca errores en versiones de PHP anteriores a la 7.
+
+[0.9.2] 28/03/2018
+	- Pequeños ajustes
+    
+[0.9.1] 08/03/2018
+	- Añadido método de cálculo del coste del envío según zona y peso.
+	- Añadida opción en la configuración para seleccionar el método de cálculo del coste del envío para cada grupo de servicios (importe fijo, cálculo por WebService o tarifas por zona y peso).
+	- Deshabilitar métodos de pago contra reembolso para envíos internacionales y NacexShop.
+	- Añadida la opción de seleccionar un punto NacexShop en el mapa para envíos con servicios NacexShop.
+	- Añadida opción en la configuración para escoger si eliminar las tablas de la base de datos al desactivar el plugin o no.
+	- Comprobar que WooCommerce está activado al activar el plugin de Nacex.
+
+
+
+
+
+
+
+
+
+
+	
+
+  
+
+
+

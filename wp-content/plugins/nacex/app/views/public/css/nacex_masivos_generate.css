@@ -1,0 +1,20 @@
+.form_input {
+    width: 400px;
+}
+
+table {
+    width: 100%;
+    margin: 20px 0;
+}
+
+.column_left {
+    width: 25%;
+}
+
+.radio_button {
+    margin: 0 10px;
+}
+
+td.column_left, td.column_right {
+    padding: 8px 0;
+}

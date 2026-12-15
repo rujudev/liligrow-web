@@ -1,0 +1,42 @@
+.form_container {
+    display: block;
+    padding: 10px;
+}
+
+.form_field {
+    margin: 9px 0 0;
+    color: #777;
+}
+
+.field_half {
+    width: 49%;
+    display: inline-block;
+}
+
+.divider {
+    display: inline-block;
+    width: 1%;
+}
+
+.form_label {
+    padding: 0 0 3px;
+}
+
+.form_input {
+    width: 100%;
+}
+
+#ncx_ge_submit {
+    margin: 15px auto;
+    display: block;
+    padding: 0 15px 2px;
+    height: 28px;
+}
+
+.radio_group {
+    display: block;
+}
+
+.radio_button {
+    margin: 0 5px;
+}

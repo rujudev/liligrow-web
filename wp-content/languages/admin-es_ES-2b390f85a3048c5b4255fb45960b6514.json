@@ -1,0 +1,78 @@
+{
+    "translation-revision-date": "2024-12-19 18:34+0000",
+    "generator": "Loco https://localise.biz/",
+    "source": "wp-admin/js/updates.min.js",
+    "domain": "default",
+    "locale_data": {
+        "default": {
+            "": {
+                "domain": "",
+                "lang": "es_ES",
+                "plural-forms": "nplurals=2; plural=n != 1;"
+            },
+            "plugin\u0004Activate": [
+                "Activar"
+            ],
+            "plugin\u0004Network Activate": [
+                "Activar para la red"
+            ],
+            "plugin\u0004Install Now": [
+                "Instalar ahora"
+            ],
+            "Search Results": [
+                "Resultados de la b\u00fasqueda"
+            ],
+            "Search results for: %s": [
+                "Resultados de b\u00fasqueda para: %s"
+            ],
+            "plugin\u0004Update %s now": [
+                "Actualizar %s ahora"
+            ],
+            "plugin\u0004Install %s now": [
+                "Instalar %s ahora"
+            ],
+            "No plugins found. Try a different search.": [
+                "No se han encontrado plugins. Prueba con una b\u00fasqueda diferente."
+            ],
+            "Enable auto-updates": [
+                "Activar las actualizaciones autom\u00e1ticas"
+            ],
+            "Disable auto-updates": [
+                "Desactivar las actualizaciones autom\u00e1ticas"
+            ],
+            "No plugins are currently available.": [
+                "Actualmente no hay ning\u00fan plugin disponible."
+            ],
+            "Auto-updates disabled": [
+                "Actualizaciones autom\u00e1ticas desactivadas"
+            ],
+            "Auto-updates enabled": [
+                "Actualizaciones autom\u00e1ticas activadas"
+            ],
+            "theme\u0004Activate": [
+                "Activar"
+            ],
+            "plugin\u0004Network Activate %s": [
+                "Activar %s para la red"
+            ],
+            "plugin\u0004Activate %s": [
+                "Activar %s"
+            ],
+            "Run Importer": [
+                "Ejecutar el importador"
+            ],
+            "Run %s": [
+                "Ejecutar %s"
+            ],
+            "plugin\u0004Active": [
+                "Activo"
+            ],
+            "Network Enable": [
+                "Activar para la red"
+            ],
+            "Installation failed.": [
+                "Instalaci\u00f3n fallida"
+            ]
+        }
+    }
+}

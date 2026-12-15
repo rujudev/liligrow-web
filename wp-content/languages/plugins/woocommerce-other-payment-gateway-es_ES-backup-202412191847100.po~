@@ -1,0 +1,99 @@
+# Translation of Plugins - WooCommerce Custom Payment Gateway - Development (trunk) in Spanish (Spain)
+# This file is distributed under the same license as the Plugins - WooCommerce Custom Payment Gateway - Development (trunk) package.
+msgid ""
+msgstr ""
+"PO-Revision-Date: 2022-01-11 17:16:40+0000\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"Plural-Forms: nplurals=2; plural=n != 1;\n"
+"X-Generator: GlotPress/3.0.0-alpha.2\n"
+"Language: es\n"
+"Project-Id-Version: Plugins - WooCommerce Custom Payment Gateway - Development (trunk)\n"
+
+#: class-woocommerce-other-payment-gateway.php:178
+msgid "Please, complete the payment information."
+msgstr "Por favor, completa la información de pago."
+
+#: class-woocommerce-other-payment-gateway.php:49
+#: class-woocommerce-other-payment-gateway.php:51
+msgid "Make the text field required"
+msgstr "Hacer obligatorio el campo de texto"
+
+#: class-woocommerce-other-payment-gateway.php:66
+msgid "The default order status if this gateway used in payment."
+msgstr "El estado por defecto del pedido si se usa esta pasarela para el pago."
+
+#: class-woocommerce-other-payment-gateway.php:62
+msgid "Order Status After The Checkout"
+msgstr "Estado del pedido después del pago"
+
+#: class-woocommerce-other-payment-gateway.php:59
+msgid "If you do not need to show the text box for customers at all, enable this option."
+msgstr "Activa esta opción si no necesitas mostrar la caja de texto a los clientes."
+
+#: class-woocommerce-other-payment-gateway.php:57
+msgid "Hide"
+msgstr "Ocultar"
+
+#: class-woocommerce-other-payment-gateway.php:55
+msgid "Hide The Payment Field"
+msgstr "Ocultar el campo de pago"
+
+#. Author URI of the plugin
+msgid "https://wpruby.com"
+msgstr "https://wpruby.com"
+
+#. Author of the plugin
+msgid "WPRuby"
+msgstr "WPRuby"
+
+#. Description of the plugin
+msgid "Design your own payment gateway by drag and drop."
+msgstr "Diseña tu propia pasarela de pagos arrastrando y soltando."
+
+#. Plugin URI of the plugin
+msgid "https://wpruby.com/plugin/woocommerce-custom-payment-gateway-pro/"
+msgstr "https://wpruby.com/plugin/woocommerce-custom-payment-gateway-pro/"
+
+#: class-woocommerce-other-payment-gateway.php:79
+msgid "Custom Payment Settings"
+msgstr "Ajustes del pago personalizado"
+
+#: class-woocommerce-other-payment-gateway.php:30
+msgid "Enable Custom Payment"
+msgstr "Activar el pago personalizado"
+
+#: class-woocommerce-other-payment-gateway.php:9
+#: class-woocommerce-other-payment-gateway.php:10
+#: class-woocommerce-other-payment-gateway.php:38
+msgid "Custom Payment"
+msgstr "Pago personalizado"
+
+#. Plugin Name of the plugin
+msgid "WooCommerce Custom Payment Gateway"
+msgstr "WooCommerce Custom Payment Gateway"
+
+#: class-woocommerce-other-payment-gateway.php:188
+msgid "Awaiting payment"
+msgstr "Esperando el pago"
+
+#: class-woocommerce-other-payment-gateway.php:46
+msgid "The message which you want it to appear to the customer in the checkout page."
+msgstr "El mensaje que quieres que se muestre al cliente en la página de pago."
+
+#: class-woocommerce-other-payment-gateway.php:42
+msgid "Customer Message"
+msgstr "Mensaje para el cliente"
+
+#: class-woocommerce-other-payment-gateway.php:37
+msgid "This controls the title"
+msgstr "Esto controla el título"
+
+#: class-woocommerce-other-payment-gateway.php:35
+msgid "Method Title"
+msgstr "Título del método"
+
+#: class-woocommerce-other-payment-gateway.php:28
+msgid "Enable/Disable"
+msgstr "Activar/desactivar"
